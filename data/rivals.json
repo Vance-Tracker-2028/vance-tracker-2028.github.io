@@ -1,7 +1,7 @@
 {
   "title": "Rival watch",
-  "last_updated": "2026-11-27",
-  "last_updated_pt": "November 27, 2026, 8:16 AM PT",
+  "last_updated": "2026-11-28",
+  "last_updated_pt": "November 28, 2026, 8:24 AM PT",
   "timezone": "America/Los_Angeles",
   "method": "The top five Republican 2028 contenders by the tracker’s national primary polling average (polls_2028.json), re-ranked each update. Vance, Rubio and DeSantis are ranked by the simple average across all opened polls (every poll reports them). Places 4–5 are ranked by each candidate’s mean share among only the opened polls that reported him (n shown), because most polls do not report minor candidates; Donald Trump (constitutionally barred) is excluded. Stance on each item is toward that rival, not toward Vance. Only items actually opened are listed; favorability is shown only where a poll was opened.",
   "ranking": [
@@ -53,7 +53,7 @@
       "poll_average": 30.6,
       "n_polls": 8,
       "role": "Secretary of State",
-      "momentum": "Holding at 30.6 (Vance 34.1). Nov 26–27: Axios (Nov 27) paired him with Vance as paying “the price of loyalty to Trump” — noting he warned Trump about Huang yet must front the reinstatement, and that he “has indicated he won’t run if Vance does”; Roseanne Barr predicted “Rubio will win” (Mediaite/Newsweek, Nov 26); Bill Mitchell (507K) floated a Rubio–DeSantis ticket (6,360 likes). His Thanksgiving post drew 41K likes. No new national poll.",
+      "momentum": "Holding at 30.6 (Vance 34.1). Nov 27–28: Trump told the New York Post that he wants to “see how it all plays out” on 2028 and doesn’t expect a surprise contender; the Post noted Rubio’s “stock has been rising since the midterms.” Bill Mitchell (507K) argued Rubio “could build the broadest victory coalition” (1,076 likes). Pro-Rubio posts recirculating the pre-midterm AtlasIntel poll kept spreading. No new national poll.",
       "favorability": {
         "pollster": "Ipsos / Reuters",
         "dates": "2026-11-14 to 2026-11-17",
@@ -67,6 +67,35 @@
         "note": "From polls.json (same-poll comparison with Vance: 35 / 53). Not refreshed this update."
       },
       "items": [
+        {
+          "date": "2026-11-27",
+          "source": "New York Post (Steven Nelson, Emily Goodin, Marisa Schultz)",
+          "handle": "nypost",
+          "followers": 4257346,
+          "stance": "news",
+          "summary": "Exclusive interview: asked whether a surprise 2028 contender could emerge, Trump said “Probably not… They call it a good bench,” and “I just want to see how it plays out.” He praised Pete Hegseth (“he’s done a great job”) when asked about Hegseth as a candidate. The Post says Rubio’s “stock has been rising since the midterms” and that Trump is likely to withhold an endorsement as long as possible.",
+          "engagement": null,
+          "url": "https://nypost.com/2026/11/27/us-news/trump-keeps-vance-rubio-guessing-on-2028-endorsement-while-also-praising-hegseth-for-doing-a-great-job/",
+          "added_on": "2026-11-28"
+        },
+        {
+          "date": "2026-11-27",
+          "source": "Bill Mitchell",
+          "handle": "mitchellvii",
+          "followers": 507156,
+          "stance": "supportive",
+          "summary": "“Of all the GOP contenders, Rubio could build the broadest victory coalition… Rubio will attract Hispanics, young voters and women.” Said DeSantis “would make an excellent VP” and “I just don’t feel like Vance wants the job.” Also logged under DeSantis and as a tracker item.",
+          "engagement": {
+            "likes": 1076,
+            "reposts": 112,
+            "replies": 337,
+            "quotes": 22,
+            "views": 63719,
+            "engagement_rate_vs_followers_pct": 0.31
+          },
+          "url": "https://x.com/mitchellvii/status/2126559632835448892",
+          "added_on": "2026-11-28"
+        },
         {
           "date": "2026-11-27",
           "source": "Axios (Mike Zapler)",
@@ -306,9 +335,27 @@
       "poll_average": 12.9,
       "n_polls": 8,
       "role": "Governor of Florida (term-limited; leaves office January 2027)",
-      "momentum": "Steady at 12.9 (8 polls). Bill Mitchell’s (507K) Nov 26 Rubio–DeSantis ticket post (6,360 likes, 1,262 replies) cast him as the “operations guy”; some replies insisted he is presidential, not a running mate. No new poll or major news opened.",
+      "momentum": "Steady at 12.9 (8 polls). Bill Mitchell (507K) again cast him as Rubio’s running mate: “DeSantis’ path to the presidency likely runs through being Rubio’s VP.” Kalshi markets (Nov 27) had him at 16% for the nomination. No new poll or major news opened.",
       "favorability": null,
       "items": [
+        {
+          "date": "2026-11-27",
+          "source": "Bill Mitchell",
+          "handle": "mitchellvii",
+          "followers": 507156,
+          "stance": "news",
+          "summary": "“While DeSantis has the operational chops to be an excellent president, he doesn’t have Rubio’s broad appeal… DeSantis would make an excellent VP and partner to Rubio.” Also logged under Rubio.",
+          "engagement": {
+            "likes": 1076,
+            "reposts": 112,
+            "replies": 337,
+            "quotes": 22,
+            "views": 63719,
+            "engagement_rate_vs_followers_pct": 0.31
+          },
+          "url": "https://x.com/mitchellvii/status/2126559632835448892",
+          "added_on": "2026-11-28"
+        },
         {
           "date": "2026-11-26",
           "source": "Bill Mitchell",
@@ -447,9 +494,27 @@
       "poll_average": 4.0,
       "n_polls": 2,
       "role": "Secretary of Health and Human Services",
-      "momentum": "Flat: average 4.0 (2 polls). No new 2028 items opened this update.",
+      "momentum": "Flat: average 4.0 (2 polls). No 2028 items opened. As HHS secretary he posted that opioid deaths are at “their lowest level since 2017” (4.5K likes, Nov 27).",
       "favorability": null,
       "items": [
+        {
+          "date": "2026-11-27",
+          "source": "Secretary Kennedy",
+          "handle": "SecKennedy",
+          "followers": 1226905,
+          "stance": "news",
+          "summary": "Official HHS-secretary post: “New HHS analysis shows opioid deaths have fallen to their lowest level since 2017.” Not a 2028 item; logged as the week’s top post by the account.",
+          "engagement": {
+            "likes": 4485,
+            "reposts": 797,
+            "replies": 426,
+            "quotes": 27,
+            "views": 80739,
+            "engagement_rate_vs_followers_pct": 0.47
+          },
+          "url": "https://x.com/SecKennedy/status/2126323378524966945",
+          "added_on": "2026-11-28"
+        },
         {
           "date": "2026-11-25",
           "source": "MAHA Action",
@@ -489,5 +554,5 @@
       ]
     }
   ],
-  "ranking_note": "Nov 27, 2026: unchanged — no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A pre-midterm AtlasIntel poll (Oct 28–Nov 1; Rubio 45.6, Vance 32.9) recirculated on X as “new” and is not added; the Notre Dame College Republicans straw poll (McEntee 43, Vance 12) is not a scientific poll. Stephen Miller is not listed in any opened poll. Nov 26, 2026: unchanged — no new national 2028 GOP primary poll found (RCP favorability and Hill/DDHQ pages re-opened; web search for new primary polls returned only polls already logged). Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). Stephen Miller is not listed in any opened poll. Nov 25, 2026: unchanged — no new national 2028 GOP primary poll. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A new Arizona-only Riparian Research poll (Rubio 48.8, Vance 24.9, DeSantis 14.2) is not part of the national average. Stephen Miller is not listed in any opened poll. Nov 24, 2026: first ranking. Order unchanged at the top (Vance, Rubio, DeSantis). Adding the Rainey Center poll moved the averages to Vance 34.1 (33.9), Rubio 30.6 (31.6), DeSantis 12.9 (13.3). Trump Jr. (5.3%, 3 polls) and RFK Jr. (4.0%, 2 polls) fill places 4–5; Ted Cruz is next (2.7%, 3 polls). Stephen Miller is not listed in any opened poll."
+  "ranking_note": "Nov 28, 2026: unchanged; no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). The pre-midterm AtlasIntel poll kept recirculating on X as “new” and is not added. Nov 27, 2026: unchanged — no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A pre-midterm AtlasIntel poll (Oct 28–Nov 1; Rubio 45.6, Vance 32.9) recirculated on X as “new” and is not added; the Notre Dame College Republicans straw poll (McEntee 43, Vance 12) is not a scientific poll. Stephen Miller is not listed in any opened poll. Nov 26, 2026: unchanged — no new national 2028 GOP primary poll found (RCP favorability and Hill/DDHQ pages re-opened; web search for new primary polls returned only polls already logged). Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). Stephen Miller is not listed in any opened poll. Nov 25, 2026: unchanged — no new national 2028 GOP primary poll. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A new Arizona-only Riparian Research poll (Rubio 48.8, Vance 24.9, DeSantis 14.2) is not part of the national average. Stephen Miller is not listed in any opened poll. Nov 24, 2026: first ranking. Order unchanged at the top (Vance, Rubio, DeSantis). Adding the Rainey Center poll moved the averages to Vance 34.1 (33.9), Rubio 30.6 (31.6), DeSantis 12.9 (13.3). Trump Jr. (5.3%, 3 polls) and RFK Jr. (4.0%, 2 polls) fill places 4–5; Ted Cruz is next (2.7%, 3 polls). Stephen Miller is not listed in any opened poll."
 }

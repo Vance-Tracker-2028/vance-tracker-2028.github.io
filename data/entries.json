@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-11-28",
   "timezone": "America/Los_Angeles",
   "entries": [
     {
@@ -3726,7 +3726,391 @@
         "evidence": "Heuristic only, not proof. Account created January 2024 (105,041 followers, following 45,974). Interactions (575) are 0.55% of followers and 19.08% of views (3,014). Account created January 2024 and follows 45,974 (follow-back pattern); engagement-bait format; likes (421) high relative to views (3,014)."
       },
       "audience_sample": "Replies opened were mostly raised-hand emojis in support (several repeated identical emoji replies), with a few dissenting (“Trump YES disappointed in Vance for a long time”; “Never really cared for JD”). No prominent accounts."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 2:02 PM PT",
+      "source": "Vice President JD Vance (@VP)",
+      "handle": "VP",
+      "type": "X post",
+      "followers": 1344501,
+      "theme": "Immigration / assimilation",
+      "summary": "Official @VP video post: “Becoming an American means you have to assimilate, it’s the bare minimum.” In the clip Vance says newcomers should “learn our language, learn our culture, learn our values, assimilate into American culture.” The same words appear in an NTD transcript of his Oct 29 Fox News town hall in Fort Worth, so the video seems to reuse that footage. Raw Story/Meridian (Nov 27) and others reported a “hypocrisy backlash”: critics pointed to Second Lady Usha Vance’s Indian heritage and to his son’s name.",
+      "engagement": {
+        "likes": 6544,
+        "reposts": 941,
+        "replies": 1935,
+        "quotes": 244,
+        "bookmarks": 264,
+        "views": 386663,
+        "interactions": 9664,
+        "engagement_ex_replies": 7729,
+        "followers": 1344501,
+        "engagement_rate_vs_followers_pct": 0.72,
+        "reply_to_like_pct": 29.6,
+        "engagement_rate_vs_views_pct": 2.5
+      },
+      "url": "https://x.com/VP/status/2126436632396239277",
+      "added_on": "2026-11-28",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created January 2025 (1,344,501 followers, following 28). Interactions (9,664) are 0.72% of followers and 2.5% of views (386,663). Official government account with consistent high reach. Reply-to-like ratio is high (about 30%), which fits a contested post rather than automated amplification."
+      },
+      "audience_sample": "Replies mostly pushed back. Many came from the nativist right and attacked Usha Vance’s Hindu faith and the children’s names (often in openly racist terms, e.g. “You named your son Vivek”); others came from the left (“Assimilate to what specifically?”); a minority agreed. Prominent quote-posters: @asukagrypr (69.5K, critical), @whitesocksAF (62.7K, critical), @tonyrigatonee (65.6K, critical), @ThePatriotOasis (372K, supportive). White House digital director Kaelan Dorr (@Kaelan47, 87K) posted a link-only quote whose stance could not be determined. The most-shared jab, “You named your son Vivek,” came from @YPsOfFlorida (Young Patriots of Florida, 2,090 followers, created November 2026)."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 10:00 AM PT",
+      "source": "Vice President JD Vance (@VP)",
+      "handle": "VP",
+      "type": "X post",
+      "followers": 1344501,
+      "theme": "Welfare / SNAP fraud",
+      "summary": "Official @VP post quoting a New York Post op-ed (“Trump is pulling the plug on outrageous food-stamp scam — to save us $100B”), by Jonathan Ingram of the Foundation for Government Accountability, on USDA’s plan to end “Broad-Based Categorical Eligibility”: “more than 7.4 million people are wrongly receiving this welfare benefit — including literal millionaires and people with Ferraris and Lamborghinis.”",
+      "engagement": {
+        "likes": 4912,
+        "reposts": 1272,
+        "replies": 659,
+        "quotes": 54,
+        "bookmarks": 104,
+        "views": 126524,
+        "interactions": 6897,
+        "engagement_ex_replies": 6238,
+        "followers": 1344501,
+        "engagement_rate_vs_followers_pct": 0.51,
+        "reply_to_like_pct": 13.4,
+        "engagement_rate_vs_views_pct": 5.45
+      },
+      "url": "https://x.com/VP/status/2126375507159621921",
+      "added_on": "2026-11-28",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created January 2025 (1,344,501 followers, following 28). Interactions (6,897) are 0.51% of followers and 5.45% of views (126,524). Official government account. Reposts (1,272) are high relative to likes, which fits a policy-message share."
+      },
+      "audience_sample": "Replies were split. Some supporters asked for arrests and deportations; critics answered “Cadillac welfare queens? … lies for 50 years,” pointed to Trump-family wealth, or raised children losing food stamps. No prominent accounts in the replies sampled."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 4:02 PM PT",
+      "source": "Asuka Groyper",
+      "handle": "asukagrypr",
+      "type": "X post",
+      "followers": 69523,
+      "theme": "Immigration / assimilation",
+      "summary": "Fuentes-aligned clip account (69,523 followers) quoting the @VP assimilation post: “Throwback to when Nick pointed out how hilarious it is that Vance married an Indian woman… Now he’s having to post ‘based’ edits about assimilation with a Hindu wife and [slur] children.” An attack from the nativist right that targets Vance’s family.",
+      "engagement": {
+        "likes": 819,
+        "reposts": 65,
+        "replies": 13,
+        "quotes": 2,
+        "bookmarks": 133,
+        "views": 22835,
+        "interactions": 899,
+        "engagement_ex_replies": 886,
+        "followers": 69523,
+        "engagement_rate_vs_followers_pct": 1.29,
+        "reply_to_like_pct": 1.6,
+        "engagement_rate_vs_views_pct": 3.94
+      },
+      "url": "https://x.com/asukagrypr/status/2126466792839434546",
+      "added_on": "2026-11-28",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created February 2024 (69,523 followers, following 603). Interactions (899) are 1.29% of followers and 3.94% of views (22,835). Account created February 2024. Bookmarks (133) are high relative to replies (13). Content is a coordinated-style reposting of Fuentes clips; no clear bot signals."
+      },
+      "audience_sample": "Few replies (13), mostly in agreement or joking about Fuentes. No prominent accounts."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 5:02 PM PT",
+      "source": "S.ocks",
+      "handle": "whitesocksAF",
+      "type": "X post",
+      "followers": 62685,
+      "theme": "Immigration / assimilation",
+      "summary": "“America First” clip account (62,685 followers) quoting the @VP assimilation post: “JD Vance thinks this is assimilation,” with an image of the Vance family (apparently in Indian dress). Part of the nativist-right backlash over Usha Vance’s heritage.",
+      "engagement": {
+        "likes": 690,
+        "reposts": 58,
+        "replies": 12,
+        "quotes": 1,
+        "bookmarks": 19,
+        "views": 8801,
+        "interactions": 761,
+        "engagement_ex_replies": 749,
+        "followers": 62685,
+        "engagement_rate_vs_followers_pct": 1.21,
+        "reply_to_like_pct": 1.7,
+        "engagement_rate_vs_views_pct": 8.65
+      },
+      "url": "https://x.com/whitesocksAF/status/2126481919336673775",
+      "added_on": "2026-11-28",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created January 2025 (62,685 followers, following 592). Interactions (761) are 1.21% of followers and 8.65% of views (8,801). Account created January 2025. Likes (690) are 7.8% of views (8,801), a high like-to-view rate that can point to a tight follower network; no direct bot evidence."
+      },
+      "audience_sample": "Few replies (12), mostly agreeing. Its text was also widely reposted under the @VP post. No prominent accounts."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 7:04 PM PT",
+      "source": "The Patriot Oasis",
+      "handle": "ThePatriotOasis",
+      "type": "X post",
+      "followers": 372164,
+      "theme": "Immigration / assimilation",
+      "summary": "Pro-Trump news-aggregator account (372,164 followers) amplifying the clip: “BARE MINIMUM: VP JD Vance says if you want to become an American, you have to ASSIMILATE… If that’s the bare minimum, why do so many politicians treat it like a dirty word? Do the job.”",
+      "engagement": {
+        "likes": 217,
+        "reposts": 71,
+        "replies": 8,
+        "quotes": 0,
+        "bookmarks": 3,
+        "views": 3934,
+        "interactions": 296,
+        "engagement_ex_replies": 288,
+        "followers": 372164,
+        "engagement_rate_vs_followers_pct": 0.08,
+        "reply_to_like_pct": 3.7,
+        "engagement_rate_vs_views_pct": 7.52
+      },
+      "url": "https://x.com/ThePatriotOasis/status/2126512520781263155",
+      "added_on": "2026-11-28",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created May 2021 (372,164 followers, following 5,874). Interactions (296) are 0.08% of followers and 7.52% of views (3,934). Account created May 2021. Interactions are only 0.08% of followers, and reposts (71) are high relative to replies (8): low organic reach for its size."
+      },
+      "audience_sample": "Few replies (8), mixed, including “JD’s attempt to lecture people on citizenship came back to bite him.” No prominent accounts."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 8:45 AM PT",
+      "source": "Sarah Longwell (The Bulwark)",
+      "handle": "SarahLongwell25",
+      "type": "X post",
+      "followers": 177746,
+      "theme": "Ukraine / Russia talks (recirculated clip)",
+      "summary": "Bulwark founder and publisher (177,746 followers), quoting a clip of Vance saying “The Russians want certain territory… The Ukrainians want security guarantees”: “Maybe you think JD Vance sounds reasonable here… But if I wanted my neighbor’s house. And stormed in, armed to the teeth, and demanded they give it to me. You’d call the cops… Not start a negotiation.” The clip it quotes (posted Nov 26 by @GMCNews24, an account created November 2026; 683K views but only 331 likes) links to an @atrupar video from Aug 20, 2025, so the remarks appear to date from August 2025 rather than this week.",
+      "engagement": {
+        "likes": 2950,
+        "reposts": 617,
+        "replies": 106,
+        "quotes": 19,
+        "bookmarks": 70,
+        "views": 49310,
+        "interactions": 3692,
+        "engagement_ex_replies": 3586,
+        "followers": 177746,
+        "engagement_rate_vs_followers_pct": 2.08,
+        "reply_to_like_pct": 3.6,
+        "engagement_rate_vs_views_pct": 7.49
+      },
+      "url": "https://x.com/SarahLongwell25/status/2126356627737755886",
+      "added_on": "2026-11-28",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created August 2012 (177,746 followers, following 1,894). Interactions (3,692) are 2.08% of followers and 7.49% of views (49,310). Established account (created August 2012). Reposts (617) and likes (2,950) are consistent with her usual reach."
+      },
+      "audience_sample": "Replies were not sampled separately; her post was widely reposted under the clip’s quote chain. Other prominent quoters of the same clip: John Harwood (503K), Yaroslav Trofimov (@yarotrof, 168K, WSJ chief foreign-affairs correspondent, per his bio), Nick Reeves (67K)."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 9:08 AM PT",
+      "source": "John Harwood",
+      "handle": "JohnJHarwood",
+      "type": "X post",
+      "followers": 503518,
+      "theme": "Ukraine / Russia talks (recirculated clip)",
+      "summary": "Journalist (503,518 followers), quoting the same clip: “the crux of the negotiations is that the corrupt president Vance serves is trying to betray Ukraine and the entire free world by pressuring them to accept the territorial aggression of our Russian adversaries.” The clip it quotes (posted Nov 26 by @GMCNews24, an account created November 2026; 683K views but only 331 likes) links to an @atrupar video from Aug 20, 2025, so the remarks appear to date from August 2025 rather than this week.",
+      "engagement": {
+        "likes": 1077,
+        "reposts": 312,
+        "replies": 56,
+        "quotes": 20,
+        "bookmarks": 14,
+        "views": 27456,
+        "interactions": 1465,
+        "engagement_ex_replies": 1409,
+        "followers": 503518,
+        "engagement_rate_vs_followers_pct": 0.29,
+        "reply_to_like_pct": 5.2,
+        "engagement_rate_vs_views_pct": 5.34
+      },
+      "url": "https://x.com/JohnJHarwood/status/2126362599029911627",
+      "added_on": "2026-11-28",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created March 2011 (503,518 followers, following 2,383). Interactions (1,465) are 0.29% of followers and 5.34% of views (27,456). Established account (created March 2011). Engagement (1,077 likes, 27K views) is modest for his follower count."
+      },
+      "audience_sample": "Few replies (56); not sampled in depth. Reposted under the clip’s quote chain."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 5:59 PM PT",
+      "source": "News to Remember",
+      "handle": "allchronology",
+      "type": "X post",
+      "followers": 41641,
+      "theme": "Ukraine / Russia talks (recirculated clip)",
+      "summary": "Pro-Ukraine news account (41,641 followers; below the 50K threshold but included as the day’s most-engaged critical Vance post, at 11K likes): “Dear JD Vance, You just said that ‘America isn’t obligated to stand by Ukraine because they aren’t in a formal alliance.’ You might want to look up the Budapest Memorandum of 1994… Ukraine gave up its nuclear arsenal in exchange for security assurances, including from the United States.” The post does not say when or where Vance made the remark.",
+      "engagement": {
+        "likes": 11040,
+        "reposts": 4306,
+        "replies": 393,
+        "quotes": 201,
+        "bookmarks": 270,
+        "views": 84137,
+        "interactions": 15940,
+        "engagement_ex_replies": 15547,
+        "followers": 41641,
+        "engagement_rate_vs_followers_pct": 38.28,
+        "reply_to_like_pct": 3.6,
+        "engagement_rate_vs_views_pct": 18.95
+      },
+      "url": "https://x.com/allchronology/status/2126496084272783635",
+      "added_on": "2026-11-28",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created January 2023 (41,641 followers, following 4,658). Interactions (15,940) are 38.28% of followers and 18.95% of views (84,137). Account created January 2023. Reposts (4,306) are very high relative to followers (10%) and views (84K). That signals heavy amplification, possibly by pro-Ukraine networks; heuristic only."
+      },
+      "audience_sample": "Replies were mixed. Many agreed (“the most ignorant VP we’ve ever had”; one self-described Republican: “JD and Trump are idiots… Republicans need new leadership”); many pushed back that the memorandum “isn’t a formal treaty,” was “never ratified,” or that the arsenal was Soviet. No prominent accounts in the replies sampled."
+    },
+    {
+      "date": "2026-11-28",
+      "datetime_pt": "2026-11-28 2:43 AM PT",
+      "source": "Nick Reeves",
+      "handle": "nickreeves9876",
+      "type": "X post",
+      "followers": 67207,
+      "theme": "Ukraine / Russia talks (recirculated clip)",
+      "summary": "Pro-EU, NAFO-aligned commentator (67,207 followers), quoting the clip: “Vance is clueless. The only reason Russia is interested in bits of Ukraine is because it sees them as stepping stones to the conquest of the whole of Ukraine.” He also posted “Peter Thiel’s tool, JD Vance… Vatnik Vance” (Nov 28). The clip it quotes (posted Nov 26 by @GMCNews24, an account created November 2026; 683K views but only 331 likes) links to an @atrupar video from Aug 20, 2025, so the remarks appear to date from August 2025 rather than this week.",
+      "engagement": {
+        "likes": 105,
+        "reposts": 45,
+        "replies": 11,
+        "quotes": 0,
+        "bookmarks": 3,
+        "views": 946,
+        "interactions": 161,
+        "engagement_ex_replies": 150,
+        "followers": 67207,
+        "engagement_rate_vs_followers_pct": 0.24,
+        "reply_to_like_pct": 10.5,
+        "engagement_rate_vs_views_pct": 17.02
+      },
+      "url": "https://x.com/nickreeves9876/status/2126628127132561621",
+      "added_on": "2026-11-28",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created June 2016 (67,207 followers, following 33,287). Interactions (161) are 0.24% of followers and 17.02% of views (946). Account created June 2016 and follows 33,287 (follow-back pattern). Reposts (45) are high relative to likes (105)."
+      },
+      "audience_sample": "Few replies (11), mostly agreeing. No prominent accounts."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 11:26 AM PT",
+      "source": "GRANDPA’s FREE ADVICE",
+      "handle": "GOP_is_Gutless",
+      "type": "X post",
+      "followers": 194384,
+      "theme": "2028 / Rubio vs. Vance polls",
+      "summary": "MAGA-identifying account (194,384 followers) presenting the AtlasIntel poll as “BREAKING: Marco Rubio Takes Lead Over JD Vance” (Rubio 45.6, Vance 32.9, DeSantis 4.5). The post itself gives the Oct 28–Nov 1 field dates, so the poll predates the midterms; it notes that “other surveys have shown different results” and asks readers whether they prefer a Rubio–Vance or Vance–Rubio ticket.",
+      "engagement": {
+        "likes": 333,
+        "reposts": 71,
+        "replies": 149,
+        "quotes": 5,
+        "bookmarks": 5,
+        "views": 5343,
+        "interactions": 558,
+        "engagement_ex_replies": 409,
+        "followers": 194384,
+        "engagement_rate_vs_followers_pct": 0.29,
+        "reply_to_like_pct": 44.7,
+        "engagement_rate_vs_views_pct": 10.44
+      },
+      "url": "https://x.com/GOP_is_Gutless/status/2126397143887839356",
+      "added_on": "2026-11-28",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created June 2023 (194,384 followers, following 37,527). Interactions (558) are 0.29% of followers and 10.44% of views (5,343). Account created June 2023 and follows 37,527 (follow-back pattern). Replies (149) are 45% of likes (333) on 5,343 views, an engagement-bait question format."
+      },
+      "audience_sample": "Replies split between Rubio and Vance, with some urging a joint ticket either way. No prominent accounts."
+    },
+    {
+      "date": "2026-11-28",
+      "datetime_pt": "2026-11-28 3:45 AM PT",
+      "source": "Dr. Joseph Ford Cotto",
+      "handle": "JosephFordCotto",
+      "type": "X post",
+      "followers": 126064,
+      "theme": "2028 / electability",
+      "summary": "Conservative commentator (126,064 followers) continuing a series of poll-style posts: “I’d much rather Marco Rubio — not J.D. Vance — be the GOP’s 2028 nominee. Do you agree?” Related posts the same day: “J.D. Vance wouldn’t be a good president. Marco Rubio would be a great one” and “J.D. Vance would probably lose to Kamala Harris in 2028.”",
+      "engagement": {
+        "likes": 17,
+        "reposts": 2,
+        "replies": 10,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 798,
+        "interactions": 29,
+        "engagement_ex_replies": 19,
+        "followers": 126064,
+        "engagement_rate_vs_followers_pct": 0.02,
+        "reply_to_like_pct": 58.8,
+        "engagement_rate_vs_views_pct": 3.63
+      },
+      "url": "https://x.com/JosephFordCotto/status/2126643517661323665",
+      "added_on": "2026-11-28",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created June 2020 (126,064 followers, following 98,428). Interactions (29) are 0.02% of followers and 3.63% of views (798). Account created June 2020 and follows 98,428 (follow-back pattern). Very low engagement (17 likes, 798 views) for 126K followers, and identical text was reposted on a schedule (posts on the hour and at :15/:45)."
+      },
+      "audience_sample": "Ten replies, split. No prominent accounts."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 10:11 PM PT",
+      "source": "Bill Mitchell",
+      "handle": "mitchellvii",
+      "type": "X post",
+      "followers": 507156,
+      "theme": "2028 / Rubio vs. Vance",
+      "summary": "Pro-Trump host (YourVoice America; 507,156 followers) making the case for Rubio: he “will be acceptable to the establishment GOP… a bridge between kingdoms,” could “attract Hispanics, young voters and women,” and DeSantis “would make an excellent VP.” On Vance: “I just don’t feel like Vance wants the job. He has young children. I sense Trump is leaning more towards Rubio.”",
+      "engagement": {
+        "likes": 1076,
+        "reposts": 112,
+        "replies": 337,
+        "quotes": 22,
+        "bookmarks": 67,
+        "views": 63719,
+        "interactions": 1547,
+        "engagement_ex_replies": 1210,
+        "followers": 507156,
+        "engagement_rate_vs_followers_pct": 0.31,
+        "reply_to_like_pct": 31.3,
+        "engagement_rate_vs_views_pct": 2.43
+      },
+      "url": "https://x.com/mitchellvii/status/2126559632835448892",
+      "added_on": "2026-11-28",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created December 2008 (507,156 followers, following 19,422). Interactions (1,547) are 0.31% of followers and 2.43% of views (63,719). Long-standing account (created December 2008). Replies (337) are about 31% of likes (1,076), a discussion-heavy pattern."
+      },
+      "audience_sample": "Replies were split. Some backed Rubio; others defended Vance or attacked Rubio as establishment. No prominent accounts in the replies seen."
     }
   ],
-  "last_updated_pt": "November 27, 2026, 8:16 AM PT"
+  "last_updated_pt": "November 28, 2026, 8:24 AM PT"
 }
