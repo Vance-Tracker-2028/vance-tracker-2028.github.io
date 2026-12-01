@@ -1,7 +1,7 @@
 {
   "title": "Rival watch",
-  "last_updated": "2026-11-28",
-  "last_updated_pt": "November 28, 2026, 8:24 AM PT",
+  "last_updated": "2026-12-01",
+  "last_updated_pt": "December 1, 2026, 8:28 AM PT",
   "timezone": "America/Los_Angeles",
   "method": "The top five Republican 2028 contenders by the tracker’s national primary polling average (polls_2028.json), re-ranked each update. Vance, Rubio and DeSantis are ranked by the simple average across all opened polls (every poll reports them). Places 4–5 are ranked by each candidate’s mean share among only the opened polls that reported him (n shown), because most polls do not report minor candidates; Donald Trump (constitutionally barred) is excluded. Stance on each item is toward that rival, not toward Vance. Only items actually opened are listed; favorability is shown only where a poll was opened.",
   "ranking": [
@@ -53,7 +53,7 @@
       "poll_average": 30.6,
       "n_polls": 8,
       "role": "Secretary of State",
-      "momentum": "Holding at 30.6 (Vance 34.1). Nov 27–28: Trump told the New York Post that he wants to “see how it all plays out” on 2028 and doesn’t expect a surprise contender; the Post noted Rubio’s “stock has been rising since the midterms.” Bill Mitchell (507K) argued Rubio “could build the broadest victory coalition” (1,076 likes). Pro-Rubio posts recirculating the pre-midterm AtlasIntel poll kept spreading. No new national poll.",
+      "momentum": "Holding at 30.6 (Vance 34.1, 8 national polls). Nov 29–30: CNN’s Scott Jennings said “nobody has outkicked their coverage more than Marco Rubio” in rising political stock; Rep. Don Bacon (R-Neb.) told the NYT Rubio has “a foot on MAGA and a foot on Reagan”; a New York-only Honan poll had Rubio 34, Vance 22. Joseph Ford Cotto (126K) kept posting “Rubio would be better than Vance.” Trump’s Nov 29 golf-round remarks about Vance drew a Rubio-vs-Vance framing from several outlets. No new national poll.",
       "favorability": {
         "pollster": "Ipsos / Reuters",
         "dates": "2026-11-14 to 2026-11-17",
@@ -67,6 +67,71 @@
         "note": "From polls.json (same-poll comparison with Vance: 35 / 53). Not refreshed this update."
       },
       "items": [
+        {
+          "date": "2026-11-29",
+          "source": "CNN “State of the Union” (Scott Jennings) via Mediaite",
+          "handle": "Mediaite",
+          "followers": 163128,
+          "stance": "supportive",
+          "summary": "Jennings (969,517 followers) said Rubio “has articulated a real world view that is unifying, I think, among lots of wings of the Republican Party… nobody, nobody has outkicked their coverage more than Marco Rubio in terms of his political stock rising with all corners of the party,” and that he is “up to the challenge” of separating from the administration. He added that anyone in the administration planning a 2028 run “would probably resign.”",
+          "engagement": {
+            "likes": 38,
+            "reposts": 10,
+            "replies": 20,
+            "quotes": 8,
+            "views": 24595,
+            "engagement_rate_vs_followers_pct": 0.05
+          },
+          "url": "https://www.mediaite.com/media/news/scott-jennings-suggests-2028-gop-hopefuls-such-as-vance-and-rubio-should-resign-from-trump-wh-the-american-people-are-going-to-want-some-separation/",
+          "added_on": "2026-12-01"
+        },
+        {
+          "date": "2026-11-29",
+          "source": "Daily Mail (James Gordon), quoting Rep. Don Bacon to the NYT",
+          "handle": "RepDonBacon",
+          "followers": 97765,
+          "stance": "supportive",
+          "summary": "Bacon (R-Neb.) said Rubio could bridge Trump’s supporters and traditional Republicans with “a foot on MAGA and a foot on Reagan,” and that Vance “isn’t even MAGA.” Engagement figures not available (article).",
+          "engagement": null,
+          "url": "https://www.dailymail.com/news/article-16331491/Trump-golf-meeting-JD-Vance-president-laughs-support-2028.html",
+          "added_on": "2026-12-01"
+        },
+        {
+          "date": "2026-11-30",
+          "source": "OSZ (relaying Honan Strategy Group / New York Post)",
+          "handle": "OpenSourceZone",
+          "followers": 60938,
+          "stance": "news",
+          "summary": "Rubio leads in the Honan Strategy Group New York likely Republican primary voters (263 LV, fielded Oct 29–Nov 29; ±6 points): Rubio 34, Vance 22, DeSantis 16, Trump Jr. 3, Cruz 3, Haley 2. Single-state poll; not in the national average.",
+          "engagement": {
+            "likes": 292,
+            "reposts": 24,
+            "replies": 22,
+            "quotes": 5,
+            "views": 17822,
+            "engagement_rate_vs_followers_pct": 0.56
+          },
+          "url": "https://x.com/OpenSourceZone/status/2127476414438047978",
+          "added_on": "2026-12-01"
+        },
+        {
+          "date": "2026-11-29",
+          "source": "Dr. Joseph Ford Cotto",
+          "handle": "JosephFordCotto",
+          "followers": 126006,
+          "stance": "supportive",
+          "summary": "Repeated poll-style post: “Marco Rubio would be better for Republicans than JD Vance in 2028. Do you agree?” (five near-identical variants in 12 hours; low engagement for the follower count).",
+          "engagement": {
+            "likes": 78,
+            "reposts": 7,
+            "replies": 10,
+            "quotes": 0,
+            "views": 1801,
+            "engagement_rate_vs_followers_pct": 0.08
+          },
+          "url": "https://x.com/JosephFordCotto/status/2127002134851830128",
+          "added_on": "2026-12-01"
+        },
         {
           "date": "2026-11-27",
           "source": "New York Post (Steven Nelson, Emily Goodin, Marisa Schultz)",
@@ -335,9 +400,27 @@
       "poll_average": 12.9,
       "n_polls": 8,
       "role": "Governor of Florida (term-limited; leaves office January 2027)",
-      "momentum": "Steady at 12.9 (8 polls). Bill Mitchell (507K) again cast him as Rubio’s running mate: “DeSantis’ path to the presidency likely runs through being Rubio’s VP.” Kalshi markets (Nov 27) had him at 16% for the nomination. No new poll or major news opened.",
+      "momentum": "Steady at 12.9 (8 national polls). Honan’s New York poll had him third at 16 (Rubio 34, Vance 22). No other DeSantis item opened this update; search summaries mention an Axios report of a book project and a planned think tank, but those pages were not opened.",
       "favorability": null,
       "items": [
+        {
+          "date": "2026-11-30",
+          "source": "OSZ (relaying Honan Strategy Group / New York Post)",
+          "handle": "OpenSourceZone",
+          "followers": 60938,
+          "stance": "news",
+          "summary": "DeSantis is third in the Honan Strategy Group New York likely Republican primary voters (263 LV, fielded Oct 29–Nov 29; ±6 points): Rubio 34, Vance 22, DeSantis 16, Trump Jr. 3, Cruz 3, Haley 2. Single-state poll; not in the national average.",
+          "engagement": {
+            "likes": 292,
+            "reposts": 24,
+            "replies": 22,
+            "quotes": 5,
+            "views": 17822,
+            "engagement_rate_vs_followers_pct": 0.56
+          },
+          "url": "https://x.com/OpenSourceZone/status/2127476414438047978",
+          "added_on": "2026-12-01"
+        },
         {
           "date": "2026-11-27",
           "source": "Bill Mitchell",
@@ -465,9 +548,27 @@
       "poll_average": 5.3,
       "n_polls": 3,
       "role": "Businessman; podcast host",
-      "momentum": "Flat: average 5.3 (3 polls). No notable large-account 2028 items opened this update.",
+      "momentum": "Flat: average 5.3 (3 polls). Honan’s New York poll had him at 3. No notable large-account 2028 item opened this update.",
       "favorability": null,
       "items": [
+        {
+          "date": "2026-11-30",
+          "source": "OSZ (relaying Honan Strategy Group / New York Post)",
+          "handle": "OpenSourceZone",
+          "followers": 60938,
+          "stance": "news",
+          "summary": "Trump Jr. is at 3 in the Honan Strategy Group New York likely Republican primary voters (263 LV, fielded Oct 29–Nov 29; ±6 points): Rubio 34, Vance 22, DeSantis 16, Trump Jr. 3, Cruz 3, Haley 2. Single-state poll; not in the national average.",
+          "engagement": {
+            "likes": 292,
+            "reposts": 24,
+            "replies": 22,
+            "quotes": 5,
+            "views": 17822,
+            "engagement_rate_vs_followers_pct": 0.56
+          },
+          "url": "https://x.com/OpenSourceZone/status/2127476414438047978",
+          "added_on": "2026-12-01"
+        },
         {
           "date": "2026-11-25",
           "source": "Kalshi Politics",
@@ -494,7 +595,7 @@
       "poll_average": 4.0,
       "n_polls": 2,
       "role": "Secretary of Health and Human Services",
-      "momentum": "Flat: average 4.0 (2 polls). No 2028 items opened. As HHS secretary he posted that opioid deaths are at “their lowest level since 2017” (4.5K likes, Nov 27).",
+      "momentum": "Flat: average 4.0 (2 polls). No 2028 item opened this update.",
       "favorability": null,
       "items": [
         {
@@ -554,5 +655,5 @@
       ]
     }
   ],
-  "ranking_note": "Nov 28, 2026: unchanged; no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). The pre-midterm AtlasIntel poll kept recirculating on X as “new” and is not added. Nov 27, 2026: unchanged — no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A pre-midterm AtlasIntel poll (Oct 28–Nov 1; Rubio 45.6, Vance 32.9) recirculated on X as “new” and is not added; the Notre Dame College Republicans straw poll (McEntee 43, Vance 12) is not a scientific poll. Stephen Miller is not listed in any opened poll. Nov 26, 2026: unchanged — no new national 2028 GOP primary poll found (RCP favorability and Hill/DDHQ pages re-opened; web search for new primary polls returned only polls already logged). Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). Stephen Miller is not listed in any opened poll. Nov 25, 2026: unchanged — no new national 2028 GOP primary poll. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A new Arizona-only Riparian Research poll (Rubio 48.8, Vance 24.9, DeSantis 14.2) is not part of the national average. Stephen Miller is not listed in any opened poll. Nov 24, 2026: first ranking. Order unchanged at the top (Vance, Rubio, DeSantis). Adding the Rainey Center poll moved the averages to Vance 34.1 (33.9), Rubio 30.6 (31.6), DeSantis 12.9 (13.3). Trump Jr. (5.3%, 3 polls) and RFK Jr. (4.0%, 2 polls) fill places 4–5; Ted Cruz is next (2.7%, 3 polls). Stephen Miller is not listed in any opened poll."
+  "ranking_note": "Dec 1, 2026: unchanged; no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A New York-only Honan Strategy Group poll (Rubio 34, Vance 22, DeSantis 16) is a single-state sample and is not in the average. RCP’s own 2028 average (Oct 31–Nov 16, opened this run) is Rubio 35.4, Vance 34.0, DeSantis 10.2. Nov 28, 2026: unchanged; no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). The pre-midterm AtlasIntel poll kept recirculating on X as “new” and is not added. Nov 27, 2026: unchanged — no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A pre-midterm AtlasIntel poll (Oct 28–Nov 1; Rubio 45.6, Vance 32.9) recirculated on X as “new” and is not added; the Notre Dame College Republicans straw poll (McEntee 43, Vance 12) is not a scientific poll. Stephen Miller is not listed in any opened poll. Nov 26, 2026: unchanged — no new national 2028 GOP primary poll found (RCP favorability and Hill/DDHQ pages re-opened; web search for new primary polls returned only polls already logged). Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). Stephen Miller is not listed in any opened poll. Nov 25, 2026: unchanged — no new national 2028 GOP primary poll. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A new Arizona-only Riparian Research poll (Rubio 48.8, Vance 24.9, DeSantis 14.2) is not part of the national average. Stephen Miller is not listed in any opened poll. Nov 24, 2026: first ranking. Order unchanged at the top (Vance, Rubio, DeSantis). Adding the Rainey Center poll moved the averages to Vance 34.1 (33.9), Rubio 30.6 (31.6), DeSantis 12.9 (13.3). Trump Jr. (5.3%, 3 polls) and RFK Jr. (4.0%, 2 polls) fill places 4–5; Ted Cruz is next (2.7%, 3 polls). Stephen Miller is not listed in any opened poll."
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-12-01",
   "timezone": "America/Los_Angeles",
   "entries": [
     {
@@ -4110,7 +4110,378 @@
         "evidence": "Heuristic only, not proof. Account created December 2008 (507,156 followers, following 19,422). Interactions (1,547) are 0.31% of followers and 2.43% of views (63,719). Long-standing account (created December 2008). Replies (337) are about 31% of likes (1,076), a discussion-heavy pattern."
       },
       "audience_sample": "Replies were split. Some backed Rubio; others defended Vance or attacked Rubio as establishment. No prominent accounts in the replies seen."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 7:10 AM PT",
+      "source": "Laura Loomer",
+      "handle": "LauraLoomer",
+      "type": "X post",
+      "followers": 1922263,
+      "theme": "El-Sayed meeting / Tucker Carlson",
+      "summary": "Right-wing activist and commentator (1.92M followers) quoting her own post about Tucker Carlson Network co-founder Neil Patel appearing on a Doha Forum panel: “Imagine calling Tucker Qatarlson your ‘friend’… Between this, and JD Vance’s meeting with Abdul El-Sayed, I am so disgusted… Our choices in 2028 are basically Islam and more Islam. Sucks.” The El-Sayed meeting (Nov 30, Capitol) was described by both offices as “polite” and “productive”; her characterizations of El-Sayed and Carlson are her own claims.",
+      "engagement": {
+        "likes": 634,
+        "reposts": 177,
+        "replies": 52,
+        "quotes": 3,
+        "bookmarks": 9,
+        "views": 21158,
+        "interactions": 866,
+        "engagement_ex_replies": 814,
+        "followers": 1922263,
+        "engagement_rate_vs_followers_pct": 0.05,
+        "reply_to_like_pct": 8.2,
+        "engagement_rate_vs_views_pct": 4.09
+      },
+      "url": "https://x.com/LauraLoomer/status/2127782476336533704",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created March 2012 (1,922,263 followers, following 7,936). Interactions (866) are 0.05% of followers and 4.09% of views (21,158). Long-standing account (created March 2012). Replies are 8% of likes, a modest ratio. Quote-posts are few (3)."
+      },
+      "audience_sample": "Sampled replies were mixed: several defended the meeting (“You think the VP of our government & a Senator should not speak to one another?”), others piled on Carlson or Loomer, and a few agreed. No accounts with 50K+ followers or major-organization ties among the replies and quote-posts opened (X returned only the 25 most recent per query, so this is a sample, not a full read)."
+    },
+    {
+      "date": "2026-11-28",
+      "datetime_pt": "2026-11-28 9:57 PM PT",
+      "source": "Annie (@AnnieForTruth)",
+      "handle": "AnnieForTruth",
+      "type": "X post",
+      "followers": 146730,
+      "theme": "2028 / candidacy doubts",
+      "summary": "Anti-Trump account (bio: #VoteBlue, #SaveOurDemocracy; 146,729 followers) posting a short claim with an attached link or image: “Neither Marco Rubio or JD Vance will be presidential candidates in 2028!” The attachment was not opened, so the basis for the claim is unknown.",
+      "engagement": {
+        "likes": 1336,
+        "reposts": 448,
+        "replies": 104,
+        "quotes": 27,
+        "bookmarks": 9,
+        "views": 7709,
+        "interactions": 1915,
+        "engagement_ex_replies": 1811,
+        "followers": 146730,
+        "engagement_rate_vs_followers_pct": 1.31,
+        "reply_to_like_pct": 7.8,
+        "engagement_rate_vs_views_pct": 24.84
+      },
+      "url": "https://x.com/AnnieForTruth/status/2126918411821482116",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created May 2021 (146,730 followers, following 10,481). Interactions (1,915) are 1.31% of followers and 24.84% of views (7,709). Reposts (448) are about 6% of views (7,709) and likes (1,336) are 17% of views, both unusually high; the account follows 10,481 and has 123K posts and 1.0M likes given. Could be a follow-back/engagement network; no direct bot evidence."
+      },
+      "audience_sample": "Replies (104) not sampled in depth. No prominent accounts seen."
+    },
+    {
+      "date": "2026-11-29",
+      "datetime_pt": "2026-11-29 10:33 PM PT",
+      "source": "Clash Report",
+      "handle": "clashreport",
+      "type": "X post",
+      "followers": 920131,
+      "theme": "Iran / sidelined by Trump",
+      "summary": "Breaking-news account (920,131 followers) relaying CNN’s interview with Iran’s Mohsen Rezaei on Vance’s letter: Vance “made every effort during the Islamabad MoU process and signed it. But Trump came along and disregarded his signature… Trump did not even tolerate him. He sidelined Vance and told him to go deal with the dispute with the Democrats.” This is an Iranian official’s account, relayed without comment; X metadata shows the account withheld in the UAE.",
+      "engagement": {
+        "likes": 641,
+        "reposts": 69,
+        "replies": 9,
+        "quotes": 9,
+        "bookmarks": 97,
+        "views": 133367,
+        "interactions": 728,
+        "engagement_ex_replies": 719,
+        "followers": 920131,
+        "engagement_rate_vs_followers_pct": 0.08,
+        "reply_to_like_pct": 1.4,
+        "engagement_rate_vs_views_pct": 0.55
+      },
+      "url": "https://x.com/clashreport/status/2127289897115341285",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created May 2015 (920,131 followers, following 1). Interactions (728) are 0.08% of followers and 0.55% of views (133,367). Account created May 2015; follows only 1. Bookmarks (97) are high relative to replies (9), typical of a news-relay account. Interactions are very low relative to followers (0.08%) but 0.55% of views."
+      },
+      "audience_sample": "Only 9 replies. No prominent accounts seen."
+    },
+    {
+      "date": "2026-11-29",
+      "datetime_pt": "2026-11-29 4:34 PM PT",
+      "source": "Damaan (@Damaan4u33)",
+      "handle": "Damaan4u33",
+      "type": "X post",
+      "followers": 92888,
+      "theme": "2028 / loyalty",
+      "summary": "Anti-MAGA account (bio: “If you’re Blue, let’s follow each other”; 92,888 followers) on Trump’s answer after golfing with Vance: “Did you talk about supporting him in 2028? Trump: No. JD Vance should be worried that Trump has not shown strong interest in supporting him for president in 2028.” Trump’s remarks match the Daily Mail report (Nov 29).",
+      "engagement": {
+        "likes": 122,
+        "reposts": 35,
+        "replies": 38,
+        "quotes": 2,
+        "bookmarks": 2,
+        "views": 5760,
+        "interactions": 197,
+        "engagement_ex_replies": 159,
+        "followers": 92888,
+        "engagement_rate_vs_followers_pct": 0.21,
+        "reply_to_like_pct": 31.1,
+        "engagement_rate_vs_views_pct": 3.42
+      },
+      "url": "https://x.com/Damaan4u33/status/2127199665766695372",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created July 2015 (92,888 followers, following 39,760). Interactions (197) are 0.21% of followers and 3.42% of views (5,760). Follows 39,760 (follow-back pattern). The same text was posted four times within about three minutes (00:31–00:34 UTC Nov 30, with one-word variations), a copy-paste pattern; reply-to-like ratio is high (31%)."
+      },
+      "audience_sample": "Replies (38) not sampled in depth. No prominent accounts seen."
+    },
+    {
+      "date": "2026-11-29",
+      "datetime_pt": "2026-11-29 3:30 AM PT",
+      "source": "Dr. Joseph Ford Cotto",
+      "handle": "JosephFordCotto",
+      "type": "X post",
+      "followers": 126006,
+      "theme": "2028 / electability",
+      "summary": "Commentator (126,006 followers) continuing his scheduled poll-style posts: “Marco Rubio would be better for Republicans than JD Vance in 2028. Do you agree?” Four near-identical variants (“vastly better,” “better—beyond words,” “supremely better”) and “If Marco Rubio runs against JD Vance in the 2028 GOP primary, then Vance will lose. Bigly” were posted between Nov 28 6:30 PM and Nov 29 6:30 AM PT.",
+      "engagement": {
+        "likes": 78,
+        "reposts": 7,
+        "replies": 10,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1801,
+        "interactions": 95,
+        "engagement_ex_replies": 85,
+        "followers": 126006,
+        "engagement_rate_vs_followers_pct": 0.08,
+        "reply_to_like_pct": 12.8,
+        "engagement_rate_vs_views_pct": 5.27
+      },
+      "url": "https://x.com/JosephFordCotto/status/2127002134851830128",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created June 2020 (126,006 followers, following 99,291). Interactions (95) are 0.08% of followers and 5.27% of views (1,801). Follows 99,291 (follow-back pattern). Very low engagement (78 likes, 1,801 views) for 126K followers, and the text is reposted with small variations at fixed intervals (:15, :30, :45). Reach likely overstates influence."
+      },
+      "audience_sample": "Ten replies, split. No prominent accounts."
+    },
+    {
+      "date": "2026-11-30",
+      "datetime_pt": "2026-11-30 12:40 AM PT",
+      "source": "Furkan Gözükara",
+      "handle": "FurkanGozukara",
+      "type": "X post",
+      "followers": 277443,
+      "theme": "Stephen Miller",
+      "summary": "News-clip curation account (277,443 followers): “Vance and Rubio stood behind Trump for 90 minutes while he called Stephen Miller ‘the most powerful man in the world.’ That’s the 2028 GOP trap in one frame. Beg for Trump’s blessing and voters reject you in November. Break with him and you lose the primary.” Quote-posts his own Miles Taylor relay (“They can’t get the nomination without [Trump’s] blessing, and they can’t win with his blessing”).",
+      "engagement": {
+        "likes": 1,
+        "reposts": 1,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1646,
+        "interactions": 3,
+        "engagement_ex_replies": 2,
+        "followers": 277443,
+        "engagement_rate_vs_followers_pct": 0.0,
+        "reply_to_like_pct": 100.0,
+        "engagement_rate_vs_views_pct": 0.18
+      },
+      "url": "https://x.com/FurkanGozukara/status/2127321813390684228",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created January 2015 (277,443 followers, following 1,288). Interactions (3) are 0.0% of followers and 0.18% of views (1,646). Follows 1,288. Near-zero engagement (1 like, 1,646 views) for 277K followers, so reach is far below follower count."
+      },
+      "audience_sample": "One reply. No prominent accounts."
+    },
+    {
+      "date": "2026-11-30",
+      "datetime_pt": "2026-11-30 6:16 AM PT",
+      "source": "Norm Clark (@Normsmusic)",
+      "handle": "Normsmusic",
+      "type": "X post",
+      "followers": 96353,
+      "theme": "Stephen Miller",
+      "summary": "Substack-promoting account (96,353 followers), apparently sarcastic: “Here’s to the Fourth Reich! Stephen Miller for president in 2028. Trump’s first choice over Nancy Boy Vance and Water Boy Marco. MAGA’s last hope!” Insults Vance and Rubio and frames Miller as Trump’s first choice (the post itself gives no evidence for that).",
+      "engagement": {
+        "likes": 8,
+        "reposts": 2,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 437,
+        "interactions": 14,
+        "engagement_ex_replies": 10,
+        "followers": 96353,
+        "engagement_rate_vs_followers_pct": 0.01,
+        "reply_to_like_pct": 50.0,
+        "engagement_rate_vs_views_pct": 3.2
+      },
+      "url": "https://x.com/Normsmusic/status/2127406462125441243",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Uncertain",
+        "evidence": "Heuristic only, not proof. Account created February 2009 (96,353 followers, following 56,424). Interactions (14) are 0.01% of followers and 3.2% of views (437). Follows 56,424 (follow-back pattern). Very low engagement (8 likes, 437 views) for 96K followers."
+      },
+      "audience_sample": "Four replies. No prominent accounts."
+    },
+    {
+      "date": "2026-11-27",
+      "datetime_pt": "2026-11-27 12:21 PM PT",
+      "source": "Trish Regan",
+      "handle": "trish_regan",
+      "type": "X post",
+      "followers": 711200,
+      "theme": "Nvidia / Huang reinstatement",
+      "summary": "Host of The Trish Regan Show (711,200 followers), Nov 27: “Investors tell me Marco Rubio had a hand in the takedown of America’s top CEO, Jensen Huang. Not a cool move… And JD Vance, who many of us wrote off a week and a half ago? He’s rising from the dead. 2028 just got interesting.” Counters the Rubio-over-Vance narrative; the claim about Rubio is attributed to unnamed investors.",
+      "engagement": {
+        "likes": 375,
+        "reposts": 60,
+        "replies": 129,
+        "quotes": 13,
+        "bookmarks": 38,
+        "views": 139626,
+        "interactions": 577,
+        "engagement_ex_replies": 448,
+        "followers": 711200,
+        "engagement_rate_vs_followers_pct": 0.08,
+        "reply_to_like_pct": 34.4,
+        "engagement_rate_vs_views_pct": 0.41
+      },
+      "url": "https://x.com/trish_regan/status/2126411112719564997",
+      "added_on": "2026-12-01",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created April 2010 (711,200 followers, following 1,980). Interactions (577) are 0.08% of followers and 0.41% of views (139,626). Established account (created April 2010). Reply-to-like ratio 34% suggests discussion, not amplification."
+      },
+      "audience_sample": "Replies (129) not sampled in depth. No prominent accounts seen. (Posted Nov 27, after the last update’s cutoff; missed earlier.)"
+    },
+    {
+      "date": "2026-11-30",
+      "datetime_pt": "2026-11-30 11:07 AM PT",
+      "source": "Vice President JD Vance (@VP)",
+      "handle": "VP",
+      "type": "X post",
+      "followers": 1344658,
+      "theme": "Fraud crackdown / @WHFraudTF",
+      "summary": "Official @VP post: “If you commit fraud against the American people, we will find you and you will be held accountable. Thanks to the @WHFraudTF and our interagency partners for helping us uncover BILLIONS of dollars worth of fraud. We are just getting started!” The post gives no figures or case details; it links an attachment that was not opened. Replies include many demands to look at the administration itself.",
+      "engagement": {
+        "likes": 8499,
+        "reposts": 1581,
+        "replies": 4829,
+        "quotes": 307,
+        "bookmarks": 126,
+        "views": 407147,
+        "interactions": 15216,
+        "engagement_ex_replies": 10387,
+        "followers": 1344658,
+        "engagement_rate_vs_followers_pct": 1.13,
+        "reply_to_like_pct": 56.8,
+        "engagement_rate_vs_views_pct": 3.74
+      },
+      "url": "https://x.com/VP/status/2127479530386600008",
+      "added_on": "2026-12-01",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created January 2025 (1,344,658 followers, following 28). Interactions (15,216) are 1.13% of followers and 3.74% of views (407,147). Official government account. Reply-to-like ratio is very high (57%), consistent with a contested post, not automated amplification."
+      },
+      "audience_sample": "Sampled latest replies were mostly critical or mocking (“Speaking of fraud…”, “The president and his entire administration commit fraud”); I could not rank all 4.8K replies. Only one 12.6K-follower account (@MikeBates) seen. No 50K+ accounts in the sample."
+    },
+    {
+      "date": "2026-11-29",
+      "datetime_pt": "2026-11-29 2:52 PM PT",
+      "source": "Daily Mail (James Gordon)",
+      "handle": null,
+      "type": "article",
+      "followers": null,
+      "theme": "2028 / loyalty",
+      "summary": "Trump “laughed” when asked after a Nov 29 golf round with Vance (West Palm Beach) whether they discussed backing him in 2028: “We just talked general. General things… No we didn’t discuss.” The Mail notes Trump has praised Vance but stopped short of an endorsement, and that Vance blamed the Iran war for the midterm losses, which “reportedly irritated” Trump. It also quotes Rep. Don Bacon (R-Neb., not seeking re-election) telling the NYT that Vance “isn’t even MAGA” and that Rubio, with “a foot on MAGA and a foot on Reagan,” could bridge the party.",
+      "engagement": null,
+      "url": "https://www.dailymail.com/news/article-16331491/Trump-golf-meeting-JD-Vance-president-laughs-support-2028.html",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "n/a",
+        "evidence": "News report; page opened. Not an opinion column; the framing is of the news event. No engagement figures for the article. The @Damaan4u33 relay on X is logged separately."
+      },
+      "audience_sample": "n/a (article)."
+    },
+    {
+      "date": "2026-11-29",
+      "datetime_pt": "2026-11-29 10:01 AM PT",
+      "source": "CNN “State of the Union” (Scott Jennings) via Mediaite (Joe DePaolo)",
+      "handle": "Mediaite",
+      "type": "article",
+      "followers": 163128,
+      "theme": "2028 / separation from Trump",
+      "summary": "CNN commentator Scott Jennings (969,517 followers on X) said on Nov 29: “If I were in the administration and I were going to run in ’28, I would probably resign… it’s hard for a sitting vice president to become president. It’s only happened four times… We have been dominated by one person for a decade. I think the American people are going to want some separation.” He also praised Rubio’s political stock “rising with all corners of the party.” Mediaite headlined it as advice to Vance and Rubio. Mild criticism: framed as strategy advice, not an attack on Vance.",
+      "engagement": {
+        "likes": 38,
+        "reposts": 10,
+        "replies": 20,
+        "quotes": 8,
+        "bookmarks": 7,
+        "views": 24595,
+        "interactions": 76,
+        "engagement_ex_replies": 56,
+        "followers": 163128,
+        "engagement_rate_vs_followers_pct": 0.05,
+        "reply_to_like_pct": 52.6,
+        "engagement_rate_vs_views_pct": 0.31
+      },
+      "url": "https://www.mediaite.com/media/news/scott-jennings-suggests-2028-gop-hopefuls-such-as-vance-and-rubio-should-resign-from-trump-wh-the-american-people-are-going-to-want-some-separation/",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "n/a",
+        "evidence": "News report; page opened. Not an opinion column; the framing is of the news event. Engagement figures are for Mediaite’s X post of the story (https://x.com/Mediaite/status/2127100672055161201)."
+      },
+      "audience_sample": "Mediaite’s post drew 20 replies; none opened were from prominent accounts."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 6:48 AM PT",
+      "source": "Mediaite (Charlie Nash)",
+      "handle": "Mediaite",
+      "type": "article",
+      "followers": 163128,
+      "theme": "Israel / antisemitism accusation",
+      "summary": "Convicted spy turned Israeli politician Jonathan Pollard, interviewed on Rabbi Yonatan Dorfman’s show on Nov 30–Dec 1, called Vance “ignorant white trash” and “an anti-Semitic bigot at heart,” adding “He may have a degree from Harvard… He may be married to an Indian woman, but…” He also urged American Jews to leave the U.S. Mediaite notes Pollard has also attacked Trump, Kushner and Witkoff. The article gives no specific Vance statement behind the accusation.",
+      "engagement": {
+        "likes": 2,
+        "reposts": 1,
+        "replies": 3,
+        "quotes": 1,
+        "bookmarks": 0,
+        "views": 1164,
+        "interactions": 7,
+        "engagement_ex_replies": 4,
+        "followers": 163128,
+        "engagement_rate_vs_followers_pct": 0.0,
+        "reply_to_like_pct": 150.0,
+        "engagement_rate_vs_views_pct": 0.6
+      },
+      "url": "https://www.mediaite.com/politics/convicted-spy-jonathan-pollard-calls-jd-vance-white-trash-and-an-anti-semitic-bigot-a-year-and-a-half-after-meeting-with-trump-admin-official/",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "n/a",
+        "evidence": "News report; page opened. Not an opinion column; the framing is of the news event. Engagement figures are for Mediaite’s X post (https://x.com/Mediaite/status/2127776768283070623). A relay of the clip by @seethroughit2 (31,350 followers) had 1,358 likes and 105K views (below the 50K threshold; not logged)."
+      },
+      "audience_sample": "Mediaite’s post had only 3 replies. No prominent accounts seen."
     }
   ],
-  "last_updated_pt": "November 28, 2026, 8:24 AM PT"
+  "last_updated_pt": "December 1, 2026, 8:28 AM PT"
 }
