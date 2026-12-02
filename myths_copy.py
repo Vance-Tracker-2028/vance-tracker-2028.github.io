@@ -174,6 +174,61 @@ def myths():
                 "Primary evidence is the Sept. 18, 2024 Carlson interview, as quoted in full by both fact-checks. Vance introduced the dog by saying, “this is Atlas, which I found out on the internet a few weeks ago that he’s actually a rent-a-dog that was given to me by the campaign to make me seem like I’m a dog fan.” He then said, “Of course, we got him when he was an 8-week-old puppy,” and that it was “shocking” anyone would think otherwise. A Vance spokesman told PolitiFact the family got Atlas as an 8-week-old puppy in January 2024."
             ),
         },
+        {
+            "slug": "bootstraps-health-care",
+            "n": 4,
+            "title_html": "That JD Vance is a “lefty” who wants socialist health care and turned on the bootstraps story",
+            "title_plain": "That JD Vance is a lefty who wants socialist health care and turned on the bootstraps story",
+            "desc": "What JD Vance actually said at Samford University on Dec. 1, 2026 about bootstraps and health care, set against the criticism from some conservatives, with the C-SPAN recording, NBC News and POLITICO.",
+            "said_short": "After his Dec. 1, 2026 speech at Samford University, some conservative critics said Vance “trashes the conservative movement,” said it was “not conservative,” or sounded like Barack Obama, Bernie Sanders or “hope and change.” Mark Levin wrote, “We don’t need two big-government socialists representing both parties.”",
+            "verdict": "Out of context: he said to celebrate success and help those left behind, and urged Republicans to “get there first” on health care so voters don’t turn to a socialist.",
+            "bullets": [
+                "On bootstraps he said, “We should celebrate success. We can, and we do. But opportunity cannot mean that one person climbs the ladder.” He then told his own story of a mother taken away by police and said “good things came to those who worked hard for them.” (C-SPAN recording.)",
+                "On health care he said Republicans’ “implicit message” is “that only a socialist will address health care costs,” and urged the party to “get there first and fight for American health care for all of our citizens.” (POLITICO.) Press reports say he gave no detailed legislative plan.",
+                "He said the White House push to “fix health care” had been dismissed by Republican congressmen as a “Democrat issue”; a senior White House official told NBC News his remarks are “consistent with what the president believes.”",
+                "Where critics land is a real policy debate: Dana Loesch argued celebrating self-reliance and helping others isn’t “either/or,” and Sen. Eric Schmitt said Vance was “spot on.” This item sets out what was said; it does not rate who is right.",
+            ],
+            "sources_html": (
+                'Primary evidence: <a href="https://archive.org/details/CSPAN2_20261202_033400_Vice_President_JD_Vance_Delivers_Remarks_in_Birmingham_Alabama">C-SPAN2 recording, “Vice President JD Vance Delivers Remarks in Birmingham, Alabama,” Dec. 1, 2026 (archive.org, with transcript)</a> · '
+                '<a href="https://archive.org/details/CSPAN_20261201_232200_Vice_President_JD_Vance_Delivers_Remarks_in_Birmingham_Alabama">C-SPAN, 6:22–7:06 PM ET (archive.org)</a>. '
+                'News reports: <a href="https://www.nbcnews.com/politics/jd-vance/vance-challenges-democrats-republicans-potential-2028-preview-rcna612235">NBC News, Dec. 1, 2026</a> · '
+                '<a href="https://www.politico.com/news/2026/12/01/vance-calls-on-gop-to-fight-for-health-care-for-all-before-a-communist-does-01186960">POLITICO, Dec. 1, 2026</a> · '
+                '<a href="https://www.mixedtimes.com/politics/jd-vance-calls-for-gop-to-support-health-care-for-all-americans">Breitbart report, republished by Mixed Times, Dec. 1, 2026</a>. '
+                'Reaction posts on X: <a href="https://x.com/marklevinshow/status/2127877648877596907">Mark Levin</a> · '
+                '<a href="https://x.com/DLoesch/status/2127841321360478352">Dana Loesch</a> · '
+                '<a href="https://x.com/marcthiessen/status/2127898211675161068">Marc Thiessen</a> · '
+                '<a href="https://x.com/Eric_Schmitt/status/2127864406759334380">Sen. Eric Schmitt</a>. '
+                "This is an “in context” item, not a fact-checker’s rating."
+            ),
+            "said_full": (
+                "<blockquote>Mark R. Levin (@marklevinshow, 5.0M followers), Dec. 1, 2026: “Now Vance trashes the conservative movement, which he does not understand or comprehend. Game on! We don’t need two big-government socialists representing both parties.”</blockquote>\n"
+                '            <p class="who">Others who pushed back: Dana Loesch (1.3M followers) wrote that Vance was “quibbling with Reagan here. Celebrating self-reliance isn’t ‘ignoring’ those still working to BE self-reliant. It’s not an either/or choice.” Marc Thiessen (105,826 followers) quoted the same clip and wrote, “This is not conservative.” Laura Loomer said the speech “was all about ‘hope and change’,” and James Lindsay called it “straight Obama.” '
+                "On the other side, Sen. Eric Schmitt (R-Mo.) told colleagues to watch the speech because Vance is “spot on here.” The widely quoted post of the clip (518K views) carries only the text up to “ignoring those left behind.”</p>"
+            ),
+            "true_full": (
+                "<p>Vance spoke for roughly 45 minutes at Samford University, a Christian college in Homewood, Ala. NBC News called it his first speech since the midterms and “a potential 2028 preview.”</p>\n"
+                "            <p><strong>On bootstraps.</strong> He began with his own childhood: “I remember as a little boy, watching as my own mom was carried away by police officers.” He said he prayed and “knew things would get better because in America, good things came to those who worked hard for them.” Then he said: “Our conservative movement loves to talk about the kid who pulled themselves up by their bootstraps. But that’s actually, in my view, a problem, because if there’s one sin our politics has indulged in over my lifetime, it is celebrating that person who pulls themselves up by their bootstraps while ignoring those left behind. <em>We should celebrate success. We can, and we do.</em> But opportunity cannot mean that one person climbs the ladder. It has to mean the chance for every single American to have a family and to build a life in this country that all of us love.” (C-SPAN transcript.) He also said, “not every poor child from Middletown, Ohio, is going to become the vice president of the United States,” but “every poor child should be able to own a home and start a family.”</p>\n"
+                "            <p><strong>On health care.</strong> He argued that Washington “kills an idea” by labeling it, using the 2016 attacks on Donald Trump’s health plan (Trump said he would not let people “die in the streets”) as the example. He said he sat in the Oval Office as Trump told congressmen to fix health care and they called it a “Democrat issue”: “Well, you know what? We got killed anyways. So maybe we should have just listened to the president… and we should have addressed the health care crisis when we had the chance.” (Breitbart report.) Then, in POLITICO’s quote: “if you tell people that only a communist will lower their health insurance premiums, then eventually they’re going to elect a communist to do the job. For the sake of our country, for the sake of the people that we love, we should get there first and fight for American health care for all of our citizens.”</p>\n"
+                "            <p>The speech did not lay out a detailed health-care bill. One report, from Dissenter News citing The Washington Post, says he suggested sending federal subsidies “straight to Americans instead of giant insurance companies.” It also listed capping credit-card interest rates, a family caregiver tax credit and expanding “Trump accounts.” We have not opened the Post piece, so treat those details as that outlet’s account.</p>\n"
+                "            <p><strong>Not a break with Trump.</strong> NBC News says Vance “repeatedly defended” the president, praised Trump while saying voters want government to “move faster,” and ended the event by imitating Trump’s dance. A senior White House official told NBC: “POTUS has said that he wants results and wants people to feel it. It’s the same thing.”</p>\n"
+                "            <p><strong>What is a fair disagreement.</strong> Whether “health care for all” should mean more government, market reform or something in between is exactly what the critics and Vance’s defenders are arguing about. Talking Points Memo, from the left, called the speech misleading about Trump’s record; some on the right say it departs from Reagan-style conservatism. This page does not settle that. It only corrects the idea that he rejected success stories or proposed socialism in the speech.</p>"
+            ),
+            "timeline": [
+                ("Nov. 21, 2026", "President Trump reposts Sen.-elect Abdul El-Sayed’s (D-Mich.) “TrumpCare” health-care graphic on Truth Social (per Breitbart)."),
+                ("Nov. 30, 2026", "Vance meets El-Sayed on Capitol Hill; both sides describe the conversation as constructive (NBC News)."),
+                ("Dec. 1, 10:20 AM PT", "@greg_price11 posts a 90-second clip of the bootstraps passage; it reaches 518K views. The text of his post ends at “ignoring those left behind.”"),
+                ("Dec. 1, 11:04 AM PT", "Dana Loesch quote-posts the clip: “Vance is quibbling with Reagan here.”"),
+                ("Dec. 1, 12:00 PM PT", "Laura Loomer compares the speech to “hope and change”; James Lindsay quotes the clip with “Wow, straight Obama.”"),
+                ("Dec. 1, 1:08 PM PT", "POLITICO reports on the “get there first” health-care passage."),
+                ("Dec. 1, 1:29 PM PT", "Mark Levin quotes Loesch’s post: “We don’t need two big-government socialists representing both parties.”"),
+                ("Dec. 1, 2:50 PM PT", "Marc Thiessen quote-posts the clip: “This is not conservative.”"),
+                ("Dec. 1, 3:22 PM PT", "C-SPAN airs the full speech (6:22 PM ET); a recording and transcript are archived at archive.org."),
+            ],
+            "evidence": (
+                "The primary record is the C-SPAN2 recording of the full remarks and its machine-made transcript, archived at archive.org. The bootstraps quotes above match that transcript and NBC News’s and The Christian Post’s write-ups. The health-care quotes are from POLITICO’s Dec. 1 report and match Breitbart’s write-up. "
+                "Posts by Mark Levin, Dana Loesch, Marc Thiessen and Eric Schmitt were opened on X on Dec. 1–2, 2026; engagement counts are in the tracker entries. A post by a small account (about 450 followers) that argues Vance himself did not pull himself up by his bootstraps was also seen, but it is not used here: it concerns his biography rather than what he said, and its claims have not been opened or verified."
+            ),
+        },
     ]
 
 
@@ -216,8 +271,8 @@ def myths_page(updated: str) -> str:
         )
 
     intro_more = read_more(
-        "<p>Each card has two columns: <strong>What they said</strong> and <strong>What is true</strong>. Open <strong>Read more</strong> for the full story, the timeline, and the primary evidence. We cite at least two independent fact-checkers or a fact-checker plus a major news organization for every item, and we link the primary evidence those checks used — the book, the interview, or the official record — whenever we opened it.</p>"
-        '<p class="fine">Last updated %s. This page includes only claims that fact-checkers examined as stories about Vance, not fact-checks of statements he made about policy or other people. Snopes appears only where it debunks a smear against him, never as the sole source and never as the referee of a criticism of his record.</p>'
+        "<p>Each card has two columns: <strong>What they said</strong> and <strong>What is true</strong>. Open <strong>Read more</strong> for the full story, the timeline, and the primary evidence. For the fact-check items (Myths 1–3) we cite at least two independent fact-checkers, or a fact-checker plus a major news organization, and link the primary evidence they used. Myth 4 is marked “in context”: it relies on the C-SPAN recording and news reports because the dispute is about how to read a speech.</p>"
+        '<p class="fine">Last updated %s. Myths 1–3 are claims that fact-checkers examined as stories about Vance, not fact-checks of statements he made about policy or other people. Myth 4 is a labeled exception, added because it is about what he said and how it was characterized. Snopes appears only where it debunks a smear against him, never as the sole source and never as the referee of a criticism of his record.</p>'
         % esc(updated)
     )
     claim_more = read_more(

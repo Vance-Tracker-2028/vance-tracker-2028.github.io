@@ -3,6 +3,351 @@
   "timezone": "America/Los_Angeles",
   "entries": [
     {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 10:20 AM PT",
+      "source": "Greg Price",
+      "handle": "greg_price11",
+      "type": "X post",
+      "followers": 525216,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "Conservative commentator (525,216 followers) posted a 90-second clip of Vance’s Dec. 1 Samford University speech with the caption: “The conservative movement loves to talk about the kid who pulled themselves up by their bootstraps. But that, in my view, is a problem. Because if there’s one sin our politics has indulged in over my lifetime, it’s celebrating that person while ignoring those left behind.” The post’s text stops there; in the C-SPAN recording the next lines are, “We should celebrate success. We can, and we do. But opportunity cannot mean that one person climbs the ladder.” This post is the one quoted by Dana Loesch, Marc Thiessen, James Lindsay and others.",
+      "engagement": {
+        "likes": 1324,
+        "reposts": 171,
+        "replies": 471,
+        "quotes": 256,
+        "bookmarks": 314,
+        "views": 518142,
+        "interactions": 2222,
+        "engagement_ex_replies": 1751,
+        "followers": 525216,
+        "engagement_rate_vs_followers_pct": 0.42,
+        "reply_to_like_pct": 35.6,
+        "engagement_rate_vs_views_pct": 0.43
+      },
+      "url": "https://x.com/greg_price11/status/2127830313548021937",
+      "added_on": "2026-12-01",
+      "stance": "originating",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created August 2017 (525,216 followers, following 3,283). Interactions (2,222) are 0.42% of followers and 0.43% of views (518,142). Replies are 35.6% of likes."
+      },
+      "audience_sample": "Replies (471) not sampled in depth. Quote-posts seen in X search ranged from “Wow, straight Obama” (James Lindsay) and “This is not conservative” (Marc Thiessen) to defenders saying Vance was describing the people left behind."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 10:51 AM PT",
+      "source": "Eric Daugherty",
+      "handle": "EricLDaugh",
+      "type": "X post",
+      "followers": 1251085,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "Chief content officer at Right Line News and Florida’s Voice (per bio, 1.25M followers) posted a 101-second clip headed “VP JD Vance tells conservatives to stop just celebrating ‘bootstraps’ stories and fight for EVERY kid left behind,” quoting “Not every poor child from Middletown, Ohio, is going to become the Vice President of the United States!” and “But every poor child SHOULD be able to own a home and start a family in the United States of America, wherever they choose to live.” He added: “Right now the goal HAS to be this country working for Americans first again, NOT FOREIGNERS.” The quotes match the C-SPAN transcript.",
+      "engagement": {
+        "likes": 228,
+        "reposts": 53,
+        "replies": 16,
+        "quotes": 5,
+        "bookmarks": 13,
+        "views": 18217,
+        "interactions": 302,
+        "engagement_ex_replies": 286,
+        "followers": 1251085,
+        "engagement_rate_vs_followers_pct": 0.02,
+        "reply_to_like_pct": 7.0,
+        "engagement_rate_vs_views_pct": 1.66
+      },
+      "url": "https://x.com/EricLDaugh/status/2127837906727559245",
+      "added_on": "2026-12-01",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created August 2016 (1,251,085 followers, following 2,747). Interactions (302) are 0.02% of followers and 1.66% of views (18,217). Replies are 7.0% of likes."
+      },
+      "audience_sample": "Replies not sampled in depth. No bot pattern checked beyond the account-level signals above."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 11:04 AM PT",
+      "source": "Dana Loesch",
+      "handle": "DLoesch",
+      "type": "X post",
+      "followers": 1331404,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "Radio host and author (1.33M followers) quote-posted the Greg Price clip: “Vance is quibbling with Reagan here. Celebrating self-reliance isn’t ‘ignoring’ those still working to BE self-reliant. It’s not an either/or choice.” The criticism is about framing, not about Vance’s health-care remarks. In the same speech, Vance said, “We should celebrate success. We can, and we do.” (C-SPAN recording).",
+      "engagement": {
+        "likes": 678,
+        "reposts": 107,
+        "replies": 117,
+        "quotes": 16,
+        "bookmarks": 30,
+        "views": 75727,
+        "interactions": 918,
+        "engagement_ex_replies": 801,
+        "followers": 1331404,
+        "engagement_rate_vs_followers_pct": 0.07,
+        "reply_to_like_pct": 17.3,
+        "engagement_rate_vs_views_pct": 1.21
+      },
+      "url": "https://x.com/DLoesch/status/2127841321360478352",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created July 2007 (1,331,404 followers, following 4,410). Interactions (918) are 0.07% of followers and 1.21% of views (75,727). Replies are 17.3% of likes."
+      },
+      "audience_sample": "Replies (117) not sampled in depth."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 12:00 PM PT",
+      "source": "Laura Loomer",
+      "handle": "LauraLoomer",
+      "type": "X post",
+      "followers": 1921968,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "Right-wing activist and commentator (1.92M followers) wrote: “Jd Vance’s speech in Alabama today was all about ‘hope and change’. Wow. Where have I heard that before? Any guesses?” — an apparent comparison to Barack Obama’s 2008 slogan; she did not cite a specific passage. Separately, at 12:18 PM PT she posted about Vance’s meeting with El-Sayed; that post is not logged here.",
+      "engagement": {
+        "likes": 3576,
+        "reposts": 416,
+        "replies": 349,
+        "quotes": 30,
+        "bookmarks": 46,
+        "views": 104445,
+        "interactions": 4371,
+        "engagement_ex_replies": 4022,
+        "followers": 1921968,
+        "engagement_rate_vs_followers_pct": 0.23,
+        "reply_to_like_pct": 9.8,
+        "engagement_rate_vs_views_pct": 4.18
+      },
+      "url": "https://x.com/LauraLoomer/status/2127855256252072365",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created March 2012 (1,921,968 followers, following 7,936). Interactions (4,371) are 0.23% of followers and 4.18% of views (104,445). Replies are 9.8% of likes."
+      },
+      "audience_sample": "Replies (349) not sampled in depth."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 12:07 PM PT",
+      "source": "James Lindsay",
+      "handle": "ConceptualJames",
+      "type": "X post",
+      "followers": 568076,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "Author and activist (568,076 followers; bio: “Chief Anti-totalitarianism Officer @NewDiscourses”) quote-posted the Greg Price clip: “Wow, straight Obama.” The comment is about the bootstraps passage only.",
+      "engagement": {
+        "likes": 1381,
+        "reposts": 183,
+        "replies": 104,
+        "quotes": 12,
+        "bookmarks": 106,
+        "views": 83715,
+        "interactions": 1680,
+        "engagement_ex_replies": 1576,
+        "followers": 568076,
+        "engagement_rate_vs_followers_pct": 0.3,
+        "reply_to_like_pct": 7.5,
+        "engagement_rate_vs_views_pct": 2.01
+      },
+      "url": "https://x.com/ConceptualJames/status/2127857143625707733",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created September 2012 (568,076 followers, following 596). Interactions (1,680) are 0.3% of followers and 2.01% of views (83,715). Replies are 7.5% of likes."
+      },
+      "audience_sample": "Replies (104) not sampled in depth. Mark Levin quote-posted this post at 1:42 PM PT with “Yep, JD Vance Obama. Apparently, past adoration for Elizabeth Warren and Bernie Sanders is present.”"
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 12:36 PM PT",
+      "source": "Eric Schmitt",
+      "handle": "Eric_Schmitt",
+      "type": "X post",
+      "followers": 264660,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "U.S. Senator for Missouri (264,660 followers) quote-posted a clip of Vance’s “What people want is quite simple: a doctor they can afford, a house they can buy, a school that helps their kids learn, a system that works for them” passage: “I want to encourage every one of my colleagues in Congress to watch this speech because @JDVance is spot on here. Americans want a system that serves THEM. Not corporate power. Not illegal immigrants. Not USAID. It’s not complicated!”",
+      "engagement": {
+        "likes": 1526,
+        "reposts": 393,
+        "replies": 233,
+        "quotes": 11,
+        "bookmarks": 73,
+        "views": 29909,
+        "interactions": 2163,
+        "engagement_ex_replies": 1930,
+        "followers": 264660,
+        "engagement_rate_vs_followers_pct": 0.82,
+        "reply_to_like_pct": 15.3,
+        "engagement_rate_vs_views_pct": 7.23
+      },
+      "url": "https://x.com/Eric_Schmitt/status/2127864406759334380",
+      "added_on": "2026-12-01",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created January 2010 (264,660 followers, following 2,925). Interactions (2,163) are 0.82% of followers and 7.23% of views (29,909). Replies are 15.3% of likes."
+      },
+      "audience_sample": "Replies (233) not sampled in depth. One reply seen in search, from a small account, accused him of agreeing with Vance’s bootstraps remark; the clip he quoted is a different passage (the “doctor they can afford” section)."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 1:29 PM PT",
+      "source": "Mark R. Levin",
+      "handle": "marklevinshow",
+      "type": "X post",
+      "followers": 5036474,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "Radio host and author (5.04M followers) quote-posted Dana Loesch’s post: “Now Vance trashes the conservative movement, which he does not understand or comprehend. Game on! We don’t need two big-government socialists representing both parties.” Vance’s quoted comment was about the bootstraps story, not a government program. The post does not name the second “big-government socialist.”",
+      "engagement": {
+        "likes": 1383,
+        "reposts": 242,
+        "replies": 152,
+        "quotes": 17,
+        "bookmarks": 55,
+        "views": 53091,
+        "interactions": 1794,
+        "engagement_ex_replies": 1642,
+        "followers": 5036474,
+        "engagement_rate_vs_followers_pct": 0.04,
+        "reply_to_like_pct": 11.0,
+        "engagement_rate_vs_views_pct": 3.38
+      },
+      "url": "https://x.com/marklevinshow/status/2127877648877596907",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created May 2009 (5,036,474 followers, following 1). Interactions (1,794) are 0.04% of followers and 3.38% of views (53,091). Replies are 11.0% of likes."
+      },
+      "audience_sample": "The 25 most recent replies were a sample: roughly half insulted Vance or Levin, a few defended Vance (“He didn’t advocate for government healthcare,” and “He is trying to explain why we lost the midterms and why we lost young voters”), and one reply from @PhilWMagness (54,527 followers) disputed another replier’s argument. No prominent accounts agreed with Levin in the sample. Not a full read."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 1:42 PM PT",
+      "source": "Mark R. Levin",
+      "handle": "marklevinshow",
+      "type": "X post",
+      "followers": 5036474,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "Quote-posted James Lindsay’s “Wow, straight Obama.” post with: “Yep, JD Vance Obama. Apparently, past adoration for Elizabeth Warren and Bernie Sanders is present.” The post does not cite a specific Vance statement for the Warren and Sanders claim. Levin also posted a link to his radio response at 7:07 PM PT (126 likes, 18,820 views; not opened).",
+      "engagement": {
+        "likes": 687,
+        "reposts": 108,
+        "replies": 50,
+        "quotes": 1,
+        "bookmarks": 18,
+        "views": 32460,
+        "interactions": 846,
+        "engagement_ex_replies": 796,
+        "followers": 5036474,
+        "engagement_rate_vs_followers_pct": 0.02,
+        "reply_to_like_pct": 7.3,
+        "engagement_rate_vs_views_pct": 2.61
+      },
+      "url": "https://x.com/marklevinshow/status/2127881021324411088",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created May 2009 (5,036,474 followers, following 1). Interactions (846) are 0.02% of followers and 2.61% of views (32,460). Replies are 7.3% of likes."
+      },
+      "audience_sample": "Replies (50) not sampled in depth."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 2:50 PM PT",
+      "source": "Marc Thiessen",
+      "handle": "marcthiessen",
+      "type": "X post",
+      "followers": 105826,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "Commentator (105,826 followers; bio: “AEI, Fox, WaPo”) quote-posted the Greg Price clip with four words: “This is not conservative.”",
+      "engagement": {
+        "likes": 1096,
+        "reposts": 122,
+        "replies": 329,
+        "quotes": 50,
+        "bookmarks": 60,
+        "views": 122724,
+        "interactions": 1597,
+        "engagement_ex_replies": 1268,
+        "followers": 105826,
+        "engagement_rate_vs_followers_pct": 1.51,
+        "reply_to_like_pct": 30.0,
+        "engagement_rate_vs_views_pct": 1.3
+      },
+      "url": "https://x.com/marcthiessen/status/2127898211675161068",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created March 2009 (105,826 followers, following 2,418). Interactions (1,597) are 1.51% of followers and 1.3% of views (122,724). Replies are 30.0% of likes."
+      },
+      "audience_sample": "The 25 most recent replies were a sample: most criticized Thiessen (several asked who he is to define conservatism; one said, “Deporting tens of millions of illegal aliens so that AMERICANS have the ability to ‘pull themselves up by their bootstraps’ is actually conservative”), and a few agreed with him. Not a full read."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 12:45 PM PT",
+      "source": "NBC News (Henry J. Gomez)",
+      "handle": null,
+      "type": "article",
+      "followers": null,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "News analysis of the 47-minute Samford speech, his first since the midterms. Quotes Vance: “Workers, healthcare, families — those have to be Republican issues in the future. And if they’re not, we’re going to suffer for it,” and “Our conservative movement loves to talk about the kid who pulled themselves up by their bootstraps. But that’s actually, in my view, a problem, because if there’s one sin our politics has indulged in over my lifetime, it is celebrating that person who pulls themselves up by their bootstraps while ignoring those left behind.” NBC reports he was “at times notably pointed with his disdain for certain segments of conservatism,” and that a senior White House official said the comments were consistent with what President Trump believes: “POTUS has said that he wants results and wants people to feel it.”",
+      "engagement": null,
+      "url": "https://www.nbcnews.com/politics/jd-vance/vance-challenges-democrats-republicans-potential-2028-preview-rcna612235",
+      "added_on": "2026-12-01",
+      "stance": "mixed",
+      "authenticity": {
+        "rating": "n/a",
+        "evidence": "News report on a public speech. Vance’s quotes were checked against the C-SPAN recording archived at archive.org (https://archive.org/details/CSPAN2_20261202_033400_Vice_President_JD_Vance_Delivers_Remarks_in_Birmingham_Alabama)."
+      },
+      "audience_sample": "Articles have no reply sample."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 1:08 PM PT",
+      "source": "POLITICO (Alice Miranda Ollstein)",
+      "handle": null,
+      "type": "article",
+      "followers": null,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "Reports that Vance told a packed Samford University crowd the GOP “should have addressed the health care crisis when we had the chance,” and quotes: “Our implicit message, the thing that a lot of our fellow citizens pick up on, is we’re saying that only a socialist will address health care costs. But here’s the thing: if you tell people that only a communist will lower their health insurance premiums, then eventually they’re going to elect a communist to do the job. For the sake of our country, for the sake of the people that we love, we should get there first and fight for American health care for all of our citizens.” A second POLITICO report (5:51 PM ET, Dec. 1) called the speech “a preview of what could be the central message of his own presidential campaign heading into 2028.”",
+      "engagement": null,
+      "url": "https://www.politico.com/news/2026/12/01/vance-calls-on-gop-to-fight-for-health-care-for-all-before-a-communist-does-01186960",
+      "added_on": "2026-12-01",
+      "stance": "mixed",
+      "authenticity": {
+        "rating": "n/a",
+        "evidence": "News report on a public speech. Vance’s quotes were checked against the C-SPAN recording archived at archive.org (https://archive.org/details/CSPAN2_20261202_033400_Vice_President_JD_Vance_Delivers_Remarks_in_Birmingham_Alabama)."
+      },
+      "audience_sample": "Articles have no reply sample."
+    },
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 2:58 PM PT",
+      "source": "Talking Points Memo (Sarah Posner)",
+      "handle": null,
+      "type": "article",
+      "followers": null,
+      "theme": "Samford speech / bootstraps / health care",
+      "summary": "Critical TPM evening briefing headlined “JD Vance Soft-Launches 2028 With a Gaslighting, Jesus-Inflected Speech.” It says the speech was built around three “lies” (labeling, rationalization, distraction), and argues that Vance’s claim that Trump’s health plan was wrongly labeled socialist is misleading because the administration “only presented a plan to trash the Affordable Care Act and gut Medicaid.” That is TPM’s characterization, not a finding; this site has not rated it. TPM also reports that the Samford Black Student Union protested the visit beforehand.",
+      "engagement": null,
+      "url": "https://talkingpointsmemo.com/where-things-stand/jd-vance-soft-launches-2028-with-a-gaslighting-jesus-inflected-speech",
+      "added_on": "2026-12-01",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "n/a",
+        "evidence": "News report on a public speech. Vance’s quotes were checked against the C-SPAN recording archived at archive.org (https://archive.org/details/CSPAN2_20261202_033400_Vice_President_JD_Vance_Delivers_Remarks_in_Birmingham_Alabama)."
+      },
+      "audience_sample": "Articles have no reply sample."
+    },
+    {
       "date": "2026-11-20",
       "datetime_pt": "2026-11-20 7:38 PM PT",
       "source": "Ann Coulter",
@@ -4483,5 +4828,5 @@
       "audience_sample": "Mediaite’s post had only 3 replies. No prominent accounts seen."
     }
   ],
-  "last_updated_pt": "December 1, 2026, 8:28 AM PT"
+  "last_updated_pt": "December 1, 2026, 11:56 PM PT"
 }

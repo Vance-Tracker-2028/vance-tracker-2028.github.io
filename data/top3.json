@@ -1,11 +1,24 @@
 {
   "title": "Top 3 this week",
   "last_updated": "2026-12-01",
-  "last_updated_pt": "December 1, 2026, 8:28 AM PT",
-  "window": "Nov 29–Dec 1, 2026",
+  "last_updated_pt": "December 1, 2026, 11:58 PM PT",
+  "window": "Nov 30–Dec 1, 2026",
   "items": [
     {
       "rank": 1,
+      "date": "2026-12-01",
+      "date_label": "Dec 1, 10:20 AM PT onward",
+      "kind": "Headline",
+      "source": "POLITICO / NBC News",
+      "headline": "Vance’s Samford speech: “We should celebrate success… but opportunity cannot mean that one person climbs the ladder,” and the GOP should “get there first” on health care",
+      "summary": "In his first major speech since the midterms (Samford University, Homewood, Ala.), Vance told Republicans that celebrating the kid who “pulled themselves up by their bootstraps” while ignoring those left behind is “a problem,” and that if the GOP says “only a socialist will address health care costs,” voters will eventually “elect a communist to do the job.” Some on the right pushed back: Mark Levin said Vance “trashes the conservative movement,” Dana Loesch said he was “quibbling with Reagan,” and Marc Thiessen wrote, “This is not conservative.” Sen. Eric Schmitt said Vance is “spot on.” The full context is on Myths, Meet Facts.",
+      "engagement": "Clip post by @greg_price11: 1,324 likes · 171 reposts · 471 replies · 256 quotes · 518.1K views",
+      "url": "https://www.politico.com/news/2026/12/01/vance-calls-on-gop-to-fight-for-health-care-for-all-before-a-communist-does-01186960",
+      "secondary_url": "https://vance-tracker-2028.github.io/myths/bootstraps-health-care.html",
+      "secondary_label": "Myths, Meet Facts: what he actually said"
+    },
+    {
+      "rank": 2,
       "date": "2026-11-30",
       "date_label": "Nov 30, 11:07 AM PT",
       "kind": "Official X post",
@@ -16,19 +29,6 @@
       "url": "https://x.com/VP/status/2127479530386600008",
       "secondary_url": "https://x.com/VP/status/2127527840367448489",
       "secondary_label": "Follow-up @VP post (Nov 30, 2:18 PM PT)"
-    },
-    {
-      "rank": 2,
-      "date": "2026-11-29",
-      "date_label": "Nov 29, 2:52 PM PT",
-      "kind": "Headline",
-      "source": "Daily Mail",
-      "headline": "Trump laughs off 2028 question after a rare round of golf with Vance: “We just talked general things… No we didn’t discuss”",
-      "summary": "After golfing with Vance in West Palm Beach on Nov 29, Trump chuckled when asked if they discussed backing him in 2028. The Mail says Trump has stopped short of an endorsement, and quotes Rep. Don Bacon (R-Neb.) telling the NYT that Vance “isn’t even MAGA” and that Rubio could bridge the party. Sampled X reaction included critics saying Vance “should be worried” (@Damaan4u33, 92.9K).",
-      "engagement": "Article (no engagement figures); X relay by @Damaan4u33: 122 likes · 35 reposts · 38 replies · 5.8K views",
-      "url": "https://www.dailymail.com/news/article-16331491/Trump-golf-meeting-JD-Vance-president-laughs-support-2028.html",
-      "secondary_url": "https://x.com/Damaan4u33/status/2127199665766695372",
-      "secondary_label": "X relay (@Damaan4u33)"
     },
     {
       "rank": 3,
