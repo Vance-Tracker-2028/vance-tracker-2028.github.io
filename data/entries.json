@@ -1,7 +1,39 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "timezone": "America/Los_Angeles",
   "entries": [
+    {
+      "date": "2026-12-01",
+      "datetime_pt": "2026-12-01 7:53 PM PT",
+      "source": "Elisha Miller",
+      "handle": "EJColMill",
+      "type": "X post",
+      "followers": 450,
+      "theme": "Samford speech / bootstraps / college record",
+      "summary": "Gen Z conservative account (450 followers, below this tracker’s usual 50,000-follower bar; logged because it was sent in as a claim to check) quote-posted Greg Price’s clip of the Samford speech: “Btw, JD Vance is not the guy who pulled himself by his bootstraps. He did serve in the marines — which is honorable and should not be dismissed — but… he suggests he only did so to get a free ride in college and openly admitted that he didn’t work a job in college because he ‘deserved a break’ and wasn’t ‘going to work for low wage.’” The opened record does not support those biographical claims: a Marine Corps spokesperson told USA TODAY he served Sept. 22, 2003–Sept. 21, 2007, as a combat correspondent, with a six-month Iraq tour (CNN); he then used the earned G.I. Bill and, in Hillbilly Elegy, wrote that he still had to cover about $20,000 at Ohio State and took a job at the Ohio Statehouse, plus a second job (Columbus Dispatch). The quoted phrases “deserved a break” and “going to work for low wage” were not found in the memoir excerpts opened for this update. The sourced rebuttal is on Myths, Meet Facts: https://vance-tracker-2028.github.io/myths/bootstraps-health-care.html",
+      "engagement": {
+        "likes": 8,
+        "reposts": 0,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1324,
+        "interactions": 11,
+        "engagement_ex_replies": 8,
+        "followers": 450,
+        "engagement_rate_vs_followers_pct": 2.44,
+        "reply_to_like_pct": 37.5,
+        "engagement_rate_vs_views_pct": 0.83
+      },
+      "url": "https://x.com/EJColMill/status/2127974373617209520",
+      "added_on": "2026-12-02",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created March 30, 2024 (450 followers, following 57, 9,205 posts). Interactions (11) are 2.44% of followers and 0.83% of views (1,324). A small, relatively new account with modest engagement; no bot pattern is apparent from the visible metrics, and the audience is far below the usual inclusion bar."
+      },
+      "audience_sample": "Replies (3) not sampled in depth. Included despite the 50,000-follower threshold at the site owner’s request, as a specific biographical claim to check against the record."
+    },
     {
       "date": "2026-12-01",
       "datetime_pt": "2026-12-01 10:20 AM PT",
@@ -4828,5 +4860,5 @@
       "audience_sample": "Mediaite’s post had only 3 replies. No prominent accounts seen."
     }
   ],
-  "last_updated_pt": "December 1, 2026, 11:56 PM PT"
+  "last_updated_pt": "December 2, 2026, 12:08 AM PT"
 }
