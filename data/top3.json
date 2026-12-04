@@ -1,47 +1,47 @@
 {
   "title": "Top 3 this week",
-  "last_updated": "2026-12-02",
-  "last_updated_pt": "December 2, 2026, 12:08 AM PT",
-  "window": "Nov 30–Dec 1, 2026",
+  "last_updated": "2026-12-04",
+  "last_updated_pt": "December 4, 2026, 8:36 AM PT",
+  "window": "Dec 2–4, 2026",
   "items": [
     {
       "rank": 1,
-      "date": "2026-12-01",
-      "date_label": "Dec 1, 10:20 AM PT onward",
+      "date": "2026-12-04",
+      "date_label": "Dec 3 (Rove) – Dec 4, 5:12 AM PT (Vance reply)",
       "kind": "Headline",
-      "source": "POLITICO / NBC News",
-      "headline": "Vance’s Samford speech: “We should celebrate success… but opportunity cannot mean that one person climbs the ladder,” and the GOP should “get there first” on health care",
-      "summary": "In his first major speech since the midterms (Samford University, Homewood, Ala.), Vance told Republicans that celebrating the kid who “pulled themselves up by their bootstraps” while ignoring those left behind is “a problem,” and that if the GOP says “only a socialist will address health care costs,” voters will eventually “elect a communist to do the job.” Some on the right pushed back: Mark Levin said Vance “trashes the conservative movement,” Dana Loesch said he was “quibbling with Reagan,” and Marc Thiessen wrote, “This is not conservative.” Sen. Eric Schmitt said Vance is “spot on.” The full context is on Myths, Meet Facts. A follow-on post claimed he enlisted for a “free ride” and “didn’t work a job in college”; Myth 4 now also lays out the Marine Corps record and the Ohio State jobs documented in Hillbilly Elegy.",
-      "engagement": "Clip post by @greg_price11: 1,324 likes · 171 reposts · 471 replies · 256 quotes · 518.1K views",
-      "url": "https://www.politico.com/news/2026/12/01/vance-calls-on-gop-to-fight-for-health-care-for-all-before-a-communist-does-01186960",
-      "secondary_url": "https://vance-tracker-2028.github.io/myths/bootstraps-health-care.html",
-      "secondary_label": "Myths, Meet Facts: what he actually said"
+      "source": "RealClearPolitics / The Hill / @JDVance",
+      "headline": "Karl Rove: Vance “is not a conservative”; Vance fires back that “Rove just voted Democrat in the Texas senate race”",
+      "summary": "The conservative backlash to the Samford speech kept building. On The Brian Kilmeade Show, Karl Rove called Vance’s “bootstraps” passage “a thinly disguised attack on capitalism and the free market” and said he wants “big government, nanny state populism.” Ben Shapiro (8.8M) had already said Vance is running as a “Bernie Sanders/James Talarico/Elizabeth Warren Democrat.” Vance answered Rove directly on X. The Hill notes Rove never confirmed his Senate vote, though he did back Democrat Jon Rosenthal for Railroad Commissioner after the GOP nominee’s racially charged posts. Mark Levin, Catturd and Jenna Ellis sided against Rove. The full context of the bootstraps line is on Myths, Meet Facts.",
+      "engagement": "@JDVance reply: 8,844 likes · 905 reposts · 1,195 replies · 120 quotes · 387.9K views",
+      "url": "https://www.realclearpolitics.com/republican-party/video/karl-rove-trashes-vances-populist-speech-hes-not-a-conservative-2026-12-03",
+      "secondary_url": "https://x.com/JDVance/status/2128839737763156258",
+      "secondary_label": "Vance’s reply on X (Dec 4)"
     },
     {
       "rank": 2,
-      "date": "2026-11-30",
-      "date_label": "Nov 30, 11:07 AM PT",
+      "date": "2026-12-02",
+      "date_label": "Dec 2, 9:05 AM PT",
       "kind": "Official X post",
-      "source": "@VP",
-      "headline": "Vance on fraud: “If you commit fraud against the American people, we will find you and you will be held accountable… We are just getting started!”",
-      "summary": "Official @VP post thanking the @WHFraudTF and “interagency partners” for helping uncover “BILLIONS of dollars worth of fraud.” The post gives no figures or case details. Its replies ran heavily against it in the latest-25 sample (many turned “fraud” back on the administration), and the reply count is 57% of the like count, which marks a contested post. A same-day @VP follow-up said “Shawty Dred is behind bars because he defrauded our most vulnerable.”",
-      "engagement": "8,499 likes · 1,581 reposts · 4,829 replies · 307 quotes · 407.1K views",
-      "url": "https://x.com/VP/status/2127479530386600008",
-      "secondary_url": "https://x.com/VP/status/2127527840367448489",
-      "secondary_label": "Follow-up @VP post (Nov 30, 2:18 PM PT)"
+      "source": "@JDVance",
+      "headline": "Vance hails UK verdict for silent-prayer veteran: “a huge win for free speech and the Christian faith in the UK”",
+      "summary": "Vance welcomed a UK judge’s decision to overturn army veteran Adam Smith-Connor’s conviction for silently praying, a case he raised in his 2025 Munich Security Conference speech: “I hope this case will stand as the precedent for all future attempts to block free speech.” It was his most-liked post of the week, and its replies were mostly supportive.",
+      "engagement": "30,612 likes · 4,771 reposts · 891 replies · 117 quotes · 680.4K views",
+      "url": "https://x.com/JDVance/status/2128173650909991228",
+      "secondary_url": "https://x.com/ADFIntl/status/2127487023871152585",
+      "secondary_label": "ADF International on the verdict (X)"
     },
     {
       "rank": 3,
-      "date": "2026-12-01",
-      "date_label": "Dec 1, 7:44 AM PT",
+      "date": "2026-12-02",
+      "date_label": "Dec 2, 11:12 AM PT",
       "kind": "Headline",
-      "source": "Fox News",
-      "headline": "Vance and Michigan Sen.-elect El-Sayed meet for a “polite” conversation on health care after bitter campaign attacks",
-      "summary": "After campaign insults (Vance called him a “very, very evil person”), the two met Monday evening (Nov 30). El-Sayed’s office said they discussed “raising kids in the Senate and finding common ground to support working people and improve healthcare”; no agreement was announced. On the right, Laura Loomer (1.9M) said the meeting left her “so disgusted.”",
-      "engagement": "Article (no engagement figures); X relay by @PollTracker2024: 227 likes · 18 reposts · 8 replies · 6 quotes · 41.1K views",
-      "url": "https://www.foxnews.com/politics/el-sayed-vance-meet-polite-conversation-after-bruising-campaign-attacks",
-      "secondary_url": "https://x.com/LauraLoomer/status/2127782476336533704",
-      "secondary_label": "Laura Loomer reaction (X)"
+      "source": "Fox News / Harvard CAPS–Harris",
+      "headline": "Trump says Vance did a “very good job” with his speech on the GOP’s future, as a new Harvard/Harris poll keeps him ahead for 2028",
+      "summary": "Asked about the Samford speech on Dec 2, President Trump said, “I thought he did a very good job.” The same day the November Harvard CAPS/Harris poll (Nov 20–23, 2,150 RV) showed Vance leading among Republicans for the nomination, 37% to Rubio’s 28% (Rubio +7 since October), with Trump Jr. at 17%. A Prolific poll (Nov 30–Dec 1) had Rubio 29.5 and Vance 29.0. The tracker’s 2028 average is now Vance 33.9, Rubio 30.2.",
+      "engagement": "Article (no engagement figures)",
+      "url": "https://www.foxnews.com/politics/trump-says-vance-very-good-job-speech-republican-party-future-after-midterms",
+      "secondary_url": "https://harvardharrispoll.com/press-release-november-2026/",
+      "secondary_label": "Harvard CAPS / Harris November poll"
     }
   ]
 }
