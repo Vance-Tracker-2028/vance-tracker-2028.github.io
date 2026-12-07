@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-07",
   "timezone": "America/Los_Angeles",
   "entries": [
     {
@@ -5600,7 +5600,474 @@
         "evidence": "Heuristic only, not proof. Account created September 2018 (4,032,349 followers, following 10,906). Interactions (648) are 0.02% of followers and 2.17% of views (29,922). Large established account."
       },
       "audience_sample": "Replies and quote-posts not sampled in depth this update; no prominent accounts seen in the posts opened."
+    },
+    {
+      "date": "2026-12-04",
+      "datetime_pt": "2026-12-04 5:49 PM PT",
+      "source": "JD Vance (personal account)",
+      "handle": "JDVance",
+      "type": "X post",
+      "followers": 5559282,
+      "theme": "2028 / campaign-style video",
+      "summary": "Vance’s personal account posted a 1 min 47 s edited video of his Dec 1 Samford University speech (multi-camera, music; lines include “nobody lives in a number. A kid lives on a road at dawn with a backpack and an instrument…”), Friday Dec 4 at 5:49 PM PT, with no caption. Outlets (Indy100, Wisevoter/Raw Story, PoliAlert) and many accounts read it as a soft 2028 launch; Vance has said he will decide on 2028 sometime next year. The post drew 4.7M views but relatively few likes, which critics cited as a “ratio.”",
+      "engagement": {
+        "likes": 7998,
+        "reposts": 740,
+        "replies": 2097,
+        "quotes": 564,
+        "bookmarks": 1586,
+        "views": 4699547,
+        "interactions": 11399,
+        "engagement_ex_replies": 9302,
+        "followers": 5559282,
+        "engagement_rate_vs_followers_pct": 0.21,
+        "reply_to_like_pct": 26.2,
+        "engagement_rate_vs_views_pct": 0.24
+      },
+      "url": "https://x.com/JDVance/status/2129030425356189943",
+      "added_on": "2026-12-07",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created June 2013 (5,559,282 followers, following 1,140). Interactions (11,399) are 0.21% of followers and 0.24% of views (4,699,547). Official account of the Vice President. Replies (2,097) are 26% of likes (7,998) and quote-posts (564) are high, consistent with a contested post; like-to-view rate is low (0.17%)."
+      },
+      "audience_sample": "Replies sampled (25) were overwhelmingly hostile or mocking (“Close to 5 million people viewed this and less than 8000 liked it”; “You will never be elected president”), with a few supportive. Most prominent: @JoJoFromJerz (1.08M; Democratic commentator): “Quit trying to make JD Vance happen. No one likes you… no chance of ever becoming president” (4,972 likes; logged separately). Quote-posts (21 read via search) were mixed: “He’s running for president” (@MattJamesSC, 20.8K), @royermattw (15.3K; Democratic strategist): “a 90 second clip for his campaign X account not so subtly pre-launching his 2028 run,” versus supportive “VP Vance is one of us” (@shoesonplease, 24.3K). No other 50K+ accounts in the samples."
+    },
+    {
+      "date": "2026-12-05",
+      "datetime_pt": "2026-12-05 8:24 AM PT",
+      "source": "Jo (JoJoFromJerz)",
+      "handle": "JoJoFromJerz",
+      "type": "X post",
+      "followers": 1075975,
+      "theme": "2028 / campaign-style video",
+      "summary": "Democratic commentator (1.08M followers; bio: “mom. jersey. dem.”), replying to Vance’s campaign-style video, Dec 5: “Quit trying to make JD Vance happen. No one likes you. Literally, no one likes you. And you have absolutely no chance of ever becoming president of the United States of America. Ever.” Indy100 quoted the post in its write-up of reactions to the video.",
+      "engagement": {
+        "likes": 4972,
+        "reposts": 98,
+        "replies": 71,
+        "quotes": 4,
+        "bookmarks": 11,
+        "views": 82460,
+        "interactions": 5145,
+        "engagement_ex_replies": 5074,
+        "followers": 1075975,
+        "engagement_rate_vs_followers_pct": 0.48,
+        "reply_to_like_pct": 1.4,
+        "engagement_rate_vs_views_pct": 6.24
+      },
+      "url": "https://x.com/JoJoFromJerz/status/2129250469604413766",
+      "added_on": "2026-12-07",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created January 2017 (1,075,975 followers, following 5,231). Interactions (5,145) are 0.48% of followers and 6.24% of views (82,460). Established account (created Jan 2017). The reply drew 4,972 likes, unusually high for a reply, consistent with a pile-on under a viral post."
+      },
+      "audience_sample": "Replies and quote-posts not sampled in depth this update; no prominent accounts seen in the posts opened."
+    },
+    {
+      "date": "2026-12-06",
+      "datetime_pt": "2026-12-06 6:22 AM PT",
+      "source": "Mark Levin",
+      "handle": "marklevinshow",
+      "type": "X post",
+      "followers": 5036181,
+      "theme": "Populism / Qatar / Tucker Carlson",
+      "summary": "Talk-radio host (5.04M followers), Dec 6: “It turns out JD and his influencer cabal are the real RINOs. And globalists (see the gathering in Qatar). And welfare-state socialists.” The Qatar reference is to the Doha Forum, where Tucker Carlson spoke Dec 5–6; Vance had met Qatari and Emirati officials at the White House on Dec 3 about Iran messaging (reported by outlets).",
+      "engagement": {
+        "likes": 5255,
+        "reposts": 858,
+        "replies": 293,
+        "quotes": 22,
+        "bookmarks": 103,
+        "views": 151941,
+        "interactions": 6428,
+        "engagement_ex_replies": 6135,
+        "followers": 5036181,
+        "engagement_rate_vs_followers_pct": 0.13,
+        "reply_to_like_pct": 5.6,
+        "engagement_rate_vs_views_pct": 4.23
+      },
+      "url": "https://x.com/marklevinshow/status/2129582130321858933",
+      "added_on": "2026-12-07",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created May 2009 (5,036,181 followers, following 1). Interactions (6,428) are 0.13% of followers and 4.23% of views (151,941). Long-standing very large account (follows 1). Engagement modest for its size (0.12% of followers); reply-to-like 6%."
+      },
+      "audience_sample": "Quote-posts (24 read) were mostly reposts; most prominent: @hrkbenowen (401K): “I wonder if JD’s ‘influencer cabal’ refers to Tucker Carlson?” Replies sampled (25) were split: some agreed (“Exactly, Mark”; “Trump can’t pick a VP”), others attacked Levin, a number with antisemitic slurs. No other 50K+ accounts."
+    },
+    {
+      "date": "2026-12-06",
+      "datetime_pt": "2026-12-06 6:40 PM PT",
+      "source": "Laura Loomer",
+      "handle": "LauraLoomer",
+      "type": "X post",
+      "followers": 1922859,
+      "theme": "Tucker Carlson / Doha Forum",
+      "summary": "Right-wing activist (1.92M followers), Dec 6 evening PT: “Tucker Qatarlson did tremendous damage to JD Vance today. I am shocked JD doesn’t cut him off.” It caps a weekend of posts tying Vance to Carlson’s Doha Forum appearance: Dec 4 (“What are the odds that right after the Vice President met with senior Qatari officials… his good friend Tucker Qatarlson will be in Doha”; https://x.com/LauraLoomer/status/2128957161778885011, 5,126 likes) and Dec 6 (“It’s truly disqualifying that JD Vance refuses to condemn Tucker’s anti-American behavior”; https://x.com/LauraLoomer/status/2129709911336718346, 2,126 likes). Her characterizations of Carlson are her own claims.",
+      "engagement": {
+        "likes": 5066,
+        "reposts": 468,
+        "replies": 246,
+        "quotes": 20,
+        "bookmarks": 63,
+        "views": 108561,
+        "interactions": 5800,
+        "engagement_ex_replies": 5554,
+        "followers": 1922859,
+        "engagement_rate_vs_followers_pct": 0.3,
+        "reply_to_like_pct": 4.9,
+        "engagement_rate_vs_views_pct": 5.34
+      },
+      "url": "https://x.com/LauraLoomer/status/2129767930892099995",
+      "added_on": "2026-12-07",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created March 2012 (1,922,859 followers, following 7,954). Interactions (5,800) are 0.3% of followers and 5.34% of views (108,561). Established account (created 2012). Reply-to-like 5%; engagement in line with her other posts."
+      },
+      "audience_sample": "Replies sampled (25) were mixed: agreement (“JD is finished in my book”; “Tucker and Vance believe the exact same things”) and pushback (“Your obsession with Qatar is… hilarious”; “Vance definitely has my vote”). No 50K+ accounts among those read."
+    },
+    {
+      "date": "2026-12-06",
+      "datetime_pt": "2026-12-06 9:24 AM PT",
+      "source": "Laura Loomer",
+      "handle": "LauraLoomer",
+      "type": "X post",
+      "followers": 1922859,
+      "theme": "2028 / loyalty",
+      "summary": "Quote-posting coverage of Axios’s Dec 6 report that Vance will avoid emphasizing policy differences with Trump, Loomer wrote: “Obviously this is bullshit. You can’t say JD Vance is trying to not break with President Trump when JD Vance already broke with Trump when he slammed his Iran war decisions the day after the midterms. He breaks with President Trump everyday that he stays silent as his friend…” (Axios, opened: Vance is “never going to distance himself from Trump,” a source close to both men said; Axios notes his post-midterm post attributing losses to the Iran war.)",
+      "engagement": {
+        "likes": 3081,
+        "reposts": 589,
+        "replies": 232,
+        "quotes": 23,
+        "bookmarks": 100,
+        "views": 107613,
+        "interactions": 3925,
+        "engagement_ex_replies": 3693,
+        "followers": 1922859,
+        "engagement_rate_vs_followers_pct": 0.2,
+        "reply_to_like_pct": 7.5,
+        "engagement_rate_vs_views_pct": 3.65
+      },
+      "url": "https://x.com/LauraLoomer/status/2129628111918743559",
+      "added_on": "2026-12-07",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created March 2012 (1,922,859 followers, following 7,954). Interactions (3,925) are 0.2% of followers and 3.65% of views (107,613). Same established account; 3,081 likes, reply-to-like 8%."
+      },
+      "audience_sample": "Replies and quote-posts not sampled in depth this update; no prominent accounts seen in the posts opened."
+    },
+    {
+      "date": "2026-12-06",
+      "datetime_pt": "2026-12-06 8:46 AM PT",
+      "source": "Jenna Ellis",
+      "handle": "realJennaEllis",
+      "type": "X post",
+      "followers": 1131649,
+      "theme": "2028 / loyalty; wealth inequality",
+      "summary": "Senior policy adviser at the American Family Association and radio host (1.13M followers; bio), Dec 6: “The personality cult is not going to transfer to Vance. While some may have believed Trump was above criticism just because he is Trump, that’s not going to work for Vance.” She also posted several critiques of Vance’s Samford “wealth inequality” framing (e.g., Dec 5: “Vance proponents are quoting Jefferson entirely out of context… ‘wealth inequality,’ which is a Democrat talking point”; Dec 6: government “has no legitimate role… to redistribute wealth”).",
+      "engagement": {
+        "likes": 207,
+        "reposts": 7,
+        "replies": 38,
+        "quotes": 4,
+        "bookmarks": 7,
+        "views": 22809,
+        "interactions": 256,
+        "engagement_ex_replies": 218,
+        "followers": 1131649,
+        "engagement_rate_vs_followers_pct": 0.02,
+        "reply_to_like_pct": 18.4,
+        "engagement_rate_vs_views_pct": 1.12
+      },
+      "url": "https://x.com/realJennaEllis/status/2129618477577126341",
+      "added_on": "2026-12-07",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created September 2016 (1,131,649 followers, following 2,419). Interactions (256) are 0.02% of followers and 1.12% of views (22,809). Established account (created 2016). Low engagement for size (0.02%); reply-to-like 18%."
+      },
+      "audience_sample": "Replies and quote-posts not sampled in depth this update; no prominent accounts seen in the posts opened."
+    },
+    {
+      "date": "2026-12-06",
+      "datetime_pt": "2026-12-06 6:33 AM PT",
+      "source": "Aaron Rupar (relaying Sen. John Kennedy)",
+      "handle": "atrupar",
+      "type": "X post",
+      "followers": 1179339,
+      "theme": "Nvidia / Huang reinstatement",
+      "summary": "Journalist (1.18M followers) posted a clip of Sen. John Kennedy (R-La.), Dec 6: “I don’t know whether he did that on his own. It’s more likely the president asked him to… I would like to hear more from the vice president about his statement that an investigation had been completed.” Context (Quartz/CNN, Axios): Huang told a Dec 3 Senate hearing that Vance personally urged Nvidia’s board to reinstate him; Meridian reported Kennedy wants Vance to testify.",
+      "engagement": {
+        "likes": 599,
+        "reposts": 144,
+        "replies": 24,
+        "quotes": 7,
+        "bookmarks": 35,
+        "views": 58536,
+        "interactions": 774,
+        "engagement_ex_replies": 750,
+        "followers": 1179339,
+        "engagement_rate_vs_followers_pct": 0.07,
+        "reply_to_like_pct": 4.0,
+        "engagement_rate_vs_views_pct": 1.32
+      },
+      "url": "https://x.com/atrupar/status/2129584972004524326",
+      "added_on": "2026-12-07",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created April 2011 (1,179,339 followers, following 5,839). Interactions (774) are 0.07% of followers and 1.32% of views (58,536). Established journalist account; ordinary engagement for a news clip (599 likes, 58.5K views)."
+      },
+      "audience_sample": "Replies sampled (25) were mostly critical of Vance and Trump (“What did @JDVance know about Nvidia and when did he know it?”); most prominent: @SundaeDivine (132.6K): “Vance may have just become expendable.” Some read Kennedy as offering Vance an off-ramp."
+    },
+    {
+      "date": "2026-12-06",
+      "datetime_pt": "2026-12-06 7:49 AM PT",
+      "source": "Lesley Abravanel",
+      "handle": "lesleyabravanel",
+      "type": "X post",
+      "followers": 71869,
+      "theme": "Nvidia / Huang reinstatement",
+      "summary": "Columnist and political commentator (71.9K followers; bio: ex-Miami Herald columnist), Dec 6: “Republican Senator John Kennedy just went on national TV, threw JD Vance under the bus over clearing Nvidia CEO Jensen Huang, and said Donald Trump likely told Vance to do it. Even the GOP cannot keep this cover-up straight.” (“Cover-up” is her characterization.)",
+      "engagement": {
+        "likes": 2530,
+        "reposts": 719,
+        "replies": 21,
+        "quotes": 8,
+        "bookmarks": 56,
+        "views": 38429,
+        "interactions": 3278,
+        "engagement_ex_replies": 3257,
+        "followers": 71869,
+        "engagement_rate_vs_followers_pct": 4.56,
+        "reply_to_like_pct": 0.8,
+        "engagement_rate_vs_views_pct": 8.53
+      },
+      "url": "https://x.com/lesleyabravanel/status/2129604272203629030",
+      "added_on": "2026-12-07",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Mixed signals",
+        "evidence": "Heuristic only, not proof. Account created March 2009 (71,869 followers, following 52,063). Interactions (3,278) are 4.56% of followers and 8.53% of views (38,429). Heuristic only. Engagement is very high for the follower count (2,530 likes, 719 reposts on 71.9K followers, 4.5%), and the identical text was reposted verbatim by @by_xubo (26.3K). The account is old (2009) and follows 52K accounts, typical of follow-back networks. Could be organic virality amplified by networks; not proof either way."
+      },
+      "audience_sample": "Replies and quote-posts not sampled in depth this update; no prominent accounts seen in the posts opened."
+    },
+    {
+      "date": "2026-12-06",
+      "datetime_pt": "2026-12-06 7:51 PM PT",
+      "source": "MeidasTouch (relaying Rep. Jared Moskowitz)",
+      "handle": "MeidasTouch",
+      "type": "X post",
+      "followers": 1356270,
+      "theme": "Nvidia / Huang reinstatement",
+      "summary": "Pro-Democratic media network (1.36M followers), Dec 6 evening PT: “Rep. Jared Moskowitz says congressional investigations into the Nvidia scandal could extend to Vice President JD Vance.” Quoted: “Let’s not forget about JD Vance, the vice president here, who is implicated in this because he was the one who led the effort to get Jensen back into Nvidia.” A relay by @FurkanGozukara adds: “We may have to hear from the vice president in committee.”",
+      "engagement": {
+        "likes": 731,
+        "reposts": 217,
+        "replies": 20,
+        "quotes": 4,
+        "bookmarks": 17,
+        "views": 35773,
+        "interactions": 972,
+        "engagement_ex_replies": 952,
+        "followers": 1356270,
+        "engagement_rate_vs_followers_pct": 0.07,
+        "reply_to_like_pct": 2.7,
+        "engagement_rate_vs_views_pct": 2.72
+      },
+      "url": "https://x.com/MeidasTouch/status/2129785832894877947",
+      "added_on": "2026-12-07",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created March 2020 (1,356,270 followers, following 2,312). Interactions (972) are 0.07% of followers and 2.72% of views (35,773). Established media account; ordinary engagement (731 likes, 35.8K views)."
+      },
+      "audience_sample": "Replies and quote-posts not sampled in depth this update; no prominent accounts seen in the posts opened."
+    },
+    {
+      "date": "2026-12-06",
+      "datetime_pt": "2026-12-06 8:46 AM PT",
+      "source": "The Daily Beast (Annabella Rosciglione)",
+      "handle": null,
+      "type": "article",
+      "followers": null,
+      "theme": "Samford speech / populism",
+      "summary": "“Vance’s 2028 Audition Sets Off a GOP Revolt.” Reports that Sens. Tom Cotton, Ted Cruz and Rand Paul warned this week against embracing populist ideas; describes the Samford speech as “edited full of campaign theatrics and posted to his official feeds”; quotes Tim Chapman, president of Advancing American Freedom, to the Washington Post: “He very much thinks his lane to run in is the socially conservative socialist lane… JD is not an economic conservative,” and Cruz: “Are we a small-government, free-market, conservative party, or are we a big-government, nanny-state, protectionist party?” Builds on the Washington Post’s Dec 6 piece (“Debate rages within GOP as Vance embraces populist message ahead of 2028”).",
+      "engagement": null,
+      "url": "https://www.thedailybeast.com/vances-2028-audition-sets-off-a-gop-revolt",
+      "added_on": "2026-12-07",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "n/a",
+        "evidence": "News article; page opened (partially paywalled). Washington Post article opened (paywalled beyond the lede)."
+      },
+      "audience_sample": null
+    },
+    {
+      "date": "2026-12-04",
+      "datetime_pt": "2026-12-04 11:50 AM PT",
+      "source": "Bishop Robert Barron",
+      "handle": "BishopBarron",
+      "type": "X post",
+      "followers": 478596,
+      "theme": "Samford speech / populism (counter)",
+      "summary": "Catholic bishop of Winona-Rochester and Word on Fire founder (479K followers), Dec 4: “I want to speak out in support of Vice President @JDVance’s endorsement of the principle of the universal destination of goods… the undoubted right to private ownership must be coupled with a keen sense of our obligation to the common good.” He followed up Dec 5 (3,456 likes; https://x.com/BishopBarron/status/2129261695206121656) explaining the “common good” in Catholic social teaching. Counters critics who called the speech socialist.",
+      "engagement": {
+        "likes": 3871,
+        "reposts": 466,
+        "replies": 538,
+        "quotes": 130,
+        "bookmarks": 580,
+        "views": 336781,
+        "interactions": 5005,
+        "engagement_ex_replies": 4467,
+        "followers": 478596,
+        "engagement_rate_vs_followers_pct": 1.05,
+        "reply_to_like_pct": 13.9,
+        "engagement_rate_vs_views_pct": 1.49
+      },
+      "url": "https://x.com/BishopBarron/status/2128940123664638333",
+      "added_on": "2026-12-07",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created July 2009 (478,596 followers, following 135). Interactions (5,005) are 1.05% of followers and 1.49% of views (336,781). Established account (2009; follows 135). Strong engagement for size (0.94% of followers); high quote count (130) reflects debate."
+      },
+      "audience_sample": "Replies sampled (25) leaned against the post on economic grounds (“Charity is best… handled by the individual and not at the end of a gun”; “Fuck your Marxist ‘common good’”), with some support (“W Vance, great post”). Quote-posts were mostly reposts of the follow-up and of critics’ Madison/Aquinas quotes. No 50K+ accounts among those read."
+    },
+    {
+      "date": "2026-12-04",
+      "datetime_pt": "2026-12-04 4:17 PM PT",
+      "source": "The Daily Wire (Michael Knowles)",
+      "handle": "realDailyWire",
+      "type": "X post",
+      "followers": 2539515,
+      "theme": "Samford speech / populism (counter)",
+      "summary": "Daily Wire (2.54M followers) clip of host Michael Knowles (1.42M), Dec 4: Vance’s Samford speech “communicated a winning message… This kind of speech will… work electorally much better than a Mitt Romney-style speech saying 40% of Americans are parasites… better than ‘pull yourself up by your bootstraps.’” On Dec 7 Knowles told Fox & Friends Vance “has the winning message on wealth inequality” (https://x.com/realDailyWire/status/2129964331915989363). Notable because Daily Wire co-founder Ben Shapiro was among the speech’s harshest critics (logged Dec 2).",
+      "engagement": {
+        "likes": 298,
+        "reposts": 24,
+        "replies": 137,
+        "quotes": 15,
+        "bookmarks": 71,
+        "views": 117512,
+        "interactions": 474,
+        "engagement_ex_replies": 337,
+        "followers": 2539515,
+        "engagement_rate_vs_followers_pct": 0.02,
+        "reply_to_like_pct": 46.0,
+        "engagement_rate_vs_views_pct": 0.4
+      },
+      "url": "https://x.com/realDailyWire/status/2129007091180564783",
+      "added_on": "2026-12-07",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created October 2015 (2,539,515 followers, following 1,684). Interactions (474) are 0.02% of followers and 0.4% of views (117,512). Media outlet account; reply-to-like 46%, suggesting a contested clip among its audience."
+      },
+      "audience_sample": "Replies and quote-posts not sampled in depth this update; no prominent accounts seen in the posts opened."
+    },
+    {
+      "date": "2026-12-07",
+      "datetime_pt": "2026-12-07 5:14 AM PT",
+      "source": "Laura Ingraham",
+      "handle": "IngrahamAngle",
+      "type": "X post",
+      "followers": 5273201,
+      "theme": "Samford speech / populism (counter)",
+      "summary": "Fox News host (5.27M followers), Dec 7, sharing a WSJ opinion column by Allysia Finley, “JD Vance and the Three Ways He Says Politicians Lie”: “These folk are terrified of Vance.” (Column not opened.)",
+      "engagement": {
+        "likes": 141,
+        "reposts": 20,
+        "replies": 254,
+        "quotes": 16,
+        "bookmarks": 13,
+        "views": 30489,
+        "interactions": 431,
+        "engagement_ex_replies": 177,
+        "followers": 5273201,
+        "engagement_rate_vs_followers_pct": 0.01,
+        "reply_to_like_pct": 180.1,
+        "engagement_rate_vs_views_pct": 1.41
+      },
+      "url": "https://x.com/IngrahamAngle/status/2129927626576076853",
+      "added_on": "2026-12-07",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created June 2009 (5,273,201 followers, following 902). Interactions (431) are 0.01% of followers and 1.41% of views (30,489). Established account. Replies (254) exceed likes (141), a sign the post drew pushback."
+      },
+      "audience_sample": "Replies and quote-posts not sampled in depth this update; no prominent accounts seen in the posts opened."
+    },
+    {
+      "date": "2026-12-06",
+      "datetime_pt": "2026-12-06 8:37 PM PT",
+      "source": "Byron York (Washington Examiner)",
+      "handle": "ByronYork",
+      "type": "X post",
+      "followers": 580146,
+      "theme": "Samford speech / populism",
+      "summary": "Washington Examiner chief political correspondent (580K followers), Dec 6 evening PT: “From JD Vance, a preview of 2028.” He writes the speech described a GOP “less consumed with the stock market and GDP… and pay more attention to traditionally Democratic issues like health care and income inequality,” and that Vance “has triggered the part of the conservative mediasphere that already disliked the VP for other reasons, like his opposition to the Iran war.” In a follow-up he wrote that if Vance follows through, “he could start a compelling debate” on health care. Analytical rather than an endorsement.",
+      "engagement": {
+        "likes": 154,
+        "reposts": 26,
+        "replies": 58,
+        "quotes": 5,
+        "bookmarks": 26,
+        "views": 15108,
+        "interactions": 243,
+        "engagement_ex_replies": 185,
+        "followers": 580146,
+        "engagement_rate_vs_followers_pct": 0.04,
+        "reply_to_like_pct": 37.7,
+        "engagement_rate_vs_views_pct": 1.61
+      },
+      "url": "https://x.com/ByronYork/status/2129797364844011789",
+      "added_on": "2026-12-07",
+      "stance": "mixed",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created June 2009 (580,146 followers, following 1,858). Interactions (243) are 0.04% of followers and 1.61% of views (15,108). Established journalist account; ordinary engagement."
+      },
+      "audience_sample": "Replies and quote-posts not sampled in depth this update; no prominent accounts seen in the posts opened."
+    },
+    {
+      "date": "2026-12-05",
+      "datetime_pt": "2026-12-05 10:39 AM PT",
+      "source": "JD Vance (personal account)",
+      "handle": "JDVance",
+      "type": "X post",
+      "followers": 5559282,
+      "theme": "Administration / Waltz as press secretary",
+      "summary": "Vance quote-posted the White House Rapid Response announcement that U.N. Ambassador Mike Waltz will become White House press secretary on Jan. 1, Dec 5: “Mike Waltz has been an integral part of the Trump Administration… We are all looking forward to seeing him take the podium in the new year. Congratulations @michaelgwaltz!” (NBC News confirmed the appointment and quoted the post.)",
+      "engagement": {
+        "likes": 4806,
+        "reposts": 539,
+        "replies": 746,
+        "quotes": 34,
+        "bookmarks": 71,
+        "views": 355246,
+        "interactions": 6125,
+        "engagement_ex_replies": 5379,
+        "followers": 5559282,
+        "engagement_rate_vs_followers_pct": 0.11,
+        "reply_to_like_pct": 15.5,
+        "engagement_rate_vs_views_pct": 1.72
+      },
+      "url": "https://x.com/JDVance/status/2129284500974616657",
+      "added_on": "2026-12-07",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "Likely organic",
+        "evidence": "Heuristic only, not proof. Account created June 2013 (5,559,282 followers, following 1,140). Interactions (6,125) are 0.11% of followers and 1.72% of views (355,246). Official account; replies 16% of likes."
+      },
+      "audience_sample": "Replies and quote-posts not sampled in depth this update; no prominent accounts seen in the posts opened."
     }
   ],
-  "last_updated_pt": "December 4, 2026, 8:36 AM PT"
+  "last_updated_pt": "December 7, 2026, 8:01 AM PT"
 }
