@@ -1,8 +1,8 @@
 {
   "title": "JD Vance top opposition",
-  "last_updated": "2026-12-07",
-  "last_updated_pt": "December 7, 2026, 8:01 AM PT",
-  "follower_snapshot_pt": "November 18, 2026, Pacific Time, from X public metrics on accounts that were opened (Levin, Hammer, Shipwreckedcrew and the three new entries refreshed this morning); Loomer, koshercockney and Pino Americano refreshed again at the Walsh poll close (about 11:35 AM PT); Nov 19, 2026: Thiessen, Hammer, and the two new entries (MeidasTouch, ImBreckWorsham) refreshed from X public metrics; Nov 20, 2026: Levin, MeidasTouch, Thiessen, and the four new entries (Shapiro, Krassenstein, Medvin, Rothman) refreshed from X public metrics; Nov 21, 2026: MeidasTouch, FactPost, and the five new entries (Filipkowski, Hanson, Meiselas, el-Baghdadi, GOP Ls) refreshed from X public metrics; Nov 23, 2026: the five new entries (Jones, Marshall, Erickson, Cotto, Priorities USA) from X public metrics; Nov 24, 2026: Loomer, Levin, Thiessen and the six new entries (Cuomo, Hayes, Singal, Baker, Friedman, Brattani) from X public metrics; Nov 25, 2026: Loomer, Erickson and the four new entries (Stein, Armstrong, Holt, Hanania) from X public metrics; Nov 26, 2026: Krassenstein and the seven new entries (Rupar, Cole, Oates, Decoding Fox News, Watson, LanaQuest, Asuka Groyper) from X public metrics; Nov 27, 2026: Cotto and the four new entries (Barr, Rosen, Alexander, Gözükara) from X public metrics; Nov 28, 2026: Cotto, Asuka Groyper and the six new entries (Longwell, Harwood, S.ocks, Reeves, GRANDPA’s FREE ADVICE, Mitchell) from X public metrics; Dec 1, 2026: Loomer, Cotto, Gözükara and the six new entries (Annie, Damaan, Clash Report, Norm Clark, Jennings, Bacon) from X public metrics; Dec 1, 2026 (late): Levin, Loomer, Thiessen and the three new entries (Loesch, Lindsay, TPM) from X public metrics; Dec 4, 2026: Shapiro, Loomer, Rupar, Longwell and the new entries from X public metrics or profiles; Dec 7, 2026: Levin, Loomer, Rupar, MeidasTouch and the new entries from X public metrics or profiles",
+  "last_updated": "2026-12-14",
+  "last_updated_pt": "December 14, 2026, 7:57 AM PT",
+  "follower_snapshot_pt": "November 18, 2026, Pacific Time, from X public metrics on accounts that were opened (Levin, Hammer, Shipwreckedcrew and the three new entries refreshed this morning); Loomer, koshercockney and Pino Americano refreshed again at the Walsh poll close (about 11:35 AM PT); Nov 19, 2026: Thiessen, Hammer, and the two new entries (MeidasTouch, ImBreckWorsham) refreshed from X public metrics; Nov 20, 2026: Levin, MeidasTouch, Thiessen, and the four new entries (Shapiro, Krassenstein, Medvin, Rothman) refreshed from X public metrics; Nov 21, 2026: MeidasTouch, FactPost, and the five new entries (Filipkowski, Hanson, Meiselas, el-Baghdadi, GOP Ls) refreshed from X public metrics; Nov 23, 2026: the five new entries (Jones, Marshall, Erickson, Cotto, Priorities USA) from X public metrics; Nov 24, 2026: Loomer, Levin, Thiessen and the six new entries (Cuomo, Hayes, Singal, Baker, Friedman, Brattani) from X public metrics; Nov 25, 2026: Loomer, Erickson and the four new entries (Stein, Armstrong, Holt, Hanania) from X public metrics; Nov 26, 2026: Krassenstein and the seven new entries (Rupar, Cole, Oates, Decoding Fox News, Watson, LanaQuest, Asuka Groyper) from X public metrics; Nov 27, 2026: Cotto and the four new entries (Barr, Rosen, Alexander, Gözükara) from X public metrics; Nov 28, 2026: Cotto, Asuka Groyper and the six new entries (Longwell, Harwood, S.ocks, Reeves, GRANDPA’s FREE ADVICE, Mitchell) from X public metrics; Dec 1, 2026: Loomer, Cotto, Gözükara and the six new entries (Annie, Damaan, Clash Report, Norm Clark, Jennings, Bacon) from X public metrics; Dec 1, 2026 (late): Levin, Loomer, Thiessen and the three new entries (Loesch, Lindsay, TPM) from X public metrics; Dec 4, 2026: Shapiro, Loomer, Rupar, Longwell and the new entries from X public metrics or profiles; Dec 7, 2026: Levin, Loomer, Rupar, MeidasTouch and the new entries from X public metrics or profiles; Dec 14, 2026: Fuentes, Rupar, Shapiro, Loomer, Hanania, Cynical Publius, Levin, Tillis and the new entries from X public metrics or profiles",
   "criteria": {
     "min_followers": 50000,
     "or_major_organization_or_office": true,
@@ -26,7 +26,7 @@
   },
   "sources": {
     "a": "Authors of critical items already in entries.json",
-    "b": "Prominent accounts in replies and quote-posts under those items, including the Matt Walsh poll thread of November 17–18, 2026, and the Brian Kilmeade clip of November 18, 2026; the Nov 18–19 NYT-report relays and the Thiessen/Hemingway thread; Nov 19–20 Emerson-poll, Axios Israel-poll, and Bolton-clip threads; Nov 20–21 White House briefing threads (Radel/Iran-war answer, Trump’s 'statement was fine' remarks) and the 'stupid wars' anniversary posts; Nov 22 threads under the Newsmax and StrawPoll.us poll posts, the People’s Poll post, the Brazil/Rockbridge post, and the Mossadil Iran clip; Nov 23 threads and quotes under Byron York’s early-state poll post, the Alex Jones Royce White post, Erick Erickson’s VP-history post, the Trump Daily Posts unity-ticket relay, the @VP Nvidia post, and Gunther Eagleman’s Oversight post; Nov 20–23 Ann Coulter “People’s Choice, Stephen Miller” post and comparison threads (Ed Krassenstein briefing clip, S.E. Cupp and Jenna Ellis quotes, Jon Cooper, Roman Sheremeta); Nov 24 threads and quotes under Reuters’ Vitol-probe post, Laura Loomer’s Masad-meeting post, David M. Friedman’s Tucker post, Vance’s “Welcome back Jensen” post, Chris Cuomo’s quote, the @whitesocksAF Tucker clip, Mario Nawfal’s Nvidia post, and the OSZ CNN-ranking post; Nov 25 threads and quotes under Laura Loomer’s Masad/El-Sayed and “Called it again” posts, Cynthia Holt’s El-Sayed post, Sam Stein’s focus-group post, Richard Hanania’s Miller post, the @VP deportation post, and replies under the Szypula, Nawfal, Erickson, Drop Site and C14 posts; Nov 26 threads and quotes under Aaron Rupar’s Iowa clips, @JDVance’s Stephen Miller credit post, the @VP Iowa clip, and posts by Eric Daugherty and LanaQuest; Nov 27 threads under @JDVance’s EPA post, @VP’s Thanksgiving post, and posts by Liza Rosen, Rachel Alexander, Joseph Ford Cotto and Blondelady2024; Mediaite and Newsweek on Roseanne Barr; Nov 28 threads under @VP’s assimilation and SNAP posts, the @GMCNews24 Ukraine clip and its quote chain (Longwell, Harwood, Reeves), and posts by News to Remember, Asuka Groyper, S.ocks, Bill Mitchell and Joseph Ford Cotto; Dec 1 threads under Laura Loomer’s El-Sayed/Tucker post, @VP’s fraud post, and posts by Annie, Clash Report, Damaan, Joseph Ford Cotto, Furkan Gözükara and Norm Clark; Mediaite, Daily Mail (Bacon) and CNN/Mediaite (Jennings) reports; Dec 4: threads under Ben Shapiro’s Samford post, @JDVance’s Rove post, The Hill’s Rove post, Laura Loomer’s Dec 1 post, Jason Miller’s post, the Rupar dance clip and @JDVance’s UK free-speech post; RCP/Mediaite (Rove), HuffPost (dance), NY Post (Carville); Dec 7: threads under @JDVance’s campaign-style video, Mark Levin’s “real RINOs” post, Laura Loomer’s Dec 6 post, Rupar’s Kennedy clip and Bishop Barron’s post; Daily Beast/Washington Post/Axios (populism, Nvidia)",
+    "b": "Prominent accounts in replies and quote-posts under those items, including the Matt Walsh poll thread of November 17–18, 2026, and the Brian Kilmeade clip of November 18, 2026; the Nov 18–19 NYT-report relays and the Thiessen/Hemingway thread; Nov 19–20 Emerson-poll, Axios Israel-poll, and Bolton-clip threads; Nov 20–21 White House briefing threads (Radel/Iran-war answer, Trump’s 'statement was fine' remarks) and the 'stupid wars' anniversary posts; Nov 22 threads under the Newsmax and StrawPoll.us poll posts, the People’s Poll post, the Brazil/Rockbridge post, and the Mossadil Iran clip; Nov 23 threads and quotes under Byron York’s early-state poll post, the Alex Jones Royce White post, Erick Erickson’s VP-history post, the Trump Daily Posts unity-ticket relay, the @VP Nvidia post, and Gunther Eagleman’s Oversight post; Nov 20–23 Ann Coulter “People’s Choice, Stephen Miller” post and comparison threads (Ed Krassenstein briefing clip, S.E. Cupp and Jenna Ellis quotes, Jon Cooper, Roman Sheremeta); Nov 24 threads and quotes under Reuters’ Vitol-probe post, Laura Loomer’s Masad-meeting post, David M. Friedman’s Tucker post, Vance’s “Welcome back Jensen” post, Chris Cuomo’s quote, the @whitesocksAF Tucker clip, Mario Nawfal’s Nvidia post, and the OSZ CNN-ranking post; Nov 25 threads and quotes under Laura Loomer’s Masad/El-Sayed and “Called it again” posts, Cynthia Holt’s El-Sayed post, Sam Stein’s focus-group post, Richard Hanania’s Miller post, the @VP deportation post, and replies under the Szypula, Nawfal, Erickson, Drop Site and C14 posts; Nov 26 threads and quotes under Aaron Rupar’s Iowa clips, @JDVance’s Stephen Miller credit post, the @VP Iowa clip, and posts by Eric Daugherty and LanaQuest; Nov 27 threads under @JDVance’s EPA post, @VP’s Thanksgiving post, and posts by Liza Rosen, Rachel Alexander, Joseph Ford Cotto and Blondelady2024; Mediaite and Newsweek on Roseanne Barr; Nov 28 threads under @VP’s assimilation and SNAP posts, the @GMCNews24 Ukraine clip and its quote chain (Longwell, Harwood, Reeves), and posts by News to Remember, Asuka Groyper, S.ocks, Bill Mitchell and Joseph Ford Cotto; Dec 1 threads under Laura Loomer’s El-Sayed/Tucker post, @VP’s fraud post, and posts by Annie, Clash Report, Damaan, Joseph Ford Cotto, Furkan Gözükara and Norm Clark; Mediaite, Daily Mail (Bacon) and CNN/Mediaite (Jennings) reports; Dec 4: threads under Ben Shapiro’s Samford post, @JDVance’s Rove post, The Hill’s Rove post, Laura Loomer’s Dec 1 post, Jason Miller’s post, the Rupar dance clip and @JDVance’s UK free-speech post; RCP/Mediaite (Rove), HuffPost (dance), NY Post (Carville); Dec 7: threads under @JDVance’s campaign-style video, Mark Levin’s “real RINOs” post, Laura Loomer’s Dec 6 post, Rupar’s Kennedy clip and Bishop Barron’s post; Daily Beast/Washington Post/Axios (populism, Nvidia); Dec 14: threads/quotes under @JDVance’s G20 and fraud posts, Rupar’s G20 post, Fuentes’s “nonviable” post and Shapiro’s op-ed post; USA Today (Tillis, Cassidy)",
     "c": "A fresh X and web search for high-reach Vance critics on the right and the left"
   },
   "exclusions": [
@@ -79,30 +79,31 @@
     "This list is not exhaustive. A missing name is not a finding that the person is not a critic."
   ],
   "counts": {
-    "listed": 98,
-    "right": 51,
-    "left": 28,
+    "listed": 109,
+    "right": 57,
+    "left": 32,
     "institutional": 3,
-    "unspecified": 16,
+    "unspecified": 17,
     "walsh_thread_commenters": 3
   },
   "opponents": [
     {
       "handle": "benshapiro",
       "name": "Ben Shapiro",
-      "followers": 8832443,
-      "rank_reach": 8832443,
+      "followers": 8829131,
+      "rank_reach": 8829131,
       "affiliation": "Daily Wire co-founder; host of The Ben Shapiro Show (from his X bio).",
       "side": "right",
       "main_criticisms": [
         "Told NPR (as reported by The Hill, Nov 19, 2026) that he doubts Vance can 'duplicate' Trump's 2024 coalition: 'it looks like a much smaller version of the same coalition that President Trump had… Does he do better with Hispanics than Trump did in 2024? There's no way.'",
         "Said 'I think he's extraordinarily online. I think the vice president spends an inordinate amount of time worrying what the podcast bros think.'",
-        "Dec 2, 2026: “he’s running as a Bernie Sanders/James Talarico/Elizabeth Warren Democrat who just doesn’t like abortion or immigration”; on his show, Vance “is not in any way conservative. He is not free market-oriented” and is “James Talarico with a beard.” Same day, countered Vance’s Lord of the Rings framing."
+        "Dec 2, 2026: “he’s running as a Bernie Sanders/James Talarico/Elizabeth Warren Democrat who just doesn’t like abortion or immigration”; on his show, Vance “is not in any way conservative. He is not free market-oriented” and is “James Talarico with a beard.” Same day, countered Vance’s Lord of the Rings framing.",
+        "Dec 9, 2026, on Vance’s WSJ op-ed: “the plan is to tell Americans that all hope is lost, the meritocracy is a lie, and that he’s from the government and he’s here to help.”"
       ],
-      "critical_items": 3,
-      "appearances": 3,
-      "last_seen": "2026-12-02",
-      "last_seen_pt": "December 2, 2026, 10:44 AM PT",
+      "critical_items": 4,
+      "appearances": 4,
+      "last_seen": "2026-12-09",
+      "last_seen_pt": "December 9, 2026, 3:02 PM PT",
       "links": [
         {
           "label": "The Hill: Shapiro casts doubt on Vance 2028 bid",
@@ -115,17 +116,21 @@
         {
           "label": "X post: Lord of the Rings counter (Dec 2)",
           "url": "https://x.com/benshapiro/status/2128167407482982727"
+        },
+        {
+          "label": "X post on the WSJ op-ed (Dec 9)",
+          "url": "https://x.com/benshapiro/status/2130800198654009531"
         }
       ],
-      "source_notes": "Added Nov 20, 2026. Critique opened via The Hill's article quoting his NPR interview. Follower count from X public metrics on Nov 20, 2026. Dec 4 update: two critical items (Samford speech post and Lord of the Rings post); follower count refreshed (8,832,443).",
-      "rank_score": 13248664.5,
+      "source_notes": "Added Nov 20, 2026. Critique opened via The Hill's article quoting his NPR interview. Follower count from X public metrics on Nov 20, 2026. Dec 4 update: two critical items (Samford speech post and Lord of the Rings post); follower count refreshed (8,832,443). Dec 14 update: one critical item; follower count refreshed (8,829,131).",
+      "rank_score": 15450979.2,
       "rank": 1
     },
     {
       "handle": "marklevinshow",
       "name": "Mark R. Levin",
-      "followers": 5036181,
-      "rank_reach": 5036181,
+      "followers": 5035400,
+      "rank_reach": 5035400,
       "affiliation": "Host of The Mark Levin Show; Liberty's Voice (from his X bio).",
       "side": "right",
       "main_criticisms": [
@@ -135,12 +140,13 @@
         "Nov 24, 2026, quoting Laura Loomer’s post on Vance’s meeting with Amjad Masad: “What in the world is going on here? This is stunning.”",
         "Dec 1, 2026, quoting Dana Loesch’s post on Vance’s Samford speech: “Now Vance trashes the conservative movement, which he does not understand or comprehend. Game on! We don’t need two big-government socialists representing both parties.”",
         "Dec 1, 2026, quoting James Lindsay’s “Wow, straight Obama.”: “Yep, JD Vance Obama. Apparently, past adoration for Elizabeth Warren and Bernie Sanders is present.”",
-        "Dec 6, 2026: “It turns out JD and his influencer cabal are the real RINOs. And globalists (see the gathering in Qatar). And welfare-state socialists.”"
+        "Dec 6, 2026: “It turns out JD and his influencer cabal are the real RINOs. And globalists (see the gathering in Qatar). And welfare-state socialists.”",
+        "Dec 12, 2026, quote-posting Norquist on Vance’s tax remarks: “This is where unbridled populism takes us — big government socialism… higher taxes on the rich and evil corporations… The dreaded uniparty, but of the left.”"
       ],
-      "critical_items": 7,
-      "appearances": 8,
-      "last_seen": "2026-12-06",
-      "last_seen_pt": "December 6, 2026, 6:22 AM PT",
+      "critical_items": 8,
+      "appearances": 9,
+      "last_seen": "2026-12-12",
+      "last_seen_pt": "December 12, 2026, 9:41 AM PT",
       "links": [
         {
           "label": "X post on the Iran agreement",
@@ -173,17 +179,21 @@
         {
           "label": "X post: “the real RINOs” (Dec 6)",
           "url": "https://x.com/marklevinshow/status/2129582130321858933"
+        },
+        {
+          "label": "X post: “unbridled populism” (Dec 12)",
+          "url": "https://x.com/marklevinshow/status/2131806580257489351"
         }
       ],
-      "source_notes": "Author of two critical items already in the tracker. Follower count from X public metrics on November 18, 2026. Nov 18 update: added one appearance for his Nov 17 post attacking 'Vancette isolationists'; it targets Vance's supporters, so it is not counted as a critical item. Follower count refreshed Nov 18. Nov 20 update: one new critical item (Axios Israel-poll post); follower count refreshed Nov 20. His Nov 19–20 posts calling the Iran MOU 'disastrous' and 'amateurish' do not name Vance and are not counted. Nov 24 update: one critical quote post (Masad meeting); follower count refreshed (5,039,278). Dec 1 update: two critical quote posts on the Samford speech; follower count refreshed (5,036,474). Dec 7 update: one critical item; follower count refreshed (5,036,181).",
-      "rank_score": 12590452.5,
+      "source_notes": "Author of two critical items already in the tracker. Follower count from X public metrics on November 18, 2026. Nov 18 update: added one appearance for his Nov 17 post attacking 'Vancette isolationists'; it targets Vance's supporters, so it is not counted as a critical item. Follower count refreshed Nov 18. Nov 20 update: one new critical item (Axios Israel-poll post); follower count refreshed Nov 20. His Nov 19–20 posts calling the Iran MOU 'disastrous' and 'amateurish' do not name Vance and are not counted. Nov 24 update: one critical quote post (Masad meeting); follower count refreshed (5,039,278). Dec 1 update: two critical quote posts on the Samford speech; follower count refreshed (5,036,474). Dec 7 update: one critical item; follower count refreshed (5,036,181). Dec 14 update: one critical item; follower count refreshed (5,035,400).",
+      "rank_score": 13847350.0,
       "rank": 2
     },
     {
       "handle": "LauraLoomer",
       "name": "Laura Loomer",
-      "followers": 1922859,
-      "rank_reach": 1922859,
+      "followers": 1922956,
+      "rank_reach": 1922956,
       "affiliation": "Investigative journalist; founder of LOOMERED; host of Loomer Unleashed; former Project Veritas operative (from her X bio).",
       "side": "right",
       "main_criticisms": [
@@ -193,12 +203,13 @@
         "Dec 1, 2026: “Between this [Carlson/Doha Forum], and JD Vance’s meeting with Abdul El-Sayed, I am so disgusted… Our choices in 2028 are basically Islam and more Islam.” (her characterizations are her claims)",
         "Dec 1, 2026: “Jd Vance’s speech in Alabama today was all about ‘hope and change’. Wow. Where have I heard that before? Any guesses?”",
         "Dec 1, 2026 (evening): after the Samford speech and the El-Sayed meeting, “it becomes very clear that JD never actually changed” (her characterization of El-Sayed is her claim).",
-        "Dec 4–6, 2026: tied Vance to Tucker Carlson’s Doha Forum appearance (“Tucker Qatarlson did tremendous damage to JD Vance today. I am shocked JD doesn’t cut him off”; “truly disqualifying that JD Vance refuses to condemn Tucker”), and disputed Axios’s report that Vance won’t break with Trump (“JD Vance already broke with Trump when he slammed his Iran war decisions”)."
+        "Dec 4–6, 2026: tied Vance to Tucker Carlson’s Doha Forum appearance (“Tucker Qatarlson did tremendous damage to JD Vance today. I am shocked JD doesn’t cut him off”; “truly disqualifying that JD Vance refuses to condemn Tucker”), and disputed Axios’s report that Vance won’t break with Trump (“JD Vance already broke with Trump when he slammed his Iran war decisions”).",
+        "Dec 8, 2026: claimed (citing unnamed State Department sources) Vance plans a 2027 “world tour… to appear more statesmanlike,” comparing it to Obama; criticized guests at his Hanukkah reception."
       ],
-      "critical_items": 10,
-      "appearances": 11,
-      "last_seen": "2026-12-06",
-      "last_seen_pt": "December 6, 2026, 6:40 PM PT",
+      "critical_items": 11,
+      "appearances": 12,
+      "last_seen": "2026-12-08",
+      "last_seen_pt": "December 8, 2026, 6:28 PM PT",
       "links": [
         {
           "label": "X reply naming Rubio",
@@ -243,11 +254,15 @@
         {
           "label": "X quote of Axios coverage: “already broke with Trump” (Dec 6)",
           "url": "https://x.com/LauraLoomer/status/2129628111918743559"
+        },
+        {
+          "label": "X post: “world tour” claim (Dec 8)",
+          "url": "https://x.com/LauraLoomer/status/2130489742701518922"
         }
       ],
-      "source_notes": "Prominent commenter in the Walsh thread (source b). The longer follow-up had 7,762 likes and 131,028 views when opened on November 18, 2026. These posts rank Rubio over Vance; they do not discuss Israel or Iran. Nov 18 final-results update: follower count refreshed at poll close (1,935,729). Her quote of the Walsh question finished with 8,930 likes, 814 reposts, 560 replies and 143,535 views; her 'Marco Rubio' reply had 2,403 likes and 39,175 views. Nov 24 update: two critical posts on the Masad meeting (one tracker item, one appearance); follower count refreshed (1,933,711). Nov 25 update: one critical item (Masad/El-Sayed) and one mixed item (Carlson third-party); follower count refreshed (1,932,802). Dec 1 update: one critical item (El-Sayed meeting); follower count refreshed (1,922,263). Dec 1 update: one critical post on the Samford speech; follower count refreshed (1,921,968). Dec 4 update: one critical item; follower count refreshed (1,921,634). Dec 7 update: two critical items (Doha/Carlson posts and Axios quote-post); follower count refreshed (1,922,859).",
+      "source_notes": "Prominent commenter in the Walsh thread (source b). The longer follow-up had 7,762 likes and 131,028 views when opened on November 18, 2026. These posts rank Rubio over Vance; they do not discuss Israel or Iran. Nov 18 final-results update: follower count refreshed at poll close (1,935,729). Her quote of the Walsh question finished with 8,930 likes, 814 reposts, 560 replies and 143,535 views; her 'Marco Rubio' reply had 2,403 likes and 39,175 views. Nov 24 update: two critical posts on the Masad meeting (one tracker item, one appearance); follower count refreshed (1,933,711). Nov 25 update: one critical item (Masad/El-Sayed) and one mixed item (Carlson third-party); follower count refreshed (1,932,802). Dec 1 update: one critical item (El-Sayed meeting); follower count refreshed (1,922,263). Dec 1 update: one critical post on the Samford speech; follower count refreshed (1,921,968). Dec 4 update: one critical item; follower count refreshed (1,921,634). Dec 7 update: two critical items (Doha/Carlson posts and Axios quote-post); follower count refreshed (1,922,859). Dec 14 update: one critical item; follower count refreshed (1,922,956).",
       "in_walsh_thread": true,
-      "rank_score": 6249291.8,
+      "rank_score": 6730346.0,
       "rank": 3
     },
     {
@@ -421,6 +436,30 @@
       "rank": 9
     },
     {
+      "handle": "newtgingrich",
+      "name": "Newt Gingrich",
+      "followers": 2688024,
+      "rank_reach": 2688024,
+      "affiliation": "Former Speaker of the House (X bio: “50th Speaker of the House”).",
+      "side": "right",
+      "main_criticisms": [
+        "Dec 9, 2026 (on Dana Loesch’s show, as quoted by Townhall): “The Republican elephant is not going to carry a SOCIALIST banner… If J.D. keeps going down this road, I predict he will not be the nominee, and he may not even be a candidate!” while saying he supports and likes Vance."
+      ],
+      "critical_items": 1,
+      "appearances": 1,
+      "last_seen": "2026-12-09",
+      "last_seen_pt": "December 9, 2026, 1:19 PM PT",
+      "links": [
+        {
+          "label": "Townhall relay of Gingrich’s warning (Dec 9)",
+          "url": "https://x.com/townhallcom/status/2130774437524124014"
+        }
+      ],
+      "source_notes": "Added Dec 14, 2026. Former elected office; quoted via @townhallcom (tracker item), not his own post. Follower count from X profile read Dec 14, 2026.",
+      "rank_score": 2688024.0,
+      "rank": 10
+    },
+    {
       "handle": "MeidasTouch",
       "name": "MeidasTouch",
       "followers": 1356270,
@@ -465,7 +504,54 @@
       ],
       "source_notes": "Added Nov 19, 2026. One critical item in the tracker; the other two posts are counted as appearances. Follower count from X public metrics on Nov 19, 2026. Nov 20 update: the Nov 19 FAA/transgender-athletes post is now logged as a tracker item, so it counts as a second critical item (appearances unchanged at 3). Follower count refreshed Nov 20. Nov 21 update: the Nov 20 'blame for the war 100% on Trump' post is a new tracker item (critical items 3); the Nov 20 'humiliation ritual' post is counted as an appearance (appearances 5). Follower count refreshed Nov 21. Dec 7 update: one critical item; follower count refreshed (1,356,270).",
       "rank_score": 2373472.5,
-      "rank": 10
+      "rank": 11
+    },
+    {
+      "handle": "atrupar",
+      "name": "Aaron Rupar",
+      "followers": 1180487,
+      "rank_reach": 1180487,
+      "affiliation": "Journalist; Public Notice newsletter (from his X bio).",
+      "side": "left",
+      "main_criticisms": [
+        "Nov 25, 2026: posted Vance’s Iowa remarks under the framing “JD Vance blames Obama for the Iowa Army detonation” (2.18M views) and a second clip asking why detonation waited until November (1.59M views).",
+        "Dec 1, 2026: posted the Samford “Trump dance” clip: “😬😬😬 JD Vance attempts a Trump dance” (621K views).",
+        "Dec 6, 2026: posted Sen. John Kennedy’s remarks that it is “more likely the president asked” Vance to intervene for Nvidia’s Jensen Huang and that he wants “to hear more from the vice president.”",
+        "Dec 11–12, 2026: relayed Harry Enten’s 56-point drop in Vance’s Ohio net favorability among young white non-college voters; said Vance’s G20 speech got “literally 0 response from the audience… like he’s talking to an empty room.”"
+      ],
+      "critical_items": 5,
+      "appearances": 5,
+      "last_seen": "2026-12-12",
+      "last_seen_pt": "December 12, 2026, 2:17 PM PT",
+      "links": [
+        {
+          "label": "X clip: “Vance blames Obama”",
+          "url": "https://x.com/atrupar/status/2125663195239002148"
+        },
+        {
+          "label": "X clip: “Why did it take until November?”",
+          "url": "https://x.com/atrupar/status/2125663363162157394"
+        },
+        {
+          "label": "X post: Trump dance clip (Dec 1)",
+          "url": "https://x.com/atrupar/status/2127836538285285422"
+        },
+        {
+          "label": "X post: Kennedy on Vance and Nvidia (Dec 6)",
+          "url": "https://x.com/atrupar/status/2129584972004524326"
+        },
+        {
+          "label": "X post: G20 “empty room” (Dec 12)",
+          "url": "https://x.com/atrupar/status/2131876177463673113"
+        },
+        {
+          "label": "X post: Enten on Vance’s Ohio favorability (Dec 11)",
+          "url": "https://x.com/atrupar/status/2131398759632265639"
+        }
+      ],
+      "source_notes": "Added Nov 26, 2026. Tracker item author. Side ‘left’ based on his newsletter’s anti-Trump focus in opened posts (bio states no party). Follower count from X public metrics on Nov 26, 2026. Dec 4 update: one critical item; follower count refreshed (1,178,640). Dec 7 update: one critical item; follower count refreshed (1,179,339). Dec 14 update: two critical items (Enten clip and G20 post); follower count refreshed (1,180,487).",
+      "rank_score": 2360974.0,
+      "rank": 12
     },
     {
       "handle": "SarahHuckabee",
@@ -489,7 +575,7 @@
       ],
       "source_notes": "Elected official. The comments are from an interview opened on Jewish Insider, not from an X post found in this update.",
       "rank_score": 2147890.0,
-      "rank": 11
+      "rank": 13
     },
     {
       "handle": "AnnCoulter",
@@ -513,7 +599,7 @@
       ],
       "source_notes": "Added Nov 23, 2026. Author of a critical tracker item. Follower count from X public metrics on Nov 23, 2026 (2,135,066 followers, 2,081 following, account created September 2010). A Nov 22 follow-up argued Trump should “leave Washington to Stephen Miller” after a DACA/Mullin comment; it did not name Vance and is not counted as a second critical item.",
       "rank_score": 2135066.0,
-      "rank": 12
+      "rank": 14
     },
     {
       "handle": "ChrisCuomo",
@@ -537,45 +623,7 @@
       ],
       "source_notes": "Added Nov 24, 2026. Found among quote posts of Vance’s Jensen Huang post; also a tracker item. Bio states no party, so side is unspecified. Follower count from X public metrics on Nov 24, 2026.",
       "rank_score": 1891276.0,
-      "rank": 13
-    },
-    {
-      "handle": "atrupar",
-      "name": "Aaron Rupar",
-      "followers": 1179339,
-      "rank_reach": 1179339,
-      "affiliation": "Journalist; Public Notice newsletter (from his X bio).",
-      "side": "left",
-      "main_criticisms": [
-        "Nov 25, 2026: posted Vance’s Iowa remarks under the framing “JD Vance blames Obama for the Iowa Army detonation” (2.18M views) and a second clip asking why detonation waited until November (1.59M views).",
-        "Dec 1, 2026: posted the Samford “Trump dance” clip: “😬😬😬 JD Vance attempts a Trump dance” (621K views).",
-        "Dec 6, 2026: posted Sen. John Kennedy’s remarks that it is “more likely the president asked” Vance to intervene for Nvidia’s Jensen Huang and that he wants “to hear more from the vice president.”"
-      ],
-      "critical_items": 3,
-      "appearances": 3,
-      "last_seen": "2026-12-06",
-      "last_seen_pt": "December 6, 2026, 6:33 AM PT",
-      "links": [
-        {
-          "label": "X clip: “Vance blames Obama”",
-          "url": "https://x.com/atrupar/status/2125663195239002148"
-        },
-        {
-          "label": "X clip: “Why did it take until November?”",
-          "url": "https://x.com/atrupar/status/2125663363162157394"
-        },
-        {
-          "label": "X post: Trump dance clip (Dec 1)",
-          "url": "https://x.com/atrupar/status/2127836538285285422"
-        },
-        {
-          "label": "X post: Kennedy on Vance and Nvidia (Dec 6)",
-          "url": "https://x.com/atrupar/status/2129584972004524326"
-        }
-      ],
-      "source_notes": "Added Nov 26, 2026. Tracker item author. Side ‘left’ based on his newsletter’s anti-Trump focus in opened posts (bio states no party). Follower count from X public metrics on Nov 26, 2026. Dec 4 update: one critical item; follower count refreshed (1,178,640). Dec 7 update: one critical item; follower count refreshed (1,179,339).",
-      "rank_score": 1769008.5,
-      "rank": 14
+      "rank": 15
     },
     {
       "handle": "SenJohnKennedy",
@@ -603,7 +651,36 @@
       ],
       "source_notes": "Added Dec 7, 2026. Elected office. Remarks seen via @atrupar’s clip and Politico/Meridian headlines; his own X posts in the window did not mention Vance. Follower count from X profile read Dec 7, 2026.",
       "rank_score": 1745813.0,
-      "rank": 15
+      "rank": 16
+    },
+    {
+      "handle": "NickJFuentes",
+      "name": "Nick Fuentes",
+      "followers": 1325879,
+      "rank_reach": 1325879,
+      "affiliation": "America First streamer/host (X bio: “America First • Christ is King”).",
+      "side": "right",
+      "main_criticisms": [
+        "Dec 2, 2026 (stream, relayed by @ImperiumFirst and @whitesocksAF): mocked Vance’s Samford “Trump dance” — “That’s the worst thing anybody’s ever seen!”; “the most awkward thing I’ve ever seen in my life… He doesn’t connect.”",
+        "Dec 8, 2026: “Vance is totally nonviable for 2028… He will be destroyed by the baggage of Trump 47 including Iran, Epstein, the midterm blowout…”; Dec 9–10 promoted John McEntee as an alternative, calling Vance “a never Trumper.”"
+      ],
+      "critical_items": 2,
+      "appearances": 3,
+      "last_seen": "2026-12-08",
+      "last_seen_pt": "December 8, 2026, 1:15 PM PT",
+      "links": [
+        {
+          "label": "Relay: Fuentes laughs at the dance (@ImperiumFirst)",
+          "url": "https://x.com/ImperiumFirst/status/2128339580386767204"
+        },
+        {
+          "label": "X post: “totally nonviable for 2028” (Dec 8)",
+          "url": "https://x.com/NickJFuentes/status/2130410897147670855"
+        }
+      ],
+      "source_notes": "Added Dec 4, 2026. Seen via relay accounts (88,022 and 62,890 followers), not his own posts. Follower count from X profile read Dec 4, 2026. Dec 14 update: one critical item; follower count refreshed (1,325,879).",
+      "rank_score": 1657348.8,
+      "rank": 17
     },
     {
       "handle": "RonFilipkowski",
@@ -637,7 +714,7 @@
       ],
       "source_notes": "Added Nov 21, 2026. Author of a critical tracker item; all three opened posts criticize Vance, so critical items = 3. Follower count from X public metrics on Nov 21, 2026.",
       "rank_score": 1617268.5,
-      "rank": 16
+      "rank": 18
     },
     {
       "handle": "therealroseanne",
@@ -665,7 +742,7 @@
       ],
       "source_notes": "Added Nov 27, 2026. Criticism was made on a podcast as reported by Mediaite and Newsweek (both opened); no Barr X post about Vance was found Nov 20–27. Side ‘right’ from her self-description as “America First” and pro-Rubio remarks. Follower count from X public metrics on Nov 27, 2026.",
       "rank_score": 1529930.0,
-      "rank": 17
+      "rank": 19
     },
     {
       "handle": "EdKrassen",
@@ -694,7 +771,7 @@
       ],
       "source_notes": "Added Nov 20, 2026. His bio and the opened post do not state a party, so side is unspecified. Follower count from X public metrics on Nov 20, 2026. Nov 26 update: one critical item (Iowa/Obama); follower count refreshed (1,097,772).",
       "rank_score": 1372215.0,
-      "rank": 18
+      "rank": 20
     },
     {
       "handle": "DLoesch",
@@ -718,31 +795,31 @@
       ],
       "source_notes": "Opened Dec 1, 2026 from the Samford speech reaction thread. Follower count from X public metrics on Dec 1, 2026. Her criticism concerns the framing of the bootstraps passage; she did not comment on his health-care remarks in the post opened.",
       "rank_score": 1331404.0,
-      "rank": 19
+      "rank": 21
     },
     {
-      "handle": "NickJFuentes",
-      "name": "Nick Fuentes",
-      "followers": 1322141,
-      "rank_reach": 1322141,
-      "affiliation": "America First streamer/host (X bio: “America First • Christ is King”).",
-      "side": "right",
+      "handle": "CalltoActivism",
+      "name": "Call to Activism",
+      "followers": 1222246,
+      "rank_reach": 1222246,
+      "affiliation": "Anti-Trump activist media account founded by Joe Gallina (X bio).",
+      "side": "left",
       "main_criticisms": [
-        "Dec 2, 2026 (stream, relayed by @ImperiumFirst and @whitesocksAF): mocked Vance’s Samford “Trump dance” — “That’s the worst thing anybody’s ever seen!”; “the most awkward thing I’ve ever seen in my life… He doesn’t connect.”"
+        "Dec 7, 2026: circulated Vance’s slip at the fraud task force briefing (“a government that's committed to fraud”), calling it “the most unfortunate Freudian slip in history.”"
       ],
       "critical_items": 1,
-      "appearances": 2,
-      "last_seen": "2026-12-02",
-      "last_seen_pt": "December 2, 2026, 8:04 PM PT (relay post time)",
+      "appearances": 1,
+      "last_seen": "2026-12-07",
+      "last_seen_pt": "December 7, 2026, 10:56 AM PT",
       "links": [
         {
-          "label": "Relay: Fuentes laughs at the dance (@ImperiumFirst)",
-          "url": "https://x.com/ImperiumFirst/status/2128339580386767204"
+          "label": "X post: Freudian slip clip (Dec 7)",
+          "url": "https://x.com/CalltoActivism/status/2130013684306997326"
         }
       ],
-      "source_notes": "Added Dec 4, 2026. Seen via relay accounts (88,022 and 62,890 followers), not his own posts. Follower count from X profile read Dec 4, 2026.",
-      "rank_score": 1322141.0,
-      "rank": 20
+      "source_notes": "Added Dec 14, 2026. Tracker item author. Follower count from X public metrics on Dec 14, 2026.",
+      "rank_score": 1222246.0,
+      "rank": 22
     },
     {
       "handle": "realJennaEllis",
@@ -766,7 +843,7 @@
       ],
       "source_notes": "Added Dec 7, 2026. Tracker item author; tied to a major advocacy organization (AFA). Follower count from X public metrics on Dec 7, 2026.",
       "rank_score": 1131633.0,
-      "rank": 21
+      "rank": 23
     },
     {
       "handle": "JoJoFromJerz",
@@ -790,7 +867,7 @@
       ],
       "source_notes": "Added Dec 7, 2026. Tracker item author (reply under @JDVance, quoted by Indy100). Follower count from X public metrics on Dec 7, 2026.",
       "rank_score": 1075975.0,
-      "rank": 22
+      "rank": 24
     },
     {
       "handle": "ScottJenningsKY",
@@ -814,7 +891,7 @@
       ],
       "source_notes": "Added Dec 1, 2026. Remarks opened via Mediaite (page opened). Mild critic: strategy advice, not an attack. Follower count from X public metrics on Dec 1, 2026. He did not post about it on X in the results searched.",
       "rank_score": 969517.0,
-      "rank": 23
+      "rank": 25
     },
     {
       "handle": "kilmeade",
@@ -843,7 +920,7 @@
       ],
       "source_notes": "Author of a critical item added Nov 18, 2026. Remarks were on radio, not on his X account; follower count is from @kilmeade X public metrics on Nov 18, 2026.",
       "rank_score": 929232.0,
-      "rank": 24
+      "rank": 26
     },
     {
       "handle": "clashreport",
@@ -867,7 +944,31 @@
       ],
       "source_notes": "Added Dec 1, 2026. Tracker item author. Listed because of reach (920K) and because the relay portrays Vance as sidelined; the claim is Rezaei’s, not the account’s. Follower count from X public metrics on Dec 1, 2026.",
       "rank_score": 920131.0,
-      "rank": 25
+      "rank": 27
+    },
+    {
+      "handle": "Number10cat",
+      "name": "Larry the Cat (parody)",
+      "followers": 909445,
+      "rank_reach": 909445,
+      "affiliation": "Unofficial parody account of the Downing Street cat (X bio).",
+      "side": "unspecified",
+      "main_criticisms": [
+        "Dec 10, 2026, quote-posting Vance on the NHS: “Number of US citizens with medical bill debts: 56 million. Number of British citizens with medical bill debts: 0.”"
+      ],
+      "critical_items": 1,
+      "appearances": 1,
+      "last_seen": "2026-12-10",
+      "last_seen_pt": "December 10, 2026, 1:24 PM PT",
+      "links": [
+        {
+          "label": "X quote of Vance NHS clip (Dec 10)",
+          "url": "https://x.com/Number10cat/status/2131138006924874058"
+        }
+      ],
+      "source_notes": "Added Dec 14, 2026. Parody account; tracker item author. Follower count from X public metrics on Dec 14, 2026.",
+      "rank_score": 909445.0,
+      "rank": 28
     },
     {
       "handle": "Jerusalem_Post",
@@ -891,7 +992,7 @@
       ],
       "source_notes": "Author of a critical article already in the tracker. Side is labeled institutional because this is a foreign newspaper, not a U.S. partisan office.",
       "rank_score": 902894.0,
-      "rank": 26
+      "rank": 29
     },
     {
       "handle": "AbdulElSayed",
@@ -920,7 +1021,7 @@
       ],
       "source_notes": "A November 17, 2026 post saying 'I look forward to the conversation, @VP' was opened and is civil, so it is not counted as a critical item. The October 16 post had 9,735 likes and 270,564 views when opened.",
       "rank_score": 897082.5,
-      "rank": 27
+      "rank": 30
     },
     {
       "handle": "VDHanson",
@@ -948,7 +1049,7 @@
       ],
       "source_notes": "Added Nov 21, 2026. Critique opened via The Daily Signal’s X post and its description of the segment; the 16-minute video itself was not reviewed, so wording is the outlet’s framing. Follower count from X public metrics on Nov 21, 2026.",
       "rank_score": 825509.0,
-      "rank": 28
+      "rank": 31
     },
     {
       "handle": "GovPressOffice",
@@ -972,7 +1073,7 @@
       ],
       "source_notes": "Added Dec 4, 2026. Quote seen via HuffPost (opened); the press office’s post itself was not opened. Follower count from X profile read Dec 4, 2026. Separate from @GavinNewsom.",
       "rank_score": 693612.0,
-      "rank": 29
+      "rank": 32
     },
     {
       "handle": "KarlRove",
@@ -1000,7 +1101,31 @@
       ],
       "source_notes": "Added Dec 4, 2026. Remarks opened via RealClearPolitics transcript and Mediaite. Follower count from X profile (@KarlRove) read Dec 4, 2026. He did not post the remarks on X in results searched.",
       "rank_score": 672200.0,
-      "rank": 30
+      "rank": 33
+    },
+    {
+      "handle": "JonathanPieNews",
+      "name": "Jonathan Pie",
+      "followers": 612690,
+      "rank_reach": 612690,
+      "affiliation": "British comedian’s satirical ‘news reporter’ character account (X bio).",
+      "side": "left",
+      "main_criticisms": [
+        "Dec 12, 2026, on Vance calling the NHS one of the worst health systems: “This is from a country where people set up GoFundMe pages to pay for their chemo.”"
+      ],
+      "critical_items": 1,
+      "appearances": 1,
+      "last_seen": "2026-12-12",
+      "last_seen_pt": "December 12, 2026, 2:51 AM PT",
+      "links": [
+        {
+          "label": "X quote of LBC on Vance’s NHS remarks (Dec 12)",
+          "url": "https://x.com/JonathanPieNews/status/2131703561410998667"
+        }
+      ],
+      "source_notes": "Added Dec 14, 2026. Tracker item author (42K likes). Side inferred from content. Follower count from X public metrics on Dec 14, 2026.",
+      "rank_score": 612690.0,
+      "rank": 34
     },
     {
       "handle": "ConceptualJames",
@@ -1024,7 +1149,7 @@
       ],
       "source_notes": "Opened Dec 1, 2026 as the post Mark Levin quoted. Follower count from X public metrics on Dec 1, 2026. His bio and the opened post do not state a party; side is a judgment from the criticism being aimed at Vance from the right, and it is labeled right for roster purposes.",
       "rank_score": 568076.0,
-      "rank": 31
+      "rank": 35
     },
     {
       "handle": "mitchellvii",
@@ -1048,7 +1173,7 @@
       ],
       "source_notes": "Added Nov 28, 2026. Tracker item author; mild critic (pro-Rubio and doubts Vance’s desire to run). Was in exclusions on Nov 27 for a pro-Rubio post that did not criticize Vance. Follower count from X public metrics on Nov 28, 2026.",
       "rank_score": 507156.0,
-      "rank": 32
+      "rank": 36
     },
     {
       "handle": "samstein",
@@ -1072,7 +1197,7 @@
       ],
       "source_notes": "Added Nov 25, 2026. Tracker item author. Side ‘left’ reflects The Bulwark/MSNBC anti-Trump orientation; he states no party. Follower count from X public metrics on Nov 25, 2026.",
       "rank_score": 505847.0,
-      "rank": 33
+      "rank": 37
     },
     {
       "handle": "JohnJHarwood",
@@ -1096,7 +1221,7 @@
       ],
       "source_notes": "Added Nov 28, 2026. Tracker item author. Side ‘left’ from the anti-Trump framing of his posts; no party affiliation is stated in his bio. The clip he quoted appears to date from August 2025. Follower count from X public metrics on Nov 28, 2026.",
       "rank_score": 503518.0,
-      "rank": 34
+      "rank": 38
     },
     {
       "handle": "RoKhanna",
@@ -1120,7 +1245,36 @@
       ],
       "source_notes": "Added Dec 4, 2026. Tracker item author. Elected office. Follower count from X public metrics on Dec 4, 2026.",
       "rank_score": 492375.0,
-      "rank": 35
+      "rank": 39
+    },
+    {
+      "handle": "CynicalPublius",
+      "name": "Cynical Publius",
+      "followers": 347958,
+      "rank_reach": 347958,
+      "affiliation": "Conservative commentator (bio: “Free thinker, despiser of totalitarianism”); no organization stated.",
+      "side": "right",
+      "main_criticisms": [
+        "Dec 3, 2026: compared the Samford speech to Republicans like Dole, McCain, Romney and Jeb Bush who “promoted big government, nanny state solutions, only to be wiped out.”",
+        "Dec 9, 2026: “deeply worried over JD Vance's current political rhetoric… 2028 will be a massive and cataclysmic political defeat for conservatism” (framed as constructive criticism)."
+      ],
+      "critical_items": 2,
+      "appearances": 2,
+      "last_seen": "2026-12-09",
+      "last_seen_pt": "December 9, 2026, 4:14 PM PT",
+      "links": [
+        {
+          "label": "X post on the Samford speech",
+          "url": "https://x.com/CynicalPublius/status/2128557948683342092"
+        },
+        {
+          "label": "X post: “deeply worried” (Dec 9)",
+          "url": "https://x.com/CynicalPublius/status/2130818420514173120"
+        }
+      ],
+      "source_notes": "Added Dec 4, 2026. Tracker item author. Follower count from X public metrics on Dec 4, 2026. Dec 14 update: one critical item; follower count refreshed (347,958).",
+      "rank_score": 434947.5,
+      "rank": 40
     },
     {
       "handle": "JohnCornyn",
@@ -1144,7 +1298,7 @@
       ],
       "source_notes": "Elected official quoted in a tracker article. No X post from Cornyn about this was opened in this update.",
       "rank_score": 414522.0,
-      "rank": 36
+      "rank": 41
     },
     {
       "handle": "hrkbenowen",
@@ -1168,7 +1322,7 @@
       ],
       "source_notes": "Added Dec 7, 2026. Prominent commenter (quote-post under Levin; 8 likes at read time). Side inferred from content; uncertain. Follower count from X public metrics on Dec 7, 2026.",
       "rank_score": 401396.0,
-      "rank": 37
+      "rank": 42
     },
     {
       "handle": "MarinaMedvin",
@@ -1192,7 +1346,7 @@
       ],
       "source_notes": "Added Nov 20, 2026. Marc Thiessen reposted the post. Follower count from X public metrics on Nov 20, 2026.",
       "rank_score": 361690.0,
-      "rank": 38
+      "rank": 43
     },
     {
       "handle": "joshtpm",
@@ -1216,31 +1370,7 @@
       ],
       "source_notes": "Added Nov 23, 2026. Found among quote posts of Byron York’s poll post. Follower count from X public metrics on Nov 23, 2026.",
       "rank_score": 353270.0,
-      "rank": 39
-    },
-    {
-      "handle": "CynicalPublius",
-      "name": "Cynical Publius",
-      "followers": 347957,
-      "rank_reach": 347957,
-      "affiliation": "Conservative commentator (bio: “Free thinker, despiser of totalitarianism”); no organization stated.",
-      "side": "right",
-      "main_criticisms": [
-        "Dec 3, 2026: compared the Samford speech to Republicans like Dole, McCain, Romney and Jeb Bush who “promoted big government, nanny state solutions, only to be wiped out.”"
-      ],
-      "critical_items": 1,
-      "appearances": 1,
-      "last_seen": "2026-12-03",
-      "last_seen_pt": "December 3, 2026, 10:32 AM PT",
-      "links": [
-        {
-          "label": "X post on the Samford speech",
-          "url": "https://x.com/CynicalPublius/status/2128557948683342092"
-        }
-      ],
-      "source_notes": "Added Dec 4, 2026. Tracker item author. Follower count from X public metrics on Dec 4, 2026.",
-      "rank_score": 347957.0,
-      "rank": 40
+      "rank": 44
     },
     {
       "handle": "FurkanGozukara",
@@ -1269,7 +1399,31 @@
       ],
       "source_notes": "Added Nov 27, 2026. Tracker item author. Very low engagement (1 like) relative to followers; reach likely overstates influence. Bio states no party. Follower count from X public metrics on Nov 27, 2026. Dec 1 update: one critical item (Stephen Miller theme; also relayed a Miles Taylor clip); follower count refreshed (277,443).",
       "rank_score": 346803.8,
-      "rank": 41
+      "rank": 45
+    },
+    {
+      "handle": "CliffordAsness",
+      "name": "Clifford Asness",
+      "followers": 344431,
+      "rank_reach": 344431,
+      "affiliation": "Co-founder, AQR Capital Management (public role; bio not checked).",
+      "side": "right",
+      "main_criticisms": [
+        "Dec 11, 2026, quote-posting Vance’s “Rigged markets aren't free markets”: free markets “have lead and will lead to the greatest broad-based prosperity the world has ever seen,” a truth “intentionally obscured by those who’d deride ‘free markets’ as an extremist position.”"
+      ],
+      "critical_items": 1,
+      "appearances": 1,
+      "last_seen": "2026-12-11",
+      "last_seen_pt": "December 11, 2026, 3:56 AM PT",
+      "links": [
+        {
+          "label": "X quote of Vance’s rigged-markets post (Dec 11)",
+          "url": "https://x.com/CliffordAsness/status/2131357483331404108"
+        }
+      ],
+      "source_notes": "Added Dec 14, 2026. Tracker item author. Side: free-market critic; affiliation is his widely known public role, not read from his bio this run. Follower count from X public metrics on Dec 14, 2026.",
+      "rank_score": 344431.0,
+      "rank": 46
     },
     {
       "handle": "EWErickson",
@@ -1311,7 +1465,7 @@
       ],
       "source_notes": "Added Nov 23, 2026. Both Nov 20 posts opened; one is a tracker item and the other counted as an appearance. Follower count from X public metrics on Nov 23, 2026. Raised the same electability doubt about Rubio. Nov 25 update: one critical item; follower count refreshed (271,965).",
       "rank_score": 339956.2,
-      "rank": 42
+      "rank": 47
     },
     {
       "handle": "ADL",
@@ -1335,7 +1489,7 @@
       ],
       "source_notes": "The same statement was quoted in a Jewish Insider report opened for this update. Side is labeled institutional because ADL is an advocacy group, not a party office.",
       "rank_score": 330552.0,
-      "rank": 43
+      "rank": 48
     },
     {
       "handle": "acnewsitics",
@@ -1359,7 +1513,55 @@
       ],
       "source_notes": "Added Nov 26, 2026. Prominent quote-poster under the Rupar clip. Follows 30,741. Follower count from X public metrics on Nov 26, 2026.",
       "rank_score": 328048.0,
-      "rank": 44
+      "rank": 49
+    },
+    {
+      "handle": "toddstarnes",
+      "name": "Todd Starnes",
+      "followers": 320683,
+      "rank_reach": 320683,
+      "affiliation": "Host, The Todd Starnes Radio Show (X bio).",
+      "side": "right",
+      "main_criticisms": [
+        "Dec 13, 2026: Vance “wants to move the Republican Party away from limited-government conservatism and towards big-government populism,” recalling his 2016 “America’s Hitler” remarks about Trump."
+      ],
+      "critical_items": 1,
+      "appearances": 1,
+      "last_seen": "2026-12-13",
+      "last_seen_pt": "December 13, 2026, 8:22 AM PT",
+      "links": [
+        {
+          "label": "X post on Vance’s populism (Dec 13)",
+          "url": "https://x.com/toddstarnes/status/2132149287249137866"
+        }
+      ],
+      "source_notes": "Added Dec 14, 2026. Tracker item author. Follower count from X public metrics on Dec 14, 2026.",
+      "rank_score": 320683.0,
+      "rank": 50
+    },
+    {
+      "handle": "ChrisVanHollen",
+      "name": "Sen. Chris Van Hollen",
+      "followers": 320325,
+      "rank_reach": 320325,
+      "affiliation": "U.S. Senator (D-Md.) (X bio).",
+      "side": "left",
+      "main_criticisms": [
+        "Dec 7, 2026, on Vance’s health-care remarks: “You had 2 years to show us your ‘great ideas’ & all you did was kick 15+ MILLION ppl off their healthcare to give tax cuts to the rich.”"
+      ],
+      "critical_items": 1,
+      "appearances": 1,
+      "last_seen": "2026-12-07",
+      "last_seen_pt": "December 7, 2026, 4:15 PM PT",
+      "links": [
+        {
+          "label": "X quote of Vance health-care clip (Dec 7)",
+          "url": "https://x.com/ChrisVanHollen/status/2130093904490025177"
+        }
+      ],
+      "source_notes": "Added Dec 14, 2026. Elected office; tracker item author. Follower count from X public metrics on Dec 14, 2026.",
+      "rank_score": 320325.0,
+      "rank": 51
     },
     {
       "handle": "josh_hammer",
@@ -1398,7 +1600,36 @@
       ],
       "source_notes": "Author of two critical X posts and one column already in the tracker. Follower count from X public metrics on November 18, 2026. Nov 19 update: one new critical item (radio clip); follower count refreshed Nov 19.",
       "rank_score": 297461.5,
-      "rank": 45
+      "rank": 52
+    },
+    {
+      "handle": "RichardHanania",
+      "name": "Richard Hanania",
+      "followers": 231432,
+      "rank_reach": 231432,
+      "affiliation": "Writer; newsletter author with monthly columns at UnHerd and the Boston Globe (from his X bio).",
+      "side": "unspecified",
+      "main_criticisms": [
+        "Nov 24, 2026, quoting The Bulwark’s “Stephen Miller 2028” piece: “When Trump looks at Vance and Rubio, he sees vultures salivating over his carcass.... When Trump looks at Stephen Miller, he sees a guy who would volunteer to be buried in the tomb with the pharaoh.”",
+        "Dec 8–11, 2026: “Yet another poll showing Rubio blowing Vance out of the water… No one likes your Hillbilly Socialism, JD”; said Vance “uses capitalism as his theory of everything wrong… the way Marxists do”; mocked his Emily in Paris speech."
+      ],
+      "critical_items": 2,
+      "appearances": 2,
+      "last_seen": "2026-12-08",
+      "last_seen_pt": "December 8, 2026, 12:42 PM PT",
+      "links": [
+        {
+          "label": "X post quoting the Bulwark on Miller",
+          "url": "https://x.com/RichardHanania/status/2125315194532618542"
+        },
+        {
+          "label": "X post on the Manhattan Institute poll (Dec 8)",
+          "url": "https://x.com/RichardHanania/status/2130402673614573767"
+        }
+      ],
+      "source_notes": "Added Nov 25, 2026. Tracker item author (theme: Stephen Miller). Side ‘unspecified’: his bio states no party. Follower count from X public metrics on Nov 25, 2026. Dec 14 update: one critical item; follower count refreshed (231,432).",
+      "rank_score": 289290.0,
+      "rank": 53
     },
     {
       "handle": "JoyceCarolOates",
@@ -1422,7 +1653,7 @@
       ],
       "source_notes": "Added Nov 26, 2026. Prominent quote-poster; also cited by The Daily Beast (Nov 26). Side ‘left’ from the opened post’s praise of the Democratic ‘blue wave.’ Follower count from X public metrics on Nov 26, 2026.",
       "rank_score": 286955.0,
-      "rank": 46
+      "rank": 54
     },
     {
       "handle": "MsAvaArmstrong",
@@ -1446,7 +1677,7 @@
       ],
       "source_notes": "Added Nov 25, 2026 as a 50,000+ quote-poster (source b). Follower count from X public metrics on Nov 25, 2026.",
       "rank_score": 277845.0,
-      "rank": 47
+      "rank": 55
     },
     {
       "handle": "BMeiselas",
@@ -1470,7 +1701,7 @@
       ],
       "source_notes": "Added Nov 21, 2026. Author of a critical tracker item. Follower count from X public metrics on Nov 21, 2026.",
       "rank_score": 277336.0,
-      "rank": 48
+      "rank": 56
     },
     {
       "handle": "politvidchannel",
@@ -1494,7 +1725,7 @@
       ],
       "source_notes": "266,923 followers from X public metrics on Nov 22, 2026. The opened thread anticipates a Democratic administration but the bio states no party, so side is unspecified. Engagement-to-view ratio is unusually high (see tracker item).",
       "rank_score": 266923.0,
-      "rank": 49
+      "rank": 57
     },
     {
       "handle": "stephenfhayes",
@@ -1518,7 +1749,36 @@
       ],
       "source_notes": "Added Nov 24, 2026. Prominent quote-poster under Vance’s Jensen Huang post (source b). Follower count from X public metrics on Nov 24, 2026.",
       "rank_score": 266674.0,
-      "rank": 50
+      "rank": 58
+    },
+    {
+      "handle": "SenThomTillis",
+      "name": "Thom Tillis",
+      "followers": 200645,
+      "rank_reach": 200645,
+      "affiliation": "U.S. Senator (R-North Carolina). Official government-verified Senate account. Jewish Insider noted that he declined to run for reelection.",
+      "side": "right",
+      "main_criticisms": [
+        "Said 'I don't buy it' about Vance's midterm explanation. He pointed to low Republican turnout and high independent turnout in North Carolina, and said that reading anything else into the result is 'demonstrating tone deafness before you even start the next election cycle.' He also said 'the American people are pro-Israel.'",
+        "Dec 13, 2026, NBC’s Meet the Press (USA Today): “Some of JD's proposals look like he thinks he can recreate that magic that President Trump created in the MAGA movement. It's just a bad look,” calling Vance’s revolution warning “hyperbolic language.”"
+      ],
+      "critical_items": 2,
+      "appearances": 2,
+      "last_seen": "2026-12-13",
+      "last_seen_pt": "December 13, 2026 (Meet the Press)",
+      "links": [
+        {
+          "label": "Jewish Insider report",
+          "url": "https://jewishinsider.com/2026/11/gop-senators-skeptical-vance-midterms-iran-israel/"
+        },
+        {
+          "label": "USA Today: Tillis, Cassidy reject Vance’s economic messaging (Dec 13)",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/13/jd-vance-populism-thom-tillis-bill-cassidy/93219241007/"
+        }
+      ],
+      "source_notes": "Elected official quoted in a tracker article. His personal account @ThomTillis (41,023 followers) was also opened; the official account is used here. Dec 14 update: one critical item (Meet the Press, via USA Today, opened); follower count from X profile read Dec 14, 2026 (200,645).",
+      "rank_score": 250806.2,
+      "rank": 59
     },
     {
       "handle": "marcthiessen",
@@ -1571,7 +1831,7 @@
       ],
       "source_notes": "Author of a critical tracker post and op-ed. The Fox appearance was opened via Mediaite. Nov 19 update: one new critical item and a follow-up reply (two appearances); follower count refreshed Nov 19. Follower count refreshed Nov 20. Nov 24 update: one critical quote post (endorsing Friedman); follower count refreshed (105,901). Dec 1 update: one critical quote post on the Samford speech; follower count refreshed (105,826).",
       "rank_score": 238108.5,
-      "rank": 51
+      "rank": 60
     },
     {
       "handle": "LizaRosen0000",
@@ -1595,7 +1855,7 @@
       ],
       "source_notes": "Added Nov 27, 2026. Tracker item author. Follows 118,771 (follow-back pattern). Side ‘right’ from her pro-Trump framing (“stain Trump’s legacy”) and pro-Israel stance. Follower count from X public metrics on Nov 27, 2026.",
       "rank_score": 236184.0,
-      "rank": 52
+      "rank": 61
     },
     {
       "handle": "factpostnews",
@@ -1623,7 +1883,7 @@
       ],
       "source_notes": "Author of a critical tracker item. No partisan affiliation is stated in the bio, so side is left unspecified rather than invented. Nov 21 update: on Nov 20 it posted Vance’s Nov 2025 'The American people don’t want stupid wars' clip without comment as the Iran war passed 265 days; counted as an appearance, not a new critical item. Follower count refreshed Nov 21.",
       "rank_score": 235268.0,
-      "rank": 53
+      "rank": 62
     },
     {
       "handle": "TPM",
@@ -1647,31 +1907,7 @@
       ],
       "source_notes": "Included as a media outlet with 230,805 X followers (X public metrics, Dec 1, 2026). Its bio and the opened article do not state a party on their face, so side is unspecified; the article’s opinions are TPM’s characterization and have not been rated here.",
       "rank_score": 230805.0,
-      "rank": 54
-    },
-    {
-      "handle": "RichardHanania",
-      "name": "Richard Hanania",
-      "followers": 230527,
-      "rank_reach": 230527,
-      "affiliation": "Writer; newsletter author with monthly columns at UnHerd and the Boston Globe (from his X bio).",
-      "side": "unspecified",
-      "main_criticisms": [
-        "Nov 24, 2026, quoting The Bulwark’s “Stephen Miller 2028” piece: “When Trump looks at Vance and Rubio, he sees vultures salivating over his carcass.... When Trump looks at Stephen Miller, he sees a guy who would volunteer to be buried in the tomb with the pharaoh.”"
-      ],
-      "critical_items": 1,
-      "appearances": 1,
-      "last_seen": "2026-11-24",
-      "last_seen_pt": "November 24, 2026, 11:46 AM PT",
-      "links": [
-        {
-          "label": "X post quoting the Bulwark on Miller",
-          "url": "https://x.com/RichardHanania/status/2125315194532618542"
-        }
-      ],
-      "source_notes": "Added Nov 25, 2026. Tracker item author (theme: Stephen Miller). Side ‘unspecified’: his bio states no party. Follower count from X public metrics on Nov 25, 2026.",
-      "rank_score": 230527.0,
-      "rank": 55
+      "rank": 63
     },
     {
       "handle": "JamesCarville",
@@ -1695,7 +1931,7 @@
       ],
       "source_notes": "Added Dec 4, 2026. Seen via the NY Post’s X post. Mild: a prediction about Trump that implicates Vance. Follower count from X profile read Dec 4, 2026.",
       "rank_score": 225030.0,
-      "rank": 56
+      "rank": 64
     },
     {
       "handle": "SarahLongwell25",
@@ -1724,7 +1960,7 @@
       ],
       "source_notes": "Added Nov 28, 2026. Tracker item author; tied to a media outlet (The Bulwark). Side ‘right’: The Bulwark is a center-right, anti-Trump outlet. The clip she quoted appears to date from August 2025. Follower count from X public metrics on Nov 28, 2026. Dec 4 update: one critical item; follower count refreshed (177,929).",
       "rank_score": 222411.2,
-      "rank": 57
+      "rank": 65
     },
     {
       "handle": "JosephFordCotto",
@@ -1771,7 +2007,7 @@
       ],
       "source_notes": "Added Nov 23, 2026. Follower count from X public metrics on Nov 23, 2026. Bio states no party, so side is unspecified. Engagement is near zero relative to followers (following 96,687), so reach may be overstated (see tracker item). Nov 27 update: one critical item (two posts); follower count refreshed (126,046). Nov 28 update: one critical item (three posts, with repeated text); follower count refreshed (126,064). Dec 1 update: one critical item (five repeated posts); follower count refreshed (126,006).",
       "rank_score": 220510.5,
-      "rank": 58
+      "rank": 66
     },
     {
       "handle": "RepFine",
@@ -1804,7 +2040,7 @@
       ],
       "source_notes": "A search of @RepFine and @VoteRandyFine from November 1 through this update returned no posts about Vance. The criticism is from interviews that were opened, including one already in the tracker.",
       "rank_score": 209082.5,
-      "rank": 59
+      "rank": 67
     },
     {
       "handle": "JBPritzker",
@@ -1828,7 +2064,7 @@
       ],
       "source_notes": "Added Dec 4, 2026. Tracker item author. Elected office. Follower count from X public metrics on Dec 4, 2026.",
       "rank_score": 208831.0,
-      "rank": 60
+      "rank": 68
     },
     {
       "handle": "ImBreckWorsham",
@@ -1852,31 +2088,7 @@
       ],
       "source_notes": "Added Nov 19, 2026. Follower count from X public metrics on Nov 19, 2026.",
       "rank_score": 201016.0,
-      "rank": 61
-    },
-    {
-      "handle": "SenThomTillis",
-      "name": "Thom Tillis",
-      "followers": 200351,
-      "rank_reach": 200351,
-      "affiliation": "U.S. Senator (R-North Carolina). Official government-verified Senate account. Jewish Insider noted that he declined to run for reelection.",
-      "side": "right",
-      "main_criticisms": [
-        "Said 'I don't buy it' about Vance's midterm explanation. He pointed to low Republican turnout and high independent turnout in North Carolina, and said that reading anything else into the result is 'demonstrating tone deafness before you even start the next election cycle.' He also said 'the American people are pro-Israel.'"
-      ],
-      "critical_items": 1,
-      "appearances": 1,
-      "last_seen": "2026-11-11",
-      "last_seen_pt": "November 11, 2026 (remarks in the Jewish Insider article)",
-      "links": [
-        {
-          "label": "Jewish Insider report",
-          "url": "https://jewishinsider.com/2026/11/gop-senators-skeptical-vance-midterms-iran-israel/"
-        }
-      ],
-      "source_notes": "Elected official quoted in a tracker article. His personal account @ThomTillis (41,023 followers) was also opened; the official account is used here.",
-      "rank_score": 200351.0,
-      "rank": 62
+      "rank": 69
     },
     {
       "handle": "GOP_is_Gutless",
@@ -1900,7 +2112,7 @@
       ],
       "source_notes": "Added Nov 28, 2026. Tracker item author; relays poll framing unfavorable to Vance, so a mild critic. Follows 37,527 (follow-back pattern). Follower count from X public metrics on Nov 28, 2026.",
       "rank_score": 194384.0,
-      "rank": 63
+      "rank": 70
     },
     {
       "handle": "jessesingal",
@@ -1924,7 +2136,7 @@
       ],
       "source_notes": "Added Nov 24, 2026. Prominent quote-poster under Vance’s Jensen Huang post (source b). Bio states no party. Follower count from X public metrics on Nov 24, 2026.",
       "rank_score": 190236.0,
-      "rank": 64
+      "rank": 71
     },
     {
       "handle": "DecodingFoxNews",
@@ -1948,7 +2160,7 @@
       ],
       "source_notes": "Added Nov 26, 2026. Prominent quote-poster under the Rupar clip. Follower count from X public metrics on Nov 26, 2026.",
       "rank_score": 189035.0,
-      "rank": 65
+      "rank": 72
     },
     {
       "handle": "WSJopinion",
@@ -1977,7 +2189,7 @@
       ],
       "source_notes": "The full editorial text was opened in a Hindustan Times reprint under the title \"JD Vance's Theory of Election Defeat.\" Iran International independently attributed the same quotations to the Journal's editorial board. A direct wsj.com fetch timed out, so the Journal URL is not listed.",
       "rank_score": 188785.0,
-      "rank": 66
+      "rank": 73
     },
     {
       "handle": "koshercockney",
@@ -2002,7 +2214,7 @@
       "source_notes": "Prominent commenter in the Walsh thread (source b). The quote-post had 137 likes and 2,652 views when opened. A separate November 16 post asking whether readers would vote for Marco Rubio is not by itself a critique of Vance and is not counted. Nov 18 final-results update: follower count refreshed at poll close (183,833); the quote-post had 248 likes and 4,007 views.",
       "in_walsh_thread": true,
       "rank_score": 183833.0,
-      "rank": 67
+      "rank": 74
     },
     {
       "handle": "Doranimated",
@@ -2026,7 +2238,7 @@
       ],
       "source_notes": "Author of a critical tracker article. On October 15, 2026, Doran wrote on X that 'Yoram claims that I am against JD Vance. This is simply false' and that he intends to decide about 2028 in 2028. That post is not a retraction of the essay, but it is noted here so the record is not overstated.",
       "rank_score": 183340.0,
-      "rank": 68
+      "rank": 75
     },
     {
       "handle": "shipwreckedcrew",
@@ -2050,7 +2262,7 @@
       ],
       "source_notes": "Author of a critical tracker item, one of the original examples used to start the tracker.",
       "rank_score": 182718.0,
-      "rank": 69
+      "rank": 76
     },
     {
       "handle": "PinoAmericano",
@@ -2085,7 +2297,7 @@
       "source_notes": "Prominent commenter in the Walsh thread (source b), plus two earlier critical posts opened in the same search. The poll quote-post had 913 likes and 16,976 views when opened. Nov 18 final-results update: follower count refreshed at poll close (117,273); the poll quote-post finished with 1,187 likes, 121 reposts and 23,610 views.",
       "in_walsh_thread": true,
       "rank_score": 175909.5,
-      "rank": 70
+      "rank": 77
     },
     {
       "handle": "iyad_elbaghdadi",
@@ -2109,7 +2321,7 @@
       ],
       "source_notes": "Added Nov 21, 2026. Author of a critical tracker item. No U.S. partisan identity is stated in the bio, so side is unspecified. Follower count from X public metrics on Nov 21, 2026.",
       "rank_score": 157730.0,
-      "rank": 71
+      "rank": 78
     },
     {
       "handle": "AnnieForTruth",
@@ -2133,7 +2345,7 @@
       ],
       "source_notes": "Added Dec 1, 2026. Tracker item author. Side ‘left’ from bio hashtags. Mild critic: dismisses Vance’s candidacy. Follower count from X public metrics on Dec 1, 2026.",
       "rank_score": 146730.0,
-      "rank": 72
+      "rank": 79
     },
     {
       "handle": "Rach_IC",
@@ -2157,7 +2369,31 @@
       ],
       "source_notes": "Added Nov 27, 2026. Tracker item author; tied to conservative outlets Townhall and Arizona Insiders. Follower count from X public metrics on Nov 27, 2026.",
       "rank_score": 143122.0,
-      "rank": 73
+      "rank": 80
+    },
+    {
+      "handle": "JoelWebbon",
+      "name": "Joel Webbon",
+      "followers": 141280,
+      "rank_reach": 141280,
+      "affiliation": "Pastor; president of Right Response Ministries (X bio).",
+      "side": "right",
+      "main_criticisms": [
+        "Dec 9, 2026, on Vance lighting a menorah at his Hanukkah reception: “This is idolatry and blasphemy against the Christ. He’s done.”"
+      ],
+      "critical_items": 1,
+      "appearances": 1,
+      "last_seen": "2026-12-09",
+      "last_seen_pt": "December 9, 2026, 3:36 PM PT",
+      "links": [
+        {
+          "label": "X quote of AFpost menorah photo (Dec 9)",
+          "url": "https://x.com/JoelWebbon/status/2130808806774800468"
+        }
+      ],
+      "source_notes": "Added Dec 14, 2026. Tracker item author; tied to a religious organization. Follower count from X public metrics on Dec 14, 2026.",
+      "rank_score": 141280.0,
+      "rank": 81
     },
     {
       "handle": "Ghostofcynthia",
@@ -2181,7 +2417,31 @@
       ],
       "source_notes": "Added Nov 25, 2026. Tracker item author. Account created June 2024, follows 32,039; reach may overstate influence. Follower count from X public metrics on Nov 25, 2026.",
       "rank_score": 136817.0,
-      "rank": 74
+      "rank": 82
+    },
+    {
+      "handle": "janecoaston",
+      "name": "Jane Coaston",
+      "followers": 133866,
+      "rank_reach": 133866,
+      "affiliation": "Host of Crooked Media’s What A Day (X bio).",
+      "side": "left",
+      "main_criticisms": [
+        "Dec 11, 2026, quote-posting Rupar’s Enten clip: “wow, crazy how Guy Who Talks Down To Everyone might not be popular.”"
+      ],
+      "critical_items": 0,
+      "appearances": 1,
+      "last_seen": "2026-12-11",
+      "last_seen_pt": "December 11, 2026, 10:34 AM PT",
+      "links": [
+        {
+          "label": "X quote of Rupar/Enten (Dec 11)",
+          "url": "https://x.com/janecoaston/status/2131457597744324644"
+        }
+      ],
+      "source_notes": "Added Dec 14, 2026. Prominent commenter (quote-post under a tracker item). Follower count from X public metrics on Dec 14, 2026.",
+      "rank_score": 133866.0,
+      "rank": 83
     },
     {
       "handle": "SundaeDivine",
@@ -2205,7 +2465,7 @@
       ],
       "source_notes": "Added Dec 7, 2026. Prominent commenter (132.6K). Side inferred from content; uncertain. Follower count from X public metrics on Dec 7, 2026.",
       "rank_score": 132643.0,
-      "rank": 75
+      "rank": 84
     },
     {
       "handle": "AP4Liberty",
@@ -2229,7 +2489,7 @@
       ],
       "source_notes": "Added Dec 4, 2026. Tracker item author. Follower count from X public metrics on Dec 4, 2026.",
       "rank_score": 113278.0,
-      "rank": 76
+      "rank": 85
     },
     {
       "handle": "NoahCRothman",
@@ -2257,7 +2517,31 @@
       ],
       "source_notes": "Added Nov 20, 2026. Steve Cortes quoted this post to counter it. Follower count from X public metrics on Nov 20, 2026.",
       "rank_score": 111696.0,
-      "rank": 77
+      "rank": 86
+    },
+    {
+      "handle": "SenBillCassidy",
+      "name": "Sen. Bill Cassidy",
+      "followers": 107472,
+      "rank_reach": 107472,
+      "affiliation": "U.S. Senator (R-La.), outgoing after losing his 2026 primary (X bio; USA Today).",
+      "side": "right",
+      "main_criticisms": [
+        "Dec 13, 2026, CNN’s State of the Union (USA Today): agreed with Vance’s diagnosis but “His prescription is more populism. I reject that… Populism gives… a politician the ability to pick winners and losers.”"
+      ],
+      "critical_items": 1,
+      "appearances": 1,
+      "last_seen": "2026-12-13",
+      "last_seen_pt": "December 13, 2026",
+      "links": [
+        {
+          "label": "USA Today: Tillis, Cassidy reject Vance’s economic messaging (Dec 13)",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/13/jd-vance-populism-thom-tillis-bill-cassidy/93219241007/"
+        }
+      ],
+      "source_notes": "Added Dec 14, 2026. Elected office; remarks via USA Today (opened), not his own post. Follower count from X profile read Dec 14, 2026.",
+      "rank_score": 107472.0,
+      "rank": 87
     },
     {
       "handle": "Dede_Watson",
@@ -2281,7 +2565,7 @@
       ],
       "source_notes": "Added Nov 26, 2026. Prominent reply under @VP’s Iowa post. Follows 75,231 and has 244K posts (follow-back pattern); reach may overstate influence. Follower count from X public metrics on Nov 26, 2026.",
       "rank_score": 105617.0,
-      "rank": 78
+      "rank": 88
     },
     {
       "handle": "RepDonBacon",
@@ -2305,7 +2589,7 @@
       ],
       "source_notes": "Added Dec 1, 2026. Quote seen only as reported by the Daily Mail (page opened); the NYT piece was not opened. Follower count from X public metrics on Dec 1, 2026 (@RepDonBacon, 97,765).",
       "rank_score": 97765.0,
-      "rank": 79
+      "rank": 89
     },
     {
       "handle": "Normsmusic",
@@ -2329,7 +2613,7 @@
       ],
       "source_notes": "Added Dec 1, 2026. Tracker item author (Stephen Miller theme). Follows 56,424; engagement very low. Follower count from X public metrics on Dec 1, 2026.",
       "rank_score": 96353.0,
-      "rank": 80
+      "rank": 90
     },
     {
       "handle": "DavidM_Friedman",
@@ -2353,7 +2637,7 @@
       ],
       "source_notes": "Added Nov 24, 2026. Tracker item author. Follower count from X public metrics on Nov 24, 2026.",
       "rank_score": 94184.0,
-      "rank": 81
+      "rank": 91
     },
     {
       "handle": "LqLana",
@@ -2377,7 +2661,7 @@
       ],
       "source_notes": "Added Nov 26, 2026. Tracker item author. Follows 52,368 (follow-back network). Follower count from X public metrics on Nov 26, 2026.",
       "rank_score": 93149.0,
-      "rank": 82
+      "rank": 92
     },
     {
       "handle": "Damaan4u33",
@@ -2401,7 +2685,7 @@
       ],
       "source_notes": "Added Dec 1, 2026. Tracker item author. Follows 39,760 (follow-back pattern); reach may overstate influence. Follower count from X public metrics on Dec 1, 2026.",
       "rank_score": 92888.0,
-      "rank": 83
+      "rank": 93
     },
     {
       "handle": "sidrosenberg19",
@@ -2448,7 +2732,7 @@
       ],
       "source_notes": "Quoted in the November 6 JTA article already in the tracker; his own X posts were then opened. The November 4 post had 5,219 likes and 1,122,697 views when opened. An October 22 post mentioning Vance among officials who have 'done a great job exposing fraud' is not a critique and is not counted. Included under the organization/office exception (77 WABC and the Holocaust Memorial Council). Nov 25 update: one critical item (C14 interview clip).",
       "rank_score": 91390.0,
-      "rank": 84
+      "rank": 94
     },
     {
       "handle": "asukagrypr",
@@ -2477,7 +2761,31 @@
       ],
       "source_notes": "Added Nov 26, 2026. Tracker item author. Account created February 2024; low engagement relative to followers. Follower count from X public metrics on Nov 26, 2026. Nov 28 update: one more critical item (assimilation post); follower count refreshed.",
       "rank_score": 86903.8,
-      "rank": 85
+      "rank": 95
+    },
+    {
+      "handle": "GroverNorquist",
+      "name": "Grover Norquist",
+      "followers": 73999,
+      "rank_reach": 73999,
+      "affiliation": "President, Americans for Tax Reform (X bio).",
+      "side": "right",
+      "main_criticisms": [
+        "Dec 12, 2026: “When asked directly if he’d raise taxes, JD Vance said yes… Vance is breaking from President Trump’s tax cut agenda. Very disappointing.”"
+      ],
+      "critical_items": 1,
+      "appearances": 1,
+      "last_seen": "2026-12-12",
+      "last_seen_pt": "December 12, 2026, 7:43 AM PT",
+      "links": [
+        {
+          "label": "X post on Vance’s tax remarks (Dec 12)",
+          "url": "https://x.com/GroverNorquist/status/2131776969020784952"
+        }
+      ],
+      "source_notes": "Added Dec 14, 2026. Major organization (ATR); tracker item author. Follower count from X public metrics on Dec 14, 2026.",
+      "rank_score": 73999.0,
+      "rank": 96
     },
     {
       "handle": "GOP__Ls",
@@ -2501,7 +2809,7 @@
       ],
       "source_notes": "Added Nov 21, 2026. Author of a critical tracker item (authenticity rated Uncertain: engagement unusually high relative to views). The bio is anti-Republican but states no party or organization, so side is unspecified. Follower count from X public metrics on Nov 21, 2026.",
       "rank_score": 72469.0,
-      "rank": 86
+      "rank": 97
     },
     {
       "handle": "lesleyabravanel",
@@ -2525,7 +2833,7 @@
       ],
       "source_notes": "Added Dec 7, 2026. Tracker item author. Side inferred from bio (“Queen Antifa”) and content. Follower count from X public metrics on Dec 7, 2026.",
       "rank_score": 71869.0,
-      "rank": 87
+      "rank": 98
     },
     {
       "handle": "nickreeves9876",
@@ -2549,7 +2857,7 @@
       ],
       "source_notes": "Added Nov 28, 2026. Tracker item author. Side ‘left’ from his #RejoinEU/#FBPE profile tags (UK anti-Brexit); follows 33,287 (follow-back pattern). Follower count from X public metrics on Nov 28, 2026.",
       "rank_score": 67207.0,
-      "rank": 88
+      "rank": 99
     },
     {
       "handle": "RepMoskowitz",
@@ -2573,7 +2881,7 @@
       ],
       "source_notes": "Added Dec 7, 2026. Elected office. Seen via MeidasTouch relay, not his own post. Follower count from X profile read Dec 7, 2026.",
       "rank_score": 66424.0,
-      "rank": 89
+      "rank": 100
     },
     {
       "handle": "Bratt_world",
@@ -2597,7 +2905,7 @@
       ],
       "source_notes": "Added Nov 24, 2026 as a 50,000+ replier (source b). Very high post volume (268,387 posts); a generic remark, so reach likely overstates influence.",
       "rank_score": 66057.0,
-      "rank": 90
+      "rank": 101
     },
     {
       "handle": "OrganizerMemes",
@@ -2621,7 +2929,7 @@
       ],
       "source_notes": "Added Dec 4, 2026. Prominent commenter (quote-post under @JDVance’s Rove post; 13 likes at read time). Side ‘left’ inferred from content; uncertain. Follower count from X public metrics on Dec 4, 2026.",
       "rank_score": 62759.0,
-      "rank": 91
+      "rank": 102
     },
     {
       "handle": "whitesocksAF",
@@ -2645,7 +2953,7 @@
       ],
       "source_notes": "Added Nov 28, 2026. Tracker item author; part of the nativist-right backlash targeting Usha Vance’s heritage. Follower count from X public metrics on Nov 28, 2026.",
       "rank_score": 62685.0,
-      "rank": 92
+      "rank": 103
     },
     {
       "handle": "CUFIActionFund",
@@ -2679,7 +2987,7 @@
       ],
       "source_notes": "Included under the organization exception. A search of @CUFI and @CUFIActionFund from November 1 through this update did not return a post that stated this memo; the public record used here is the reporting that quotes it. Ranking uses the parent @CUFI follower count (56,979), which is disclosed, because the Action Fund account itself has 521 followers.",
       "rank_score": 56979.0,
-      "rank": 93
+      "rank": 104
     },
     {
       "handle": "RepShontelBrown",
@@ -2703,7 +3011,7 @@
       ],
       "source_notes": "Added Dec 4, 2026. Tracker item author. Elected office; just above the 50K threshold. Follower count from X public metrics on Dec 4, 2026.",
       "rank_score": 50571.0,
-      "rank": 94
+      "rank": 105
     },
     {
       "handle": "BarbaraComstock",
@@ -2732,7 +3040,7 @@
       ],
       "source_notes": "Below 50K followers; included under the elected-office criterion as a former member of Congress (Republican). Author of a critical item added Nov 18 and a prominent quoter of the Kilmeade clip. Follower count from X public metrics on Nov 18, 2026.",
       "rank_score": 49277.5,
-      "rank": 95
+      "rank": 106
     },
     {
       "handle": "gerardtbaker",
@@ -2756,7 +3064,7 @@
       ],
       "source_notes": "Added Nov 24, 2026 under the major-organization (media outlet) rule; the account has fewer than 50,000 followers. Side ‘right’ reflects the WSJ opinion pages’ conservative orientation, not a stated party. Follower count from X public metrics on Nov 24, 2026.",
       "rank_score": 41795.0,
-      "rank": 96
+      "rank": 107
     },
     {
       "handle": "prioritiesUSA",
@@ -2784,7 +3092,7 @@
       ],
       "source_notes": "Added Nov 23, 2026 under the major-organization (PAC) rule; the account has fewer than 50,000 followers. Follower count from X public metrics on Nov 23, 2026.",
       "rank_score": 40860.0,
-      "rank": 97
+      "rank": 108
     },
     {
       "handle": "deborahlipstadt",
@@ -2808,7 +3116,7 @@
       ],
       "source_notes": "Below 50K followers; included under the major-office criterion as a former U.S. special envoy. Her bio and the opened post do not state a party, so side is unspecified. Follower count from X public metrics on Nov 18, 2026.",
       "rank_score": 26721.0,
-      "rank": 98
+      "rank": 109
     }
   ]
 }
