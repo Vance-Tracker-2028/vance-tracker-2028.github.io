@@ -1,7 +1,7 @@
 {
   "title": "Rival watch",
-  "last_updated": "2026-12-14",
-  "last_updated_pt": "December 14, 2026, 7:57 AM PT",
+  "last_updated": "2026-12-21",
+  "last_updated_pt": "December 21, 2026, 8:02 AM PT",
   "timezone": "America/Los_Angeles",
   "method": "The top five Republican 2028 contenders by the tracker’s national primary polling average (polls_2028.json), re-ranked each update. Vance, Rubio and DeSantis are ranked by the simple average across all opened polls (Vance and Rubio appear in every opened poll; DeSantis is missing from the Harvard CAPS/Harris poll, so his n is smaller). Places 4–5 are ranked by each candidate’s mean share among only the opened polls that reported him (n shown), because most polls do not report minor candidates; Donald Trump (constitutionally barred) is excluded. Stance on each item is toward that rival, not toward Vance. Only items actually opened are listed; favorability is shown only where a poll was opened.",
   "ranking": [
@@ -24,7 +24,7 @@
     {
       "rank": 3,
       "candidate": "Ron DeSantis",
-      "poll_average": 13.0,
+      "poll_average": 13,
       "n_polls": 13,
       "previous_rank": 3,
       "previous_average": 12.8
@@ -40,7 +40,7 @@
     {
       "rank": 5,
       "candidate": "Robert F. Kennedy Jr.",
-      "poll_average": 4.0,
+      "poll_average": 4,
       "n_polls": 7,
       "previous_rank": 5,
       "previous_average": 4.3
@@ -50,19 +50,55 @@
     {
       "candidate": "Marco Rubio",
       "rank": 2,
-      "poll_average": 30.4,
-      "n_polls": 14,
+      "poll_average": 29,
+      "n_polls": 18,
       "role": "Secretary of State",
-      "momentum": "Up. Average 30.4 (14 polls; was 30.2). The Manhattan Institute poll (Nov 19–23, released Dec 8) put him at 42% to Vance’s 17% and 57–23 head-to-head, a reversal from July; he still led 50–27 if Trump endorsed Vance. NBC News (Dec 13) had Rubio and Vance tied at 32, with Rubio up 23–20 in the open-ended version; Yale Youth Poll had Rubio 28, Vance 26. Better net favorability than Vance in both new polls that tested both (Manhattan Institute 43/51 vs. 41/56; Cygnal 39/47 vs. 39/54). Large accounts ran Rubio-vs-Vance prompts (John Rich, Sassafrass84, Milajoy). Criticism from Adam Kinzinger over Ukraine.",
+      "momentum": "Mixed-up (surging in polls, signaling caution on running). Tracker average 29% (18 polls; was 30.4%), while he overtook Vance in the RCP 10-poll national average (33.8% to 30.1%, Rubio +3.7) and jumped from <5% to 30% in TPUSA's AmericaFest straw poll. Won Washington Post/Ipsos (27–22) and trailed closely in Echelon (31–34). Yet Bloomberg reported Dec 18 he is leaning against running in 2028 if Vance runs, even as POLITICO Magazine (Dec 20) reported GOP donors like Ken Griffin want Rubio to challenge Vance. Economist/YouGov (Dec 11–14) gave Rubio 44/48 among familiar adults vs. Vance's 40/55.",
       "favorability": {
-        "pollster": "Manhattan Institute",
-        "dates": "2026-11-19 to 2026-11-23",
-        "favorable": 43,
-        "unfavorable": 51,
-        "source_url": "https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms",
-        "note": "Report opened Dec 14, 2026: Rubio 43 / 51 (net -8) vs. Vance 41 / 56 (net -14); among Republicans Rubio 71 / 23, Vance 64 / 31. Cygnal (Dec 1–3, 1,500 LV; deck opened): Rubio 39 / 47 (-8) vs. Vance 39 / 54 (-15). Earlier: Harvard CAPS/Harris Nov 20–23, Rubio 40 / 36."
+        "pollster": "Economist/YouGov",
+        "dates": "2026-12-11 to 2026-12-14",
+        "favorable": 44,
+        "unfavorable": 48,
+        "source_url": "https://yougov.com/en-us/articles/56185-jd-vance-marco-rubio-2028-election-federal-reserve-interest-rates-donald-trump-age-december-11-14-2026-economist-yougov-poll",
+        "note": "Among Americans familiar with each figure (opened Dec 21, 2026): Rubio 44% favorable / 48% unfavorable vs. Vance 40% / 55%. Among familiar Republicans: Rubio 85% vs. Vance 83% (all Republicans: Vance 78% vs. Rubio 70% due to name-ID gap)."
       },
       "items": [
+        {
+          "date": "2026-12-20",
+          "source": "POLITICO Magazine",
+          "handle": "politico",
+          "followers": null,
+          "stance": "news",
+          "summary": "POLITICO Magazine ('The GOP Wants Marco Rubio to Save It From JD Vance') detailed donor and establishment efforts to recruit Rubio for 2028 as he took a +3.7 lead over Vance in the RCP national primary average.",
+          "engagement": {
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "quotes": null,
+            "views": null,
+            "engagement_rate_vs_followers_pct": null
+          },
+          "url": "https://www.politico.com/news/magazine/2026/12/20/rubio-vance-republicans-2028-01221904",
+          "added_on": "2026-12-21"
+        },
+        {
+          "date": "2026-12-18",
+          "source": "unusual_whales (via Bloomberg)",
+          "handle": "unusual_whales",
+          "followers": 5359391,
+          "stance": "news",
+          "summary": "Bloomberg reported Rubio is leaning against running for president in 2028 if JD Vance enters, citing their relationship and viewing 2032 as a better window despite donor pressure (relayed by @unusual_whales, 221K views; @DeItaone, 212K views).",
+          "engagement": {
+            "likes": 1241,
+            "reposts": 40,
+            "replies": 25,
+            "quotes": 19,
+            "views": 221354,
+            "engagement_rate_vs_followers_pct": 0.02
+          },
+          "url": "https://x.com/unusual_whales/status/2133944626528612795",
+          "added_on": "2026-12-21"
+        },
         {
           "date": "2026-12-08",
           "source": "Manhattan Institute",
@@ -166,7 +202,7 @@
             "replies": 8,
             "quotes": 4,
             "views": 34604,
-            "engagement_rate_vs_followers_pct": 0.0
+            "engagement_rate_vs_followers_pct": 0
           },
           "url": "https://x.com/politico/status/2129026121794543871",
           "added_on": "2026-12-07"
@@ -202,7 +238,7 @@
             "replies": 1776,
             "quotes": 262,
             "views": 39827,
-            "engagement_rate_vs_followers_pct": 5.0
+            "engagement_rate_vs_followers_pct": 5
           },
           "url": "https://x.com/larry_mcwethy/status/2128540273139724504",
           "added_on": "2026-12-04"
@@ -577,12 +613,30 @@
     {
       "candidate": "Ron DeSantis",
       "rank": 3,
-      "poll_average": 13.0,
-      "n_polls": 13,
+      "poll_average": 12.7,
+      "n_polls": 17,
       "role": "Governor of Florida (term-limited; leaves office January 2027)",
-      "momentum": "Up slightly. Average 13.0 (13 polls; was 12.8): 17% in the Manhattan Institute poll (tied with Vance), 16% in NBC News, 15% in Yale, 6% in Zogby. Dec 14 he quote-posted (as an image) a @PollTracker2024 post on a Stop the Spending Coalition poll showing him leading Sen. Rick Scott 75–17 in a hypothetical 2030 Florida Senate primary, writing “If nominated I will not run. If elected I will not serve.” That rules out the 2030 Senate race only; it says nothing about 2028. His fiscal posts (New York Medicaid vs. Florida budget, 16.8K likes) drew his biggest engagement of the week.",
+      "momentum": "Flat to down. Tracker average 12.7% (17 polls; was 13.0%); RCP average 12.3%. Scored 10–14% across the four new December national polls and 9% in the TPUSA AmericaFest straw poll (up from <3% in 2025). The Floridian reported Dec 21 that DeSantis allegedly told donors at a private Miami dinner he will not run for president in 2028.",
       "favorability": null,
       "items": [
+        {
+          "date": "2026-12-21",
+          "source": "The Floridian",
+          "handle": "Floridianpress",
+          "followers": null,
+          "stance": "news",
+          "summary": "The Floridian reported that Gov. Ron DeSantis allegedly told donors and supporters at a private Miami gathering that he will not run for president in 2028.",
+          "engagement": {
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "quotes": null,
+            "views": null,
+            "engagement_rate_vs_followers_pct": null
+          },
+          "url": "https://floridianpress.com/2026/12/governor-ron-desantis-will-not-run-for-president-in-2028/",
+          "added_on": "2026-12-21"
+        },
         {
           "date": "2026-12-14",
           "source": "Ron DeSantis",
@@ -650,7 +704,7 @@
             "replies": 90,
             "quotes": 9,
             "views": 149100,
-            "engagement_rate_vs_followers_pct": 0.0
+            "engagement_rate_vs_followers_pct": 0
           },
           "url": "https://x.com/FoxNews/status/2127597623573954805",
           "added_on": "2026-12-04"
@@ -686,7 +740,7 @@
             "replies": 292,
             "quotes": 101,
             "views": 1037771,
-            "engagement_rate_vs_followers_pct": 0.0
+            "engagement_rate_vs_followers_pct": 0
           },
           "url": "https://x.com/CNN/status/2127349598502916588",
           "added_on": "2026-12-04"
@@ -844,12 +898,30 @@
     {
       "candidate": "Donald Trump Jr.",
       "rank": 4,
-      "poll_average": 6.7,
-      "n_polls": 7,
+      "poll_average": 8.5,
+      "n_polls": 8,
       "role": "Businessman; podcast host",
-      "momentum": "Down. Average 6.7 (7 polls; was 8.2) after 2% in the Manhattan Institute poll (from 9% in July) and 4% in Yale; not listed by NBC or Zogby. On Dec 13 he publicly praised Vance’s G20 speech (“easy to see why the entire political establishment desperately wants to stop him”), signaling support for Vance rather than a bid of his own.",
+      "momentum": "Up in polling, publicly ruling out a run. Tracker average rose to 8.5% (8 polls; was 6.7%) after Clarity Campaign Labs (Dec 4–11) put him at 21% — second behind Vance (31%) and ahead of Rubio (17%) — lifting him to #3 in PollCheck's average (11.5%). However, at Turning Point USA's AmericaFest (Dec 18), he publicly shut down 2028 presidential rumors and said he will not run.",
       "favorability": null,
       "items": [
+        {
+          "date": "2026-12-18",
+          "source": "uPolitics",
+          "handle": "upolitics",
+          "followers": null,
+          "stance": "news",
+          "summary": "Donald Trump Jr. used his Turning Point USA AmericaFest remarks to address 'the elephant in the room' and say he will not run for president in 2028, even as Clarity Campaign Labs polled him at 21%.",
+          "engagement": {
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "quotes": null,
+            "views": null,
+            "engagement_rate_vs_followers_pct": null
+          },
+          "url": "https://upolitics.com/news/donald-trump-jr-shuts-down-2028-presidential-rumors-at-turning-point-event-even-as-polls-show-him-leading-among-young-republicans/",
+          "added_on": "2026-12-21"
+        },
         {
           "date": "2026-12-13",
           "source": "Donald Trump Jr.",
@@ -974,10 +1046,10 @@
     {
       "candidate": "Robert F. Kennedy Jr.",
       "rank": 5,
-      "poll_average": 4.0,
-      "n_polls": 7,
+      "poll_average": 3.7,
+      "n_polls": 11,
       "role": "Secretary of Health and Human Services",
-      "momentum": "Flat. Average 4.0 (7 polls; was 4.3): 6% in Zogby, 4% in Yale, 1% in the Manhattan Institute poll. He ruled out another White House bid on Dec 5 (Fox News summary). As HHS secretary his posts this week were MAHA announcements (Blue Bunny dropping high-fructose corn syrup, 14.7K likes) and Trump Accounts promotion.",
+      "momentum": "Stepping aside to back Vance. Tracker average 3.7% (11 polls; was 4.0%), polling 2–5% across the four new December national surveys. The Wall Street Journal and Reuters reported Dec 20–21 that Health Secretary Kennedy has told administration associates he has no plan to run in 2028 and is showing signs of aligning his MAHA movement behind JD Vance.",
       "favorability": {
         "pollster": "Harvard CAPS / Harris",
         "dates": "2026-11-20 to 2026-11-23",
@@ -987,6 +1059,24 @@
         "note": "Key-results PDF opened Dec 4, 2026."
       },
       "items": [
+        {
+          "date": "2026-12-20",
+          "source": "Reuters / Wall Street Journal",
+          "handle": "Reuters",
+          "followers": null,
+          "stance": "news",
+          "summary": "Reuters/WSJ reported Health Secretary Robert F. Kennedy Jr. told Trump administration associates he does not intend to run for president in 2028 and is signaling support for JD Vance.",
+          "engagement": {
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "quotes": null,
+            "views": null,
+            "engagement_rate_vs_followers_pct": null
+          },
+          "url": "https://www.msn.com/en-us/news/other/rfk-jr-has-no-plan-to-run-for-us-president-in-2028-signals-support-for-vance-wsj-says/ar-AA2k0Ine",
+          "added_on": "2026-12-21"
+        },
         {
           "date": "2026-12-11",
           "source": "Robert F. Kennedy Jr. (HHS Secretary)",
@@ -1018,7 +1108,7 @@
             "replies": 87,
             "quotes": 4,
             "views": 90880,
-            "engagement_rate_vs_followers_pct": 0.0
+            "engagement_rate_vs_followers_pct": 0
           },
           "url": "https://x.com/FoxNews/status/2129246673754853867",
           "added_on": "2026-12-07"
