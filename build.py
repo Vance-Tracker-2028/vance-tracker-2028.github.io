@@ -712,9 +712,9 @@ def primary_section(polls_2028) -> str:
       <p class="lede">National Republican nomination polls opened for this update. The simple average is an unweighted mean of each candidate’s reported share in these {_n2028_word} polls.</p>
       <div class="bars">{''.join(bars)}</div>
       <div class="metrics" style="grid-template-columns:repeat(3,1fr);">
-        {metric_card(f"{v}%", "Vance", f"{_n2028} polls")}
-        {metric_card(f"{r}%", "Rubio", "Cygnal has Rubio +3")}
-        {metric_card(f"{d}%", "DeSantis", f"Third in all {_n2028_word}")}
+        {metric_card(f"{v}%", "Vance", f"{avg['JD Vance']['n_polls']} polls")}
+        {metric_card(f"{r}%", "Rubio", f"{avg['Marco Rubio']['n_polls']} polls · unconfirmed")}
+        {metric_card(f"{d}%", "DeSantis", f"{avg['Ron DeSantis']['n_polls']} polls · door open")}
       </div>
       <div class="scroll">
         <table>
@@ -726,6 +726,13 @@ def primary_section(polls_2028) -> str:
           <tbody>{''.join(rows)}</tbody>
         </table>
       </div>
+      {"".join(
+        f'<p class="fine"><strong>Conference straw poll (non-scientific, excluded from average):</strong> '
+        f'<a href="{esc(sp.get("source_url") or "")}">{esc(sp.get("event") or "")}</a> '
+        f'({esc(sp.get("pollster") or "")}, {esc(fmt_span(sp.get("start_date") or "", sp.get("end_date") or ""))}): '
+        f'{", ".join(f"{esc(k)} {val}%" for k, val in (sp.get("results") or {}).items())}. {esc(sp.get("note") or "")}</p>'
+        for sp in (polls_2028.get("straw_polls") or [])
+      )}
       {extra_pages.read_more(f'<p class="fine">{esc(polls_2028.get("methodology") or "")}</p>') if polls_2028.get("methodology") else ""}
     </section>
     """

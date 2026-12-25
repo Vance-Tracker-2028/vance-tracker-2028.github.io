@@ -1,59 +1,59 @@
 {
   "title": "Rival watch",
-  "last_updated": "2026-12-21",
-  "last_updated_pt": "December 21, 2026, 8:02 AM PT",
+  "last_updated": "2026-12-25",
+  "last_updated_pt": "December 24, 2026, 7:45 PM PT (Dec 25, 9:15 AM IST)",
   "timezone": "America/Los_Angeles",
   "method": "The top five Republican 2028 contenders by the tracker’s national primary polling average (polls_2028.json), re-ranked each update. Vance, Rubio and DeSantis are ranked by the simple average across all opened polls (Vance and Rubio appear in every opened poll; DeSantis is missing from the Harvard CAPS/Harris poll, so his n is smaller). Places 4–5 are ranked by each candidate’s mean share among only the opened polls that reported him (n shown), because most polls do not report minor candidates; Donald Trump (constitutionally barred) is excluded. Stance on each item is toward that rival, not toward Vance. Only items actually opened are listed; favorability is shown only where a poll was opened.",
   "ranking": [
     {
       "rank": 1,
       "candidate": "JD Vance",
-      "poll_average": 32.8,
-      "n_polls": 14,
+      "poll_average": 32.6,
+      "n_polls": 19,
       "previous_rank": 1,
-      "previous_average": 33.9
+      "previous_average": 32.3
     },
     {
       "rank": 2,
       "candidate": "Marco Rubio",
-      "poll_average": 30.4,
-      "n_polls": 14,
+      "poll_average": 28.8,
+      "n_polls": 19,
       "previous_rank": 2,
-      "previous_average": 30.2
+      "previous_average": 29
     },
     {
       "rank": 3,
       "candidate": "Ron DeSantis",
-      "poll_average": 13,
-      "n_polls": 13,
+      "poll_average": 12.4,
+      "n_polls": 18,
       "previous_rank": 3,
-      "previous_average": 12.8
+      "previous_average": 12.7
     },
     {
       "rank": 4,
       "candidate": "Donald Trump Jr.",
-      "poll_average": 6.7,
-      "n_polls": 7,
+      "poll_average": 8.5,
+      "n_polls": 8,
       "previous_rank": 4,
-      "previous_average": 8.2
+      "previous_average": 8.5
     },
     {
       "rank": 5,
       "candidate": "Robert F. Kennedy Jr.",
       "poll_average": 4,
-      "n_polls": 7,
+      "n_polls": 12,
       "previous_rank": 5,
-      "previous_average": 4.3
+      "previous_average": 3.7
     }
   ],
   "rivals": [
     {
       "candidate": "Marco Rubio",
       "rank": 2,
-      "poll_average": 29,
-      "n_polls": 18,
+      "poll_average": 28.8,
+      "n_polls": 19,
       "role": "Secretary of State",
-      "momentum": "Mixed-up (surging in polls, signaling caution on running). Tracker average 29% (18 polls; was 30.4%), while he overtook Vance in the RCP 10-poll national average (33.8% to 30.1%, Rubio +3.7) and jumped from <5% to 30% in TPUSA's AmericaFest straw poll. Won Washington Post/Ipsos (27–22) and trailed closely in Echelon (31–34). Yet Bloomberg reported Dec 18 he is leaning against running in 2028 if Vance runs, even as POLITICO Magazine (Dec 20) reported GOP donors like Ken Griffin want Rubio to challenge Vance. Economist/YouGov (Dec 11–14) gave Rubio 44/48 among familiar adults vs. Vance's 40/55.",
+      "momentum": "Unconfirmed for 2028; competitive in polls but trailed Vance by 12 in J.L. Partners (26%–38%) and 16 head-to-head (35%–51%). Tracker average 28.8% (19 polls; was 29.0%); RCP average lead narrowed from +3.7 to +2.3 (Rubio 33.1% vs. Vance 30.8%). Placed second in TPUSA's AmericaFest 2026 straw poll (30.2%, up from 5% in 2025). Remains unconfirmed: Le Monde (Dec 23), The Independent (Dec 18), and Bloomberg report he has not declared and is wary of a primary clash with Vance while keeping early-2027 options open.",
       "favorability": {
         "pollster": "Economist/YouGov",
         "dates": "2026-12-11 to 2026-12-14",
@@ -63,6 +63,24 @@
         "note": "Among Americans familiar with each figure (opened Dec 21, 2026): Rubio 44% favorable / 48% unfavorable vs. Vance 40% / 55%. Among familiar Republicans: Rubio 85% vs. Vance 83% (all Republicans: Vance 78% vs. Rubio 70% due to name-ID gap)."
       },
       "items": [
+        {
+          "date": "2026-12-23",
+          "source": "Le Monde",
+          "handle": null,
+          "followers": null,
+          "stance": "news",
+          "summary": "Le Monde reported Marco Rubio remains unconfirmed for 2028 and continues to leave doubts over whether he will challenge JD Vance for the Republican nomination.",
+          "engagement": {
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "quotes": null,
+            "views": null,
+            "engagement_rate_vs_followers_pct": null
+          },
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/23/race-for-the-white-house-marco-rubio-leaves-doubts-over-his-bid-for-2028-republican-nomination_6810793_4.html",
+          "added_on": "2026-12-25"
+        },
         {
           "date": "2026-12-20",
           "source": "POLITICO Magazine",
@@ -613,12 +631,48 @@
     {
       "candidate": "Ron DeSantis",
       "rank": 3,
-      "poll_average": 12.7,
-      "n_polls": 17,
+      "poll_average": 12.4,
+      "n_polls": 18,
       "role": "Governor of Florida (term-limited; leaves office January 2027)",
-      "momentum": "Flat to down. Tracker average 12.7% (17 polls; was 13.0%); RCP average 12.3%. Scored 10–14% across the four new December national polls and 9% in the TPUSA AmericaFest straw poll (up from <3% in 2025). The Floridian reported Dec 21 that DeSantis allegedly told donors at a private Miami dinner he will not run for president in 2028.",
+      "momentum": "Unconfirmed — has NOT dropped out or ruled out 2028. After The Floridian claimed Dec 21 that DeSantis told Miami donors he would skip 2028, comms director Alex Lanfranconi slammed the story Dec 21 as 'completely bogus' ('He said no such thing') and DeSantis himself posted on X Dec 23–24 calling the reports 'bullsh---' and 'manufactured gossip,' keeping the 2028 door open. Polling flat to down: tracker average 12.4% (18 polls; was 12.7%), RCP average 11.8%, 7% in J.L. Partners (Dec 18–21), and 8.6% (3rd) in the TPUSA AmericaFest straw poll.",
       "favorability": null,
       "items": [
+        {
+          "date": "2026-12-24",
+          "source": "Just The News",
+          "handle": null,
+          "followers": null,
+          "stance": "news",
+          "summary": "Gov. Ron DeSantis publicly dismissed reports that he ruled out a 2028 presidential run as 'bullsh---' and 'manufactured gossip,' noting he has repeatedly rejected claims that Republicans cannot win in 2028.",
+          "engagement": {
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "quotes": null,
+            "views": null,
+            "engagement_rate_vs_followers_pct": null
+          },
+          "url": "https://justthenews.com/politics-policy/elections/desantis-dismisses-reports-he-has-ruled-out-2028-presidential-bid-bullsh",
+          "added_on": "2026-12-25"
+        },
+        {
+          "date": "2026-12-21",
+          "source": "Washington Examiner",
+          "handle": null,
+          "followers": null,
+          "stance": "news",
+          "summary": "DeSantis communications director Alex Lanfranconi rejected The Floridian's report that DeSantis ruled out 2028 as 'completely bogus' ('He said no such thing'), confirming DeSantis is not ruling out a 2028 bid.",
+          "engagement": {
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "quotes": null,
+            "views": null,
+            "engagement_rate_vs_followers_pct": null
+          },
+          "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841358/ron-desantis-aide-rips-report-not-running-2028/",
+          "added_on": "2026-12-25"
+        },
         {
           "date": "2026-12-21",
           "source": "The Floridian",
@@ -1046,8 +1100,8 @@
     {
       "candidate": "Robert F. Kennedy Jr.",
       "rank": 5,
-      "poll_average": 3.7,
-      "n_polls": 11,
+      "poll_average": 4,
+      "n_polls": 12,
       "role": "Secretary of Health and Human Services",
       "momentum": "Stepping aside to back Vance. Tracker average 3.7% (11 polls; was 4.0%), polling 2–5% across the four new December national surveys. The Wall Street Journal and Reuters reported Dec 20–21 that Health Secretary Kennedy has told administration associates he has no plan to run in 2028 and is showing signs of aligning his MAHA movement behind JD Vance.",
       "favorability": {
@@ -1206,5 +1260,5 @@
       ]
     }
   ],
-  "ranking_note": "Dec 14, 2026: order unchanged (Vance, Rubio, DeSantis, Trump Jr., RFK Jr.), but four new national polls narrowed the top: JD Vance 32.8 (was 33.9), Marco Rubio 30.4 (was 30.2), Ron DeSantis 13.0 (was 12.8), Donald Trump Jr. 6.7 (was 8.2), Robert F. Kennedy Jr. 4.0 (was 4.3). The Manhattan Institute poll (Rubio 42, Vance 17, DeSantis 17) and the Yale Youth Poll (Rubio 28, Vance 26) favored Rubio; NBC News had them tied at 32; Zogby had Vance ahead 45–21. Stephen Miller is not listed in any opened poll. Dec 7, 2026: order unchanged (Vance, Rubio, DeSantis, Trump Jr., RFK Jr.); no new national post-midterm primary poll, so averages are unchanged (JD Vance 33.9, Marco Rubio 30.2, Ron DeSantis 12.8, Donald Trump Jr. 8.2, Robert F. Kennedy Jr. 4.3). A pre-midterm Lord Ashcroft survey released Dec 6 is not used. RFK Jr. told Fox News (Dec 5) he would not run again, per Fox’s summary; he stays in the ranking because it is poll-based. Dec 4, 2026: order unchanged (Vance, Rubio, DeSantis, Trump Jr., RFK Jr.). Two new national polls (Harvard CAPS/Harris Nov 20–23; Prolific Nov 30–Dec 1) moved the averages: JD Vance 34.1 → 33.9 (10 polls), Marco Rubio 30.6 → 30.2 (10 polls), Ron DeSantis 12.9 → 12.8 (9 polls), Donald Trump Jr. 5.3 → 8.2 (5 polls), Robert F. Kennedy Jr. 4.0 → 4.3 (4 polls). Ted Cruz is next (2.5, 4 polls). Harvard/Harris did not list DeSantis. Stephen Miller is not listed in any opened primary poll. Dec 1, 2026: unchanged; no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A New York-only Honan Strategy Group poll (Rubio 34, Vance 22, DeSantis 16) is a single-state sample and is not in the average. RCP’s own 2028 average (Oct 31–Nov 16, opened this run) is Rubio 35.4, Vance 34.0, DeSantis 10.2. Nov 28, 2026: unchanged; no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). The pre-midterm AtlasIntel poll kept recirculating on X as “new” and is not added. Nov 27, 2026: unchanged — no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A pre-midterm AtlasIntel poll (Oct 28–Nov 1; Rubio 45.6, Vance 32.9) recirculated on X as “new” and is not added; the Notre Dame College Republicans straw poll (McEntee 43, Vance 12) is not a scientific poll. Stephen Miller is not listed in any opened poll. Nov 26, 2026: unchanged — no new national 2028 GOP primary poll found (RCP favorability and Hill/DDHQ pages re-opened; web search for new primary polls returned only polls already logged). Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). Stephen Miller is not listed in any opened poll. Nov 25, 2026: unchanged — no new national 2028 GOP primary poll. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A new Arizona-only Riparian Research poll (Rubio 48.8, Vance 24.9, DeSantis 14.2) is not part of the national average. Stephen Miller is not listed in any opened poll. Nov 24, 2026: first ranking. Order unchanged at the top (Vance, Rubio, DeSantis). Adding the Rainey Center poll moved the averages to Vance 34.1 (33.9), Rubio 30.6 (31.6), DeSantis 12.9 (13.3). Trump Jr. (5.3%, 3 polls) and RFK Jr. (4.0%, 2 polls) fill places 4–5; Ted Cruz is next (2.7%, 3 polls). Stephen Miller is not listed in any opened poll."
+  "ranking_note": "Dec 25, 2026: order unchanged (Vance, Rubio, DeSantis, Trump Jr., RFK Jr.) across 19 national polls after adding J.L. Partners (Dec 18–21: Vance 38, Rubio 26, DeSantis 7, RFK Jr. 7; Vance 51–35 head-to-head over Rubio). Averages: JD Vance 32.6% (was 32.3%), Marco Rubio 28.8% (was 29%), Ron DeSantis 12.4% (was 12.7%), Donald Trump Jr. 8.5% (8 polls), Robert F. Kennedy Jr. 4% (12 polls). Contender status check: Ron DeSantis has NOT dropped out or ruled out 2028 (he and his communications director flatly rejected The Floridian's Dec 21 dropout report as 'completely bogus' and 'bullsh---'); Marco Rubio remains unconfirmed. Stephen Miller is still not listed in any opened national 2028 primary poll. Dec 14, 2026: order unchanged (Vance, Rubio, DeSantis, Trump Jr., RFK Jr.), but four new national polls narrowed the top: JD Vance 32.8 (was 33.9), Marco Rubio 30.4 (was 30.2), Ron DeSantis 13.0 (was 12.8), Donald Trump Jr. 6.7 (was 8.2), Robert F. Kennedy Jr. 4.0 (was 4.3). The Manhattan Institute poll (Rubio 42, Vance 17, DeSantis 17) and the Yale Youth Poll (Rubio 28, Vance 26) favored Rubio; NBC News had them tied at 32; Zogby had Vance ahead 45–21. Stephen Miller is not listed in any opened poll. Dec 7, 2026: order unchanged (Vance, Rubio, DeSantis, Trump Jr., RFK Jr.); no new national post-midterm primary poll, so averages are unchanged (JD Vance 33.9, Marco Rubio 30.2, Ron DeSantis 12.8, Donald Trump Jr. 8.2, Robert F. Kennedy Jr. 4.3). A pre-midterm Lord Ashcroft survey released Dec 6 is not used. RFK Jr. told Fox News (Dec 5) he would not run again, per Fox’s summary; he stays in the ranking because it is poll-based. Dec 4, 2026: order unchanged (Vance, Rubio, DeSantis, Trump Jr., RFK Jr.). Two new national polls (Harvard CAPS/Harris Nov 20–23; Prolific Nov 30–Dec 1) moved the averages: JD Vance 34.1 → 33.9 (10 polls), Marco Rubio 30.6 → 30.2 (10 polls), Ron DeSantis 12.9 → 12.8 (9 polls), Donald Trump Jr. 5.3 → 8.2 (5 polls), Robert F. Kennedy Jr. 4.0 → 4.3 (4 polls). Ted Cruz is next (2.5, 4 polls). Harvard/Harris did not list DeSantis. Stephen Miller is not listed in any opened primary poll. Dec 1, 2026: unchanged; no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A New York-only Honan Strategy Group poll (Rubio 34, Vance 22, DeSantis 16) is a single-state sample and is not in the average. RCP’s own 2028 average (Oct 31–Nov 16, opened this run) is Rubio 35.4, Vance 34.0, DeSantis 10.2. Nov 28, 2026: unchanged; no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). The pre-midterm AtlasIntel poll kept recirculating on X as “new” and is not added. Nov 27, 2026: unchanged — no new national 2028 GOP primary poll found. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A pre-midterm AtlasIntel poll (Oct 28–Nov 1; Rubio 45.6, Vance 32.9) recirculated on X as “new” and is not added; the Notre Dame College Republicans straw poll (McEntee 43, Vance 12) is not a scientific poll. Stephen Miller is not listed in any opened poll. Nov 26, 2026: unchanged — no new national 2028 GOP primary poll found (RCP favorability and Hill/DDHQ pages re-opened; web search for new primary polls returned only polls already logged). Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). Stephen Miller is not listed in any opened poll. Nov 25, 2026: unchanged — no new national 2028 GOP primary poll. Vance 34.1, Rubio 30.6, DeSantis 12.9 (8 polls); Trump Jr. 5.3 (3 polls), RFK Jr. 4.0 (2 polls); Ted Cruz next (2.7, 3 polls). A new Arizona-only Riparian Research poll (Rubio 48.8, Vance 24.9, DeSantis 14.2) is not part of the national average. Stephen Miller is not listed in any opened poll. Nov 24, 2026: first ranking. Order unchanged at the top (Vance, Rubio, DeSantis). Adding the Rainey Center poll moved the averages to Vance 34.1 (33.9), Rubio 30.6 (31.6), DeSantis 12.9 (13.3). Trump Jr. (5.3%, 3 polls) and RFK Jr. (4.0%, 2 polls) fill places 4–5; Ted Cruz is next (2.7%, 3 polls). Stephen Miller is not listed in any opened poll."
 }

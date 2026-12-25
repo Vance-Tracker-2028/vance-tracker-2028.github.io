@@ -245,6 +245,52 @@ def myths():
                 "Posts by Mark Levin, Dana Loesch, Marc Thiessen, Eric Schmitt and @EJColMill were opened on X on Dec. 1–2, 2026; engagement counts are in the tracker entries. The Marine Corps dates, rank, MOS and awards come from USA TODAY’s Aug. 16, 2024 fact-check, which quotes Marine Corps spokesperson Yvonne Carlock. The six-month 2005 Iraq tour and public-affairs role are from CNN’s Aug. 17, 2024 report. The G.I. Bill and Statehouse job quotations are from OnTheIssues’ excerpt of Hillbilly Elegy, pages 181–182; the second-job and graduation details are from the Columbus Dispatch’s reading of Chapter 11. LitCharts and GradeSaver are used only as independent chapter summaries of the third job and the “one year and eleven months” timeframe. The phrases “deserved a break” and “going to work for low wage,” as attributed to Vance in the @EJColMill post, were not found in those opened sources."
             ),
         },
+        {
+            "slug": "peter-thiel",
+            "n": 5,
+            "title_html": "That JD Vance is controlled by Peter Thiel and Big Tech",
+            "title_plain": "That JD Vance is controlled by Peter Thiel and Big Tech",
+            "desc": "The record behind the claim that JD Vance is compromised or controlled by billionaire investor Peter Thiel and Silicon Valley tech money — covering Thiel's 2022 Senate backing, his 2024 non-donation, and Vance's Big Tech antitrust record.",
+            "said_short": "Critics on both the left and the populist right claim Vance is compromised or controlled by billionaire investor Peter Thiel and Silicon Valley tech money, pointing to his venture-capital career and Thiel’s $15 million super PAC backing in Ohio’s 2022 Senate race.",
+            "verdict": "Misleading: Thiel backed Vance early, but Vance broke with Big Tech orthodoxy and Thiel sat out 2024.",
+            "bullets": [
+                "The early ties are real and public: Vance worked at Thiel’s Mithril Capital (2015–2017), co-founded Cincinnati-based Narya Capital in 2019 with Thiel among its backers, and received about $15 million in independent super PAC support from Thiel in his 2022 Ohio Senate race (CBS News; Forbes; Roll Call).",
+                "Thiel did not bankroll the 2024 Trump–Vance ticket: he stepped back from political donations in 2024 and turned down a $10 million Trump campaign request, prompting Vance to urge him in an August 2024 Financial Times interview to “get off the sidelines” (Forbes).",
+                "In the Senate, Vance became an outspoken Big Tech critic: he praised Biden FTC Chair Lina Khan’s antitrust enforcement, backed breaking up dominant tech monopolies, pushed to curtail Section 230, and opposed tech-industry “digital trade” provisions in global trade talks (Roll Call; NY Post; TIME).",
+                "His economic populism—tariffs, pro-family child care subsidies, low-income broadband funding (Affordable Connectivity Program), and bipartisan child online-safety legislation—repeatedly broke with traditional Silicon Valley libertarian orthodoxy (Roll Call; TIME).",
+            ],
+            "sources_html": (
+                'Reporting: <a href="https://www.rollcall.com/2024/07/17/once-a-tech-investor-vance-is-now-big-tech-critic">Roll Call, July 17, 2024</a> · '
+                '<a href="https://www.forbes.com/sites/maryroeloffs/2024/08/29/jd-vance-presses-billionaire-peter-thiel-for-campaign-donations-get-off-the-sidelines/">Forbes, Aug. 29, 2024</a> · '
+                '<a href="https://www.cbsnews.com/news/jd-vance-trump-vp-peter-thiel-billionaire/">CBS News, July 16, 2024</a> · '
+                '<a href="https://nypost.com/2024/10/15/us-news/j-d-vance-hints-elon-musk-and-lina-khan-could-be-in-trump-admin-i-agree-with-them-both-on-some-issues/">New York Post, Oct. 15, 2024</a> · '
+                '<a href="https://time.com/6999104/jd-vance-trump-business-community-separation/">TIME, July 2024</a>.'
+            ),
+            "said_full": (
+                "<blockquote>“JD Vance is owned by Peter Thiel and Silicon Valley billionaires.”</blockquote>\n"
+                '            <p class="who">Who spreads it: Democratic operatives, corporate-media commentators, and rival right-wing critics on X who argue that because Thiel mentored Vance, employed him in venture capital, and spent $15 million on a super PAC during Ohio’s 2022 Senate race, Vance must be carrying water for Thiel and Big Tech in the White House.</p>'
+            ),
+            "true_full": (
+                "<p>Vance’s early professional and financial ties to Peter Thiel are documented and never hidden: after law school and a stint in law, Vance joined Thiel’s Mithril Capital in 2015, later co-founded the Cincinnati-based investment firm Narya Capital in 2019 with Thiel among its investors, and benefited from roughly $15 million that Thiel put into an independent super PAC during the 2022 Ohio Senate race (CBS News; Forbes; Roll Call).</p>\n"
+                "            <p>Where the “compromised puppet” narrative breaks down is on both money and policy. First, Thiel did not fund the 2024 Trump–Vance campaign. Forbes reported on Aug. 29, 2024, that Thiel publicly stepped back from 2024 political donations and turned down a $10 million request from the Trump campaign—leaving Vance to publicly press his former mentor in a <cite>Financial Times</cite> interview to “get off the sidelines.”</p>\n"
+                "            <p>Second, Vance’s actual legislative and policy record has repeatedly alarmed Big Tech and corporate business leaders rather than serving them. As Roll Call documented in July 2024, Vance became a vocal proponent of breaking up Big Tech companies, praised Biden FTC Chair Lina Khan’s aggressive antitrust enforcement (telling reporters in October 2024 he agreed with her on key anti-monopoly issues, per the New York Post), backed curtailing social-media platforms’ Section 230 liability shield, co-sponsored bipartisan child online-safety legislation, and wrote to Commerce Secretary Gina Raimondo and USTR Katherine Tai in May 2023 opposing tech-industry “digital trade” rules in international treaties.</p>\n"
+                "            <p>TIME similarly reported that Vance’s selection as Trump’s running mate unsettled corporate and Wall Street leaders precisely because of his populist breaks with laissez-faire orthodoxy—from tariffs and anti-monopoly enforcement to supporting the Affordable Connectivity Program for low-income broadband and championing pro-family subsidies such as the December 2026 HHS stay-at-home parent child care rule. Early donor backing is not proof of policy capture when the officeholder’s record runs directly against the industry’s core lobbying priorities.</p>"
+            ),
+            "timeline": [
+                ("2015–2017", "Vance works in venture capital at Mithril Capital, co-founded by Peter Thiel (Forbes; CBS News)."),
+                ("2019", "Vance co-founds Cincinnati-based Narya Capital with backing from Thiel and other investors (Roll Call; Forbes)."),
+                ("2021–2022", "Thiel donates roughly $15 million to an independent super PAC supporting Vance’s successful 2022 Ohio U.S. Senate race (Forbes; CBS News)."),
+                ("May 2023", "In the Senate, Vance writes to Commerce Secretary Gina Raimondo and USTR Katherine Tai opposing Big Tech’s preferred “digital trade” provisions in international agreements (Roll Call)."),
+                ("July 2024", "Roll Call and TIME profile Vance as a former tech investor turned vocal Big Tech critic who praises FTC Chair Lina Khan’s antitrust enforcement and backs Section 230 limits and bipartisan child online-safety rules."),
+                ("Aug. 29, 2024", "Forbes reports Thiel sat out 2024 campaign funding and declined a $10 million Trump campaign request, prompting Vance to urge him in the Financial Times to “get off the sidelines.”"),
+                ("Oct. 15, 2024", "Vance reiterates his independent antitrust posture, telling reporters he agrees with FTC Chair Lina Khan on key anti-monopoly issues (New York Post)."),
+            ],
+            "evidence": (
+                "The 2015–2017 Mithril Capital role, 2019 Narya Capital launch, and roughly $15 million 2022 Senate super PAC donation are documented in Forbes (Aug. 29, 2024), CBS News (July 16, 2024), and Roll Call (July 17, 2024). "
+                "Thiel’s decision to sit out 2024 political giving, his refusal of a $10 million Trump campaign request, and Vance’s Financial Times remark urging him to “get off the sidelines” are from Forbes (Aug. 29, 2024). "
+                "Vance’s May 2023 letter opposing Big Tech digital-trade provisions, support for the Affordable Connectivity Program, Section 230 criticism, child online-safety co-sponsorship, and antitrust alignment with FTC Chair Lina Khan are documented in Roll Call (July 17, 2024), TIME (July 2024), and the New York Post (Oct. 15, 2024)."
+            ),
+        },
     ]
 
 

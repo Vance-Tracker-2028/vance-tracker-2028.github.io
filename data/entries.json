@@ -1,7 +1,268 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-25",
   "timezone": "America/Los_Angeles",
   "entries": [
+    {
+      "date": "2026-12-24",
+      "datetime_pt": "2026-12-24 12:30 PM PT",
+      "source": "Newsweek / J.L. Partners",
+      "handle": null,
+      "type": "article",
+      "followers": null,
+      "theme": "2028 polling / substantive positive",
+      "summary": "New J.L. Partners national 2028 GOP primary poll (Dec 18–21, 502 Republican voters) shows JD Vance leading by 12 points (38% to Marco Rubio's 26%, Ron DeSantis 7%, RFK Jr. 7%, John McEntee 0%) and 51%–35% head-to-head over Rubio — Vance's third consecutive national poll lead.",
+      "engagement": {
+        "likes": null,
+        "reposts": null,
+        "replies": null,
+        "quotes": null,
+        "views": null,
+        "engagement_rate_vs_followers_pct": null
+      },
+      "url": "https://www.newsweek.com/trump-ally-john-mcentee-gets-2028-reality-check-in-new-gop-poll-12869863",
+      "added_on": "2026-12-25",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "news outlet",
+        "evidence": "Established national news outlet reporting J.L. Partners poll also carried by RealClearPolling."
+      },
+      "audience_sample": {
+        "reply_lean": "N/A (article)",
+        "prominent_accounts": []
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "datetime_pt": "2026-12-24 11:15 AM PT",
+      "source": "The Federal Examiner / WSJ",
+      "handle": null,
+      "type": "article",
+      "followers": null,
+      "theme": "Trump backing / AmericaFest",
+      "summary": "In a Wall Street Journal phone interview, President Donald Trump defended JD Vance against Turning Point USA AmericaFest hecklers ('JD is a good man. He's a very good guy, and I didn't think that was appropriate — the jeering, as opposed to cheering') while holding off on a 2028 endorsement.",
+      "engagement": {
+        "likes": null,
+        "reposts": null,
+        "replies": null,
+        "quotes": null,
+        "views": null,
+        "engagement_rate_vs_followers_pct": null
+      },
+      "url": "https://thefederalexaminer.com/politics/trump-defends-jd-vance-americafest-hecklers-wsj-2028",
+      "added_on": "2026-12-25",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "news outlet",
+        "evidence": "Reporting on President Trump's Dec 23 Wall Street Journal phone interview."
+      },
+      "audience_sample": {
+        "reply_lean": "N/A (article)",
+        "prominent_accounts": []
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "datetime_pt": "2026-12-24 09:00 AM PT",
+      "source": "JD Vance",
+      "handle": "JDVance",
+      "type": "X post",
+      "followers": 5551476,
+      "theme": "Policy / anti-fraud",
+      "summary": "VP JD Vance (@JDVance, 5.55M) highlighted the administration's taxpayer-protection crackdown following President Trump's Dec 23 SNAP anti-fraud Executive Order: 'Our administration will stop at nothing to root out fraud to protect taxpayers.'",
+      "engagement": {
+        "likes": 10140,
+        "reposts": 1019,
+        "replies": null,
+        "quotes": null,
+        "views": 326754,
+        "engagement_rate_vs_followers_pct": 0.2
+      },
+      "url": "https://x.com/JDVance/status/2135891524395184590",
+      "added_on": "2026-12-25",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "official account",
+        "evidence": "Verified personal account of Vice President JD Vance."
+      },
+      "audience_sample": {
+        "reply_lean": "Supportive of federal fraud prosecutions and SNAP integrity.",
+        "prominent_accounts": []
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "datetime_pt": "2026-12-24 02:00 PM PT",
+      "source": "JD Vance",
+      "handle": "JDVance",
+      "type": "X post",
+      "followers": 5551476,
+      "theme": "Policy / American jobs",
+      "summary": "VP JD Vance (@JDVance, 5.55M) reinforced the administration's anti-offshoring stance: 'The President and I refuse to look the other way when companies attempt to ship American jobs overseas.'",
+      "engagement": {
+        "likes": 7808,
+        "reposts": 766,
+        "replies": null,
+        "quotes": null,
+        "views": 340283,
+        "engagement_rate_vs_followers_pct": 0.15
+      },
+      "url": "https://x.com/JDVance/status/2136213442470023377",
+      "added_on": "2026-12-25",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "official account",
+        "evidence": "Verified personal account of Vice President JD Vance."
+      },
+      "audience_sample": {
+        "reply_lean": "Broadly supportive on reshoring and protecting U.S. workers.",
+        "prominent_accounts": []
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "datetime_pt": "2026-12-24 01:00 PM PT",
+      "source": "Kalshi",
+      "handle": "Kalshi",
+      "type": "X post",
+      "followers": 551946,
+      "theme": "2028 / endorsement markets",
+      "summary": "Prediction market @Kalshi (552K) reported that Marco Rubio narrowly led JD Vance on its platform as the favorite to receive President Trump's 2028 endorsement.",
+      "engagement": {
+        "likes": 420,
+        "reposts": 24,
+        "replies": null,
+        "quotes": null,
+        "views": 32918,
+        "engagement_rate_vs_followers_pct": 0.08
+      },
+      "url": "https://x.com/Kalshi/status/2136197218491412869",
+      "added_on": "2026-12-25",
+      "stance": "critical",
+      "authenticity": {
+        "rating": "likely organic",
+        "evidence": "Official prediction market account reporting live contract odds."
+      },
+      "audience_sample": {
+        "reply_lean": "Mixed debate between Vance and Rubio backers.",
+        "prominent_accounts": []
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "datetime_pt": "2026-12-22 10:00 AM PT",
+      "source": "Gunther Eagleman",
+      "handle": "GuntherEagleman",
+      "type": "X post",
+      "followers": 1748615,
+      "theme": "Policy / family agenda",
+      "summary": "Pro-Trump commentator @GuntherEagleman (1.75M) hailed the Trump–Vance HHS child care proposal letting states pay married stay-at-home parents roughly $9,000 a year to raise their own children.",
+      "engagement": {
+        "likes": 1052,
+        "reposts": 241,
+        "replies": null,
+        "quotes": null,
+        "views": 50450,
+        "engagement_rate_vs_followers_pct": 0.07
+      },
+      "url": "https://x.com/GuntherEagleman/status/2135458967660773700",
+      "added_on": "2026-12-25",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "likely organic",
+        "evidence": "Large pro-Trump commentary account; ~2.1% like-to-view ratio."
+      },
+      "audience_sample": {
+        "reply_lean": "Strongly supportive of pro-family child care flexibility.",
+        "prominent_accounts": []
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "datetime_pt": "2026-12-21 04:00 PM PT",
+      "source": "New York Post",
+      "handle": null,
+      "type": "article",
+      "followers": null,
+      "theme": "Policy win / family agenda",
+      "summary": "Major policy win for JD Vance's family agenda: HHS published a Vance-backed proposed rule under the $12.4B Child Care and Development Fund allowing states to pay eligible married stay-at-home parents roughly $9,000 per child annually while a spouse works at least 35 hours a week.",
+      "engagement": {
+        "likes": null,
+        "reposts": null,
+        "replies": null,
+        "quotes": null,
+        "views": null,
+        "engagement_rate_vs_followers_pct": null
+      },
+      "url": "https://nypost.com/2026/12/21/us-news/trump-admin-will-pay-parents-9k-to-stay-home-under-vance-backed-rule-for-married-couples/",
+      "added_on": "2026-12-25",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "news outlet",
+        "evidence": "Major national newspaper reporting on the Federal Register proposed HHS rule."
+      },
+      "audience_sample": {
+        "reply_lean": "N/A (article)",
+        "prominent_accounts": []
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "datetime_pt": "2026-12-21 03:30 PM PT",
+      "source": "Eric Daugherty",
+      "handle": "EricLDaugh",
+      "type": "X post",
+      "followers": 1270105,
+      "theme": "Policy win / family agenda",
+      "summary": "Right Line News / Florida's Voice CCO @EricLDaugh (1.27M) drew 1.20M views and 12.2K likes breaking news of the Vance-backed Trump administration / RFK Jr. HHS rule letting states pay married stay-at-home parents nearly $9,000 per child.",
+      "engagement": {
+        "likes": 12194,
+        "reposts": 2762,
+        "replies": null,
+        "quotes": null,
+        "views": 1203283,
+        "engagement_rate_vs_followers_pct": 1.18
+      },
+      "url": "https://x.com/EricLDaugh/status/2135073146512322820",
+      "added_on": "2026-12-25",
+      "stance": "supportive",
+      "authenticity": {
+        "rating": "likely organic",
+        "evidence": "Major conservative news aggregator; ~1.0% like-to-view ratio."
+      },
+      "audience_sample": {
+        "reply_lean": "Overwhelmingly positive reception from conservative parents.",
+        "prominent_accounts": []
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "datetime_pt": "2026-12-21 02:30 PM PT",
+      "source": "Andrew Kolvet",
+      "handle": "AndrewKolvet",
+      "type": "X post",
+      "followers": 313901,
+      "theme": "2028 / AmericaFest straw poll",
+      "summary": "TPUSA spokesperson @AndrewKolvet (314K) posted full Big Data Poll AmericaFest straw poll numbers (JD Vance 44.3%, Marco Rubio 30.2%, Ron DeSantis 8.6%, John McEntee 7.3%), highlighting pollster Rich Baris's finding that Vance won 18–29 voters by a 24-point margin (46%–22%).",
+      "engagement": {
+        "likes": 503,
+        "reposts": 87,
+        "replies": null,
+        "quotes": null,
+        "views": 76162,
+        "engagement_rate_vs_followers_pct": 0.19
+      },
+      "url": "https://x.com/AndrewKolvet/status/2135077347326128259",
+      "added_on": "2026-12-25",
+      "stance": "mixed",
+      "authenticity": {
+        "rating": "likely organic",
+        "evidence": "Official TPUSA spokesperson releasing conference straw poll toplines."
+      },
+      "audience_sample": {
+        "reply_lean": "Mixed — Vance supporters point to Gen Z dominance; critics cite 40-point drop from 2025.",
+        "prominent_accounts": []
+      }
+    },
     {
       "date": "2026-12-01",
       "datetime_pt": "2026-12-01 7:53 PM PT",
